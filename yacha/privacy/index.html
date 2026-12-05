@@ -84,6 +84,7 @@
       <section><h2>7. 인앱 결제</h2>
         <p>유료 상품 결제는 Android에서는 Google Play 결제, iPhone·iPad에서는 Apple App Store 결제로만 처리됩니다. 결제 수단 정보는 Google 또는 Apple이 처리하며 운영자에게 전달되지 않습니다.</p>
         <p>게임은 구매 확인, 구매 복원, 환불·결제 취소 처리, 결제 부정 이용 방지를 위해 주문 번호(거래 번호), 상품 ID, 스토어가 발급한 구매 영수증, 유저 ID, 앱 버전, 결제 시각을 기기와 게임 서버에 저장합니다. 이름, 카드 번호 같은 결제 수단 정보는 받지 않습니다. 결제 기록은 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 5년간 보관합니다.</p>
+        <p><b>환불 요청 시 스토어에 이용 기록 제공(1.1.4부터, 동의한 경우만):</b> 결제 전 구매 확인 창에서 안내하고 '구매하기'를 누르면 동의한 것으로 기록합니다. 이용자가 Apple 또는 Google에 환불을 요청하면, 스토어가 환불 여부를 판단할 수 있도록 해당 주문의 상품 지급 여부와 사용 정도(예: 받은 재화를 쓴 비율), 운영자의 환불 의견을 그 스토어(Apple Inc. · Google LLC, 미국)에 제공합니다. 이름·연락처 같은 개인정보는 제공하지 않으며, 스토어는 각 사 정책에 따라 보관합니다. 동의 기록은 유저 ID, 동의 시각, 앱 버전이며 결제 기록과 같은 기간 보관합니다.</p>
       </section>
       <section><h2>8. 약관 동의와 부정 이용 조치 기록</h2>
         <p><b>약관 동의 기록:</b> 게임 안에서 이용약관·개인정보처리방침·운영정책 안내에 동의하시면, 동의 사실을 확인하기 위해 유저 ID, 동의한 약관의 버전, 동의 시각을 게임 서버에 기록합니다.</p>
@@ -135,7 +136,7 @@
           <tr><td>비정상 종료 로그</td><td>Google AdMob</td><td>오류 진단</td><td>정당한 이익(제6호)</td><td>Google 정책에 따름</td></tr>
           <tr><td>결제 수단 정보</td><td>Google Play · Apple</td><td>결제 처리</td><td>해당 없음(운영자 미수령)</td><td>각 사 정책</td></tr>
         </table></div>
-        <p>운영자는 위 정보를 제3자에게 제공하지 않습니다. 다만 법령에 따라 요청받은 경우에는 그 범위에서 제공할 수 있습니다.</p>
+        <p>운영자는 위 정보를 제3자에게 제공하지 않습니다. 다만 7장의 환불 요청 시 이용 기록 제공(동의한 경우)과, 법령에 따라 요청받은 경우에는 그 범위에서 제공할 수 있습니다.</p>
       </section>
       <section><h2>15. 보유 기간과 파기</h2>
         <ul>
@@ -182,6 +183,7 @@
           <li>2026년 10월 19일: 최초 게시 (<a href="/yacha/privacy/2026-10-19.html">이전 방침 보기</a>)</li>
           <li>공지일 2026년 10월 22일 · 시행일 2026년 10월 29일: 서버에 저장되는 랭킹·결제(스토어 영수증 포함)·우편 선물·기기 시각 차이·약관 동의·조치 기록과 항목별 보유 기간, 처리 위탁, 파기 절차, 이용자 권리, 보호책임자 연락처를 추가하고 아동 기준을 만 14세로 고쳤습니다. 결제 확인 기록이 서버에도 저장되고 있었으나 이전 방침에 빠져 있어 바로잡았습니다. (<a href="/yacha/privacy/2026-10-29.html">이 시행본 보기</a>)</li>
           <li>공지일 2026년 10월 31일 · 시행일 2026년 11월 1일: 1.0.9 버전의 선택형 계정 로그인(Google·Apple), 서버 세이브 자동 백업, 채팅, 플레이 기록, 게임 안 계정 삭제와 메일 삭제 요청, 문의 메일 자동 기재 정보를 추가하고 처리 항목 표와 보유 기간을 고쳤습니다.</li>
+          <li>공지일 2026년 12월 5일 · 시행일 2026년 12월 12일: 환불 요청 시 스토어(Apple · Google)에 상품 지급·사용 기록을 제공하는 항목(1.1.4 버전부터, 구매 확인 창에서 동의한 경우만)을 7장과 제3자 제공 안내에 추가했습니다.</li>
         </ul>
       </section>
       <section><h2>23. 운영자와 개인정보 보호책임자</h2>
@@ -218,6 +220,7 @@
           <tr><th>Information</th><th>Purpose</th><th>Retention</th></tr>
           <tr><td>Nickname, User ID (random), game records (Arena score, Tower floor, stage, combat power, costume, guardian spirits, record time)</td><td>Rankings, Arena matching, ranking fairness (detecting abnormal records, actions and appeals under the Fair Play Policy)</td><td>Until you ask us to delete them, or 1 year after your last access</td></tr>
           <tr><td>Purchase records (order/transaction number, product ID, store receipt, User ID, app version, purchase time), also kept on your device</td><td>Purchase verification and restore, refunds, payment fraud prevention</td><td>5 years (Korean e-commerce law)</td></tr>
+          <tr><td>Refund-request consumption data (from version 1.1.4, only if you agree in the purchase confirmation window by tapping Buy): whether the item was delivered, how much of it was used, and our refund preference for that order</td><td>Provided to the store you paid with (Apple Inc. or Google LLC, USA) when you request a refund there, so the store can decide on the refund. No name or contact details are provided.</td><td>Consent record kept as long as purchase records; the store keeps the data under its own policy</td></tr>
           <tr><td>Device clock difference reports (from version 1.0.4): User ID, difference between device and server time, app version, record time</td><td>Accurate time-based rewards, fraud detection</td><td>90 days (until closed if an action or appeal is pending)</td></tr>
           <tr><td>Mailbox gift records: User ID, gift number, delivery and claim time</td><td>Preventing duplicate gifts, checking rewards</td><td>1 year after claim</td></tr>
           <tr><td>Web coupon records and IP address</td><td>Coupon rewards, fraud prevention</td><td>Successful: 1 year, failed: 30 days</td></tr>
