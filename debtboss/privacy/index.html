@@ -24,9 +24,17 @@
   section{display:flex;flex-direction:column;gap:10px}
   h2{font-size:19px;margin:0}
   h2::before{counter-increment:sec;content:counter(sec) ". "}
+  h3{font-size:15.5px;margin:4px 0 0}
   p{margin:0;font-size:15px}
+  ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+  li{font-size:15px}
   a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
   .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
+  .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}
+  th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+  th{background:var(--chip);font-weight:700;white-space:nowrap}
+  td:first-child{font-weight:600;min-width:6.5em}
   footer{border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted)}
   [hidden]{display:none!important}
 </style>
@@ -46,37 +54,225 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>빚더미 사장 키우기 개인정보처리방침</h1>
-      <div class="meta">시행일 2026년 11월 15일 · 패키지 <code>com.kokokopam.debtboss</code></div>
+      <div class="meta">시행일 2026-12-13 · 패키지 <code>com.kokokopam.debtboss</code></div>
     </header>
     <div class="body">
-      <p>쿼브(QWOVE, 이하 "회사")는 모바일 게임 「빚더미 사장 키우기」(영문명 Debt Boss Tycoon, 이하 "게임")에서 이용자의 개인정보를 어떻게 다루는지 아래와 같이 알려 드립니다.</p>
-      <p>이 방침은 한국어, 영어, 일본어, 중국어 간체, 중국어 번체로 제공합니다. 번역과 한국어가 다르면 한국어가 우선합니다.</p>
-      <section><h2>회사가 수집하는 정보</h2>
-        <p>게임은 회원가입과 로그인이 없고, 이름, 전화번호, 이메일, 위치, 연락처, 사진을 묻거나 읽지 않습니다. 게임은 회사 서버나 광고, 분석 회사로 정보를 보내지 않습니다. 따라서 회사는 게임을 통해 이용자의 개인정보를 수집하지 않습니다.</p>
+      <p>쿼브(QWOVE, 이하 "회사")는 모바일 게임 「빚더미 사장 키우기」(영문명 Debt Boss Tycoon, 이하 "게임")에서 처리하는 정보를 모두 아래에 적었습니다. 게임은 회원가입과 로그인이 없고, 이름, 전화번호, 이메일, 주소를 묻지 않습니다. 기기의 위치, 연락처, 사진, 마이크, 카메라에 접근하지 않습니다.</p>
+      <p>이 방침은 한국어, 영어, 일본어, 중국어 간체, 중국어 번체로 제공합니다. 번역과 한국어가 다르면 한국어가 우선합니다. 이전 방침은 2026년 11월 15일부터 이 방침 시행일 전날까지 시행한 판(온라인 기능이 없는 버전용)입니다.</p>
+
+      <section><h2>온라인 기능과 나이 확인</h2>
+        <p>게임은 처음 실행할 때 만 14세 이상인지 묻고, "온라인 기능 안내"를 보여 줍니다. 아래 2번부터 적은 서버 전송, 광고, 결제 확인은 만 14세 이상이라고 답하고 온라인 기능을 켠 경우에만 일어납니다.</p>
+        <p>만 14세 미만이라고 답하면 온라인 기능이 꺼진 채로 시작하여, 게임은 회사 서버와 광고 회사로 요청을 보내지 않고 기기 안 저장만으로 계속 할 수 있습니다. 설정의 "온라인 기능"에서 언제든 끄거나 켤 수 있습니다. 끄면 게임은 회사 서버와 광고 회사로 새 요청을 보내지 않으며, 진행 백업, 광고 보상, 상점, 구매 복원을 쓸 수 없습니다. </p>
+        <p>온라인 기능을 꺼도 이미 서버에 있는 기록은 지워지지 않고, 회사 서버는 그 기록으로 하던 처리를 계속합니다: 6시간마다 스토어 환불 조회와 회수, Apple 서버 알림 처리, 6번의 Apple 제공에 동의한 경우 Apple이 요청할 때의 소비 정보 제공, 7번 기간에 따른 정리. Apple 제공을 멈추려면 6번의 방법으로 동의를 철회하고, 서버 기록을 모두 지우려면 8번 계정 삭제를 요청해 주세요. 결제 결과가 확인되지 않은 구매의 확인(Apple 결제 알림과 거래 이력 조회)과 겹쳐 결제된 Google 구매의 자동 환불도 계속합니다.</p>
       </section>
-      <section><h2>기기에 저장되는 정보</h2>
-        <p>게임 진행(돈, 신분, 직원, 설정 등)은 이용자의 기기 안에만 저장됩니다. 앱을 지우면 함께 지워집니다.</p>
-        <p>안드로이드 기기의 자동 백업 기능이 켜져 있으면, 기기 운영체제가 게임 저장 파일을 이용자 본인의 Google 계정 백업에 포함할 수 있습니다. 이 백업은 Google이 이용자의 기기 설정에 따라 처리하며 회사는 볼 수 없습니다. 기기 설정에서 끌 수 있습니다.</p>
+
+      <section><h2>처리하는 정보와 목적</h2>
+        <div class="tbl"><table>
+          <tr><th>항목</th><th>내용과 시점</th><th>목적</th><th>근거</th></tr>
+          <tr><td>플레이어 번호</td><td>처음 서버에 접속할 때 서버가 무작위로 만드는 번호, 사람이 읽을 수 있는 고객 번호(예: ABCD-1234), 게임이 처음 실행될 때 만든 무작위 설치 번호와 등록 시각</td><td>진행 백업, 결제와 광고 보상 지급, 문의와 계정 삭제 요청 확인, 같은 설치의 중복 등록 방지</td><td>계약 이행</td></tr>
+          <tr><td>인증 값</td><td>내 기기가 내 기록임을 확인하는 값. 서버에는 원문이 아니라 해시만 저장합니다(아래 복구·기기 옮기기 줄의 잠시 보관은 예외). 첫 접속 때</td><td>다른 사람이 내 기록에 접근하지 못하게 함</td><td>계약 이행</td></tr>
+          <tr><td>복구 코드와 진행 되살리기</td><td>앱 1.0.9부터 설정의 "복구 코드 보기"로 코드를 받으면 서버에 코드의 해시를 저장합니다. "복구 코드로 이어하기"를 하면 같은 요청을 다시 보냈을 때 같은 결과를 주려고 암호화해 잠시 보관하는 새 인증 값과 요청 IP 주소(횟수 제한 기록)를 저장합니다. 서버 진행을 받아 올 때(이어하기 뒤, 기기의 저장을 읽을 수 없을 때 등)는 복원 요청의 처리 결과(복원한 진행 사본 포함)를 저장합니다. 기기 옮기기 코드는 서버에만 있고 게임 화면에는 없으며, 쓰일 때만 코드의 해시와 기한, 암호화한 새 인증 값을 저장합니다</td><td>기기 분실·교체 때 기록 되찾기, 통신이 끊겨 다시 보낸 요청 처리, 부정 이용 방지</td><td>계약 이행</td></tr>
+          <tr><td>백업이 멈췄을 때의 선택</td><td>다른 기기에서 진행을 이어 해 이 기기의 백업이 멈추면 "이 기기 진행으로 계속"을 고를 수 있고, 기기의 저장이 다른 플레이어 번호에 묶여 있고 지금 계정의 서버 진행이 없으면 지금 계정에 다시 묶을 수 있습니다. 이때 요청 번호, 처리 결과(복원 번호, 다음 저장 번호, 상속 번호), 되돌리기에 쓰는 이전 진행 기준 기록(최대 3개), 덮어쓰기 전 다른 기기의 진행 사본을 저장합니다</td><td>진행을 잃지 않고 백업 잇기, 비정상 진행 확인</td><td>계약 이행</td></tr>
+          <tr><td>앱 정보</td><td>앱 버전 번호, 결제한 스토어(Google Play 또는 App Store). 모든 요청</td><td>버전 호환, 최소 버전 안내, 스토어별 결제 확인</td><td>계약 이행</td></tr>
+          <tr><td>접속 기록</td><td>마지막 접속 시각, 접속 횟수, 서버가 인정한 접속 시간 합계, 빚을 다 갚았는지 여부. 앱 시작, 화면 복귀, 10분마다, 화면이 켜진 동안 1분마다 보내는 확인 신호</td><td>접속 시간에 따라 생기는 봉투 보상 확인, 서비스 운영, 부정 이용 방지</td><td>계약 이행</td></tr>
+          <tr><td>접속 IP 주소</td><td>서버가 요청을 받을 때 보이는 주소. 첫 등록, 복구 코드 사용, 기기 옮기기 코드 사용 요청에서는 횟수 제한 기록에 주소를 함께 저장합니다</td><td>과도한 요청 제한, 부정 이용 방지</td><td>계약 이행</td></tr>
+          <tr><td>게임 진행 사본</td><td>저장 파일 사본(돈, 빚, 세대, 신분, 놀이 시간, 입은 옷과 데리고 다니는 친구, 게임 안 소비 기록, 경로별로 번 게임 돈 합계 등 게임 정보), 메인 이야기 진행 기록, 피버 상태, 새로 시작하기 직전의 최신 사본(새로 시작할 때만). 앱 시작, 화면 복귀, 승급, 상속, 앱 전환, 놀이 중 10분마다</td><td>진행 기록 보관, 광고 보상 상한 계산, 비정상 진행 확인</td><td>계약 이행</td></tr>
+          <tr><td>게임 안 행동 기록</td><td>게임 돈 소비 내역(분야, 금액, 대상, 단계), 경로별로 번 게임 돈 합계. 진행 사본을 올릴 때 함께</td><td>오지급 확인과 바로잡기, 비정상 진행 확인</td><td>계약 이행</td></tr>
+          <tr><td>진행 검사와 계정 신뢰 상태</td><td>진행 속도가 기준을 넘었을 때의 진행 요약, 판정 사유, 검사용 진행 사본. 저장 파일 형식 검사 결과, 가지지 않은 유료 옷·친구를 장착했는지와 체험 여부 판정, 계정 신뢰 상태(새 계정, 이전 계정, 승인, 제한)와 그 시각. 진행 사본을 올릴 때와 서버 함수를 처리할 때</td><td>비정상 진행과 변조 확인, 광고 보상 상한 조정</td><td>계약 이행</td></tr>
+          <tr><td>활동과 봉투 기록</td><td>활동 판(빚 갚기 한 판, 협상 등)의 종류와 시작 시각, 오늘의 마감 완료 날짜, 봉투 발급 번호와 시각, 사용 여부, 세대</td><td>광고 보상의 근거 확인(같은 판에 보상 한 번), 하루 한 번 제한</td><td>계약 이행</td></tr>
+          <tr><td>광고 보상 기록</td><td>광고 위치, 지급 번호, 지급 금액(게임 돈), 광고 회사의 보상 확인 정보(거래 번호), 광고 없이 받기 여부, 시각, 그때의 서버 설정 버전</td><td>보상 지급, 하루 상한, 중복 지급 방지</td><td>계약 이행(Google로 보내는 것은 6번 가의 두 동의)</td></tr>
+          <tr><td>광고 동의 기록</td><td>6번 가의 두 동의를 각각 켜거나 끈 기록(문구의 판 번호, 시각). 동의 화면이나 설정에서 바꿀 때</td><td>동의와 철회의 확인</td><td>6번 가 동의의 기록</td></tr>
+          <tr><td>서버 점검 중 광고 보상 확인 원문</td><td>서버를 점검하는 동안 도착한 Google의 광고 보상 확인 요청은 원문을 그대로 보관했다가 점검 뒤에 처리합니다: 플레이어 번호, 광고 지급 번호, 광고 거래 번호, 광고 단위, 보상 값, 시각, 서명</td><td>점검 때문에 광고 보상을 잃지 않게 함</td><td>계약 이행</td></tr>
+          <tr><td>정품 확인 결과</td><td>Android: Google Play Integrity 판정(앱이 Google Play에서 설치되고 정상 라이선스인지, 기기 무결성). iOS: Apple App Attest 기기 키 번호, 공개 키, 사용 횟수. 통과하면 유효 시각(6시간), 실패하면 판정 값이나 사유. 광고 보상, 피버, 진행 복원, 기기 옮기기에서 서버가 요청할 때</td><td>변조 앱과 부정 이용 방지</td><td>계약 이행</td></tr>
+          <tr><td>구매 기록</td><td>상품 번호와 그 상품이 주는 권한, Google Play 구매 토큰 또는 Apple 원거래 번호, 주문 번호, 구매 시각, 시험 구매 여부, 처리 상태(확인, 환불, 회수와 그 사유), 권한이 있는 플레이어 번호와 권한을 옮긴 시각, 상품을 처음 쓴 항목과 시각. 결제, 복원, 상품 첫 사용 때. 겹쳐 결제되어 새로 받을 것이 없는 Google 구매는 자동 환불 기록(주문 번호, 구매 토큰 원문, 상품, 처리 상태)을 따로 남깁니다. 상품이 일부라도 겹쳐 결제된 Google 구매는 환불 처리를 위해 관련 주문(최대 6건)의 실제 청구액, 통화, 주문 상태를 Google에서 받아 주문 번호와 함께 운영 장부에 저장합니다</td><td>상품 지급과 복원, 환불 확인, 중복 지급 방지, 청약철회 판단(처음 쓴 시각)</td><td>계약 이행. 법령상 보관은 7번의 법률</td></tr>
+          <tr><td>결제 직전 구매 예약과 결과 확인 중 기록</td><td>상품, 예약 시각, 기기가 만든 구매 흐름 번호, 상태(결제 전, 승인 대기, 결과 확인 중), Google 승인 대기는 구매 토큰, App Store는 앱 내려받기 거래 번호(아래 줄). 결제 화면을 열기 직전과 승인 대기를 알릴 때. 기기의 계정이 바뀐 뒤 남은 승인 대기는 이전 플레이어 번호를 함께 보내 원래 계정으로 처리합니다. App Store 구매의 결제 결과를 끝내 확인하지 못한 채 예약을 풀면 "결과 확인 중" 기록으로 약 30일 남기며, 그동안 같은 상품과 겹치는 상품은 살 수 없습니다</td><td>겹치는 상품의 중복 결제와 다른 기기의 동시 결제 막기, 같은 기기의 재시도 구분, 결과를 모르는 결제의 지급</td><td>계약 이행</td></tr>
+          <tr><td>Apple 앱 내려받기 거래 번호</td><td>App Store는 Apple 계정과 앱마다 번호(appTransactionId)를 줍니다. iOS 앱(iOS 16 이상)은 Apple이 서명한 앱 내려받기 기록을 기기에서 받아, App Store 구매를 시작하거나 승인 대기를 알릴 때 서버로 보내고, 서버는 그 가운데 이 번호만 예약 기록에 저장합니다. 결제가 확인되면 번호가 같았는지 여부만 운영 장부에 남깁니다. 이 기록을 얻지 못하면 결제 화면을 열지 않으며, 다시 구매를 누를 때 App Store 로그인 창이 뜰 수 있습니다</td><td>결제 결과를 모를 때 Apple 거래 이력을 조회해 지급하거나 예약 풀기, 중복 결제 방지</td><td>계약 이행</td></tr>
+          <tr><td>계정 표시 값과 Apple 결제 알림</td><td>App Store 구매를 예약할 때 계정 표시 값(플레이어 번호의 해시)과 플레이어 번호의 대응을 저장합니다. 서버는 Apple의 알림 기록을 6시간마다 조회해, 일회성 구매 알림의 거래 번호, 계정 표시 값, 상품, 알림 시각, 받은 시각, 처리 시각을 보관합니다. 게임에서 App Store 구매를 예약한 계정의 알림만 보관합니다</td><td>앱이 결제를 알리지 못해도 결제한 상품 지급, 결과를 모르는 예약의 정산</td><td>계약 이행</td></tr>
+          <tr><td>환불 관련 기록</td><td>6번 동의의 여부, 동의한 문구의 판 번호와 시각, 동의 철회, 환불로 회수한 건수와 사건 수, 이용 제한 상태, Apple에 보낸 소비 정보 답변 기록</td><td>5번 환불 회수와 이용 제한, 6번 제공</td><td>계약 이행(Apple 제공과 그 동의 기록은 6번 나의 두 동의)</td></tr>
+          <tr><td>계정 간 환불 이력 연결</td><td>환불 사건 기록(구매 토큰의 해시, 환불 확정 시각, 취소 여부)과 그 사건이 어느 계정에 묶이는지의 연결 기록(해시와 플레이어 번호). 구매가 복원이나 기기 옮기기로 다른 계정에 옮겨지면, 옮겨 준 계정의 구매(아직 환불되지 않은 것 포함)와 환불 사건을 받은 계정에도 연결합니다. 환불을 확인할 때와 구매를 옮길 때. 보관 기간은 7번</td><td>환불 뒤 계정을 바꿔 이용 제한을 피하는 것을 막음</td><td>계약 이행(부정 이용 방지)</td></tr>
+          <tr><td>스토어 알림 처리 기록</td><td>Apple이 보낸 서버 알림의 종류, 거래 번호, 처리 결과. 서버 점검 중에 받은 알림은 원문(Apple이 서명한 알림과 거래 정보: 거래 번호, 상품, 구매 시각, 계정 표시 값, 금액과 통화 등)을 보관했다가 처리합니다. 같은 알림을 두 번 처리하지 않기 위한 알림 번호도 남깁니다</td><td>환불 확인과 처리 증거</td><td>계약 이행. 법령상 보관은 7번의 법률</td></tr>
+          <tr><td>운영 장부</td><td>서버가 처리한 일의 기록: 등록, 진행 사본 올리기(순번, 사유, 검사 결과), 계정 삭제 요청과 취소, 광고 보상 발급과 지급(약속 금액, 실제 금액, 상한으로 잘린 금액, 광고 거래 번호), 구매 확인과 권한 옮김, 환불 회수와 이용 제한, 정품 확인 결과, 진행 검사와 신뢰 상태 판정, 상속 등 게임 처리. 대부분의 줄에 플레이어 번호와 시각</td><td>오지급 확인과 바로잡기, 문의 처리, 부정 이용 확인</td><td>계약 이행</td></tr>
+          <tr><td>문의</td><td>이메일 주소, 문의 내용, 알려 주신 고객 번호와 본인 확인 정보. 문의할 때</td><td>답변과 처리, 계정 삭제 요청의 본인 확인</td><td>계약 이행. 법령상 보관은 7번의 법률</td></tr>
+        </table></div>
+        <p>근거 칸의 "계약 이행"은 이용자가 요청한 게임 서비스(진행 백업, 결제와 상품 지급, 광고 보상, 문의 답변, 부정 이용 방지)를 제공하는 데 필요한 처리로, 개인정보 보호법 제15조 제1항 제4호에 따라 따로 동의를 받지 않고 처리합니다. 법령상 보관은 7번에 적은 법률에 따릅니다. 동의로 처리하는 것은 6번 가(AdMob 광고)와 6번 나(Apple 제공)의 제3자 제공과 국외 이전이며, 모두 선택 동의입니다.</p>
+        <p>구매할 때 게임은 플레이어 번호를 해시로 바꾼 계정 표시 값(원래 번호를 알 수 없는 값)을 Google Play 또는 App Store에 함께 보내, 다른 계정의 구매가 잘못 연결되지 않게 합니다. 결제 카드 정보는 Google Play와 App Store가 직접 처리하며 회사는 받지 않습니다. App Store 구매는 위 표처럼 회사 서버가 이 표시 값과 플레이어 번호의 대응을 함께 저장합니다. 결제 금액은 구매 기록에 저장하지 않습니다. 다만 겹쳐 결제된 Google 주문의 청구액과 통화는 위 표처럼 운영 장부에 저장하며, 서버 점검 중에 보관하는 Apple 알림 원문에는 금액과 통화가 들어 있을 수 있습니다.</p>
       </section>
-      <section><h2>Google Play가 처리하는 정보</h2>
-        <p>게임 설치와 추가 이야기 콘텐츠 내려받기는 Google Play가 처리합니다. 이 과정에서 Google이 처리하는 정보는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</p>
+
+      <section><h2>기기 안 정보와 백업, 알림</h2>
+        <p>게임 진행은 기기 안에 암호화해 저장합니다. 저장 파일에는 진행 내용과 함께 플레이어 번호, 저장·복원·상속 번호가 들어갑니다. 같은 앱 저장 공간에는 신원 파일(플레이어 번호, 고객 번호, 서버 접속용 인증 값), 저장 파일을 여는 기기 키, 복구 코드로 이어하기 전의 신원과 저장 사본, 설정 값(동의 표시, 처리 중인 구매 알림 등)도 있습니다.</p>
+        <p>Android 자동 백업이나 기기 이전, iOS의 iCloud 백업 같은 기기 백업을 쓰면, 운영체제가 위 파일들을 이용자 본인의 Google 계정이나 iCloud 백업, 또는 새 기기로 옮길 수 있으며, 그것을 복원한 기기는 같은 계정으로 이어집니다. 설치 번호와 잠금 파일은 백업에서 제외합니다. 이 백업은 Google 또는 Apple이 이용자의 기기 설정에 따라 처리하며 회사는 볼 수 없습니다.</p>
+        <p>금고가 가득 찼을 때 알려 드리는 알림 한 종류만 있습니다. 알림 예약과 내용은 기기 안에서만 처리하며 회사나 다른 곳으로 보내지 않습니다. 알림 권한은 금고가 처음 가득 찬 것을 보신 뒤 한 번만 묻고, 거절해도 게임에는 영향이 없습니다. 알림은 기기 설정에서 끌 수 있습니다.</p>
+        <p>게임 설치, 업데이트, 추가 이야기 콘텐츠 내려받기는 Google Play 또는 App Store가 처리하며, 그 정보는 각 회사의 방침(<a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>)을 따릅니다.</p>
       </section>
-      <section><h2>문의할 때</h2>
-        <p>이메일로 문의하시면 보내신 이메일 주소와 문의 내용을 답변과 처리에만 씁니다. 문의 처리 기록은 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 3년간 보관한 뒤 지웁니다. 삭제를 원하시면 같은 주소로 요청해 주세요. 법에 따라 보관해야 하는 기간에는 그 사실을 알려 드립니다.</p>
+
+      <section><h2>광고</h2>
+        <p>게임은 이용자가 보상을 받기로 직접 고른 경우에만 보상형 광고를 보여 줍니다. 광고 회사 Google AdMob의 SDK는 광고 제공, 광고 성과 측정, 분석, 부정 사용 방지를 위해 다음을 수집하고 처리합니다: IP 주소(대략적 위치 추정에 쓰일 수 있음), 앱 실행·탭·동영상 시청 같은 앱 이용 상호작용과 본 광고, 앱 실행 시간·멈춤 비율·전력 사용 같은 진단과 성능 정보, 기기 식별자(Android 광고 ID와 앱 세트 ID, iOS의 앱·개발자 범위 식별자). 게임은 iOS에서 앱 추적 허용을 요청하지 않습니다. 광고 회사의 처리는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따르며, Google에 제공하는 내용은 6번 가에 적었습니다.</p>
+        <p>광고 시청 보상은, 게임이 광고를 요청할 때 플레이어 번호와 광고 지급 번호를 광고 회사에 함께 보내고 광고 회사가 시청이 끝난 뒤 이 값과 광고 거래 번호를 회사 서버로 보내 준 뒤에만 지급합니다. "광고 없이 받기" 구매 권한으로 받는 보상은 광고를 보지 않으므로 서버가 권한을 확인한 뒤 바로 지급하고, 광고 회사로 보내지 않습니다.</p>
+        <ul>
+          <li>유럽경제지역, 영국, 스위스 등 동의가 필요한 지역에서는 회사의 동의 화면에서 동의한 뒤 광고를 준비할 때 Google의 동의 화면으로도 묻습니다.</li>
+          <li>광고 ID는 기기 설정에서 재설정하거나 삭제할 수 있고, 맞춤 광고를 끌 수 있습니다.</li>
+          <li>처음 보상형 광고 버튼을 누를 때 회사의 동의 화면에서 6번 가의 두 동의(제3자 제공, 국외 이전)를 모두 한 경우에만 광고 SDK를 시작합니다. 하나라도 거부하면 광고 보상만 받을 수 없고, 설정에서 각 동의를 철회할 수 있습니다.</li>
+          <li>온라인 기능이 꺼져 있으면 광고 SDK를 시작하지 않고, 켜져 있다가 끄면 새 광고 요청을 보내지 않습니다.</li>
+        </ul>
       </section>
+
+      <section><h2>환불 확인과 이용 제한</h2>
+        <p>회사 서버는 6시간마다 Google Play의 취소·환불 구매 목록과 Apple의 환불 내역을 조회하고, Apple의 서버 알림도 받습니다. 환불이 확인되면 그 상품과 그 상품으로 받은 혜택을 회수합니다.</p>
+        <p>받은 상품을 환불하면, 회수가 앱에 반영되었다는 확인이 올 때까지 활동 시작, 봉투, 광고 보상, 피버, 이야기 진행, 상속, 새 구매를 제한합니다. 그동안 올라온 진행 저장은 보관만 하고 그 진행을 인정하지 않으며, 새로 시작한 저장은 받지 않습니다. 구매 확인, 구매 복원, 권한 목록 받기, 계정 삭제, 설정은 계속 쓸 수 있습니다. 확정 시각이 3일 안에 모인 환불은 한 사건으로 보며, 두 번째 사건부터는 제한을 풀지 않습니다(영구 제한). 받지 않았거나 쓰지 않은 상품을 구매 뒤 7일 안에 환불한 경우(스토어 처리 시간을 고려해 3일을 더 봐줌), 시험 구매, 개발자 환불은 회수만 하고 제한하지 않습니다.</p>
+        <p>구매가 복원이나 기기 옮기기로 다른 계정에 옮겨지면, 옮겨 준 계정의 환불 사건도 받은 계정으로 이어 함께 셉니다. 옮겨 준 계정이 앞서 다른 계정에서 이어받은 것도 함께이며, 옮길 때 그 계정이 가지고 있던 구매가 나중에 환불되어도 셉니다. 같은 환불은 한 번만 세고, 원래 환불이 취소되면 받은 계정의 제한도 다시 계산해 함께 풉니다. 옮겨 준 계정을 삭제해도 받은 계정의 연결은 남지만 삭제한 계정의 플레이어 번호는 남지 않습니다. 이때 쓰는 정보는 환불 사건 식별자(구매 토큰 해시)와 연결 기록이며, 목적은 환불 뒤 계정을 바꿔 제한을 피하는 것을 막는 것입니다. 처리 근거는 계약 이행(부정 이용 방지)이고, 보관 기간은 7번에 따릅니다.</p>
+        <p>결제 결과를 확인하지 못한 구매가 남아 있는 동안(2번의 구매 예약과 "결과 확인 중" 기록)에는 서버가 같은 상품과 겹치는 상품의 새 구매를 자동으로 받지 않습니다. 또 App Store에서 확인이 끝나지 않은 예약, 승인 대기, "결과 확인 중" 기록이 합해 5개가 되면 App Store의 새 구매는 상품과 관계없이 받지 않고 고객센터를 안내합니다. 이 결정에 대해서도 아래 방법으로 설명과 검토를 요구할 수 있습니다.</p>
+        <p>이 제한은 스토어 환불 기록과 구매·사용 기록에 따라 서버가 자동으로 정합니다. 이용자는 고객 번호와 함께 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>으로 그 결정의 설명과 담당자의 검토를 요구할 수 있습니다.</p>
+      </section>
+
+      <section><h2>제3자 제공</h2>
+        <p>회사는 아래 두 경우에만 개인정보를 제3자에게 제공합니다. 두 곳 모두 국외에 있어 제공에는 국외 이전이 따르므로, 경우마다 ① 제3자 제공 동의와 ② 국외 이전 동의를 따로 받습니다. 두 칸은 처음에 모두 꺼져 있고, 두 동의가 모두 있을 때만 보내며, 하나라도 거부하거나 철회하면 보내지 않습니다. 회사는 동의마다 동의 여부, 문구의 판 번호, 시각을 기록합니다.</p>
+        <h3>가. Google: AdMob 보상형 광고(선택 동의)</h3>
+        <p>처음 보상형 광고 버튼을 누를 때 회사의 동의 화면에서 아래 두 동의를 따로 고를 수 있습니다. 두 동의가 모두 있기 전에는 광고 SDK를 시작하지 않으며, Google로 아무것도 보내지 않습니다.</p>
+        <div class="box">
+          <h3>① 제3자 제공 동의(선택)</h3>
+          <p>제공받는 자: Google LLC(미국, 개인정보 문의 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>). Google은 AdMob에서 회사와 별개로 처리 방법을 정하는 독립된 개인정보처리자입니다(<a href="https://support.google.com/admob/answer/7666366">Google 설명</a>).</p>
+          <p>제공 목적: Google의 보상형 광고 제공, 광고 성과 측정, 분석, 부정 사용 방지. 회사의 광고 시청 확인</p>
+          <p>제공 항목: 4번의 광고 SDK 수집 항목(IP 주소, 앱 이용 상호작용과 본 광고, 진단과 성능 정보, 기기 식별자), 보상 확인용 플레이어 번호와 광고 지급 번호</p>
+          <p>보유·이용 기간: Google은 정보의 종류와 수집 이유에 따라 보관 기간을 달리 정합니다(<a href="https://policies.google.com/technologies/retention">Google 보관 정책</a>). 공개된 예로 광고 서버 기록은 9개월 뒤 IP 주소 일부를, 18개월 뒤 쿠키 정보를 지워 익명화하며, 보안·부정 방지·금융 기록 보관·법 준수 같은 목적의 정보는 더 오래 보관될 수 있습니다. 이 기준은 제공 항목 전체의 삭제 기한이 아닙니다. 플레이어 번호와 광고 지급 번호를 포함한 각 제공 항목의 개별 보유·이용 기간은 확인한 Google 공개 문서에 제시되어 있지 않습니다.</p>
+        </div>
+        <div class="box">
+          <h3>② 국외 이전 동의(선택)</h3>
+          <p>이전받는 자: Google LLC(미국, 개인정보 문의 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>). Google은 AdMob에서 회사와 별개로 처리 방법을 정하는 독립된 개인정보처리자입니다(<a href="https://support.google.com/admob/answer/7666366">Google 설명</a>).</p>
+          <p>이전되는 나라: Google 데이터 센터가 있는 미국, 칠레, 벨기에, 덴마크, 핀란드, 독일, 아일랜드, 네덜란드, 노르웨이, 영국, 대만, 일본, 싱가포르, 말레이시아(<a href="https://datacenters.google/locations/">Google 데이터 센터 위치</a>)</p>
+          <p>이전 시기와 방법: 동의한 뒤 광고를 준비하고 요청하고 볼 때 앱의 광고 SDK가 Google 서버로 암호화된 통신(HTTPS)으로 보냅니다.</p>
+          <p>이전 항목, 목적, 보유 기간: ①과 같습니다.</p>
+        </div>
+        <p>거부와 철회: 두 동의 각각을 거부할 권리가 있습니다. 하나라도 거부하면 광고 보상만 받을 수 없고, 그 밖의 게임 이용에는 영향이 없습니다. 동의한 뒤에도 설정에서 두 동의 각각을 언제든 철회할 수 있으며, 하나라도 철회하면 앱은 광고 SDK로 새 요청을 보내지 않습니다. 유럽경제지역, 영국, 스위스 등에서는 Google의 동의 화면도 함께 나옵니다.</p>
+        <h3>나. Apple: 환불 요청 시 지급·사용 기록(선택 동의)</h3>
+        <p>App Store에서 구매할 때 구매 확인 창에서 아래 두 동의를 따로 고를 수 있습니다. 동의하지 않아도 결제와 게임 이용에 아무 불이익이 없습니다. 두 동의를 모두 한 이용자의 App Store 구매에만 적용하며, Google Play 구매에 대해서는 Google에 보내지 않습니다.</p>
+        <div class="box">
+          <h3>① 제3자 제공 동의(선택)</h3>
+          <p>제공받는 자: Apple Inc.(미국, 개인정보 문의 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>)</p>
+          <p>제공 목적: Apple의 환불 심사 판단 자료</p>
+          <p>제공 항목: 그 구매의 지급 여부, 사용 여부(처음 쓴 기록이 있는지), 구매 전에 상품의 모습과 능력 수치를 보여 주었다는 사실, 회사의 환불 의견. 이름, 연락처, 플레이어 번호는 보내지 않습니다.</p>
+          <p>보유·이용 기간: Apple은 환불 요청 처리를 위해 이용자의 동의를 받아 개발자로부터 구매 사용 여부 등의 정보를 받을 수 있다고 설명합니다(<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store 개인정보 고지</a>). 다만 회사가 제공하는 지급 여부, 사용 여부, 구매 전 상품 안내 사실, 환불 의견 각각의 보유·이용 기간과 삭제 시점은 확인한 Apple 공개 문서에 제시되어 있지 않습니다. 회사가 보관하는 동의 기록은 Apple이 보관하는 자료와 별개이며, 두 동의 각각의 여부, 문구 판 번호와 시각을 계정 삭제 때까지 보관합니다.</p>
+        </div>
+        <div class="box">
+          <h3>② 국외 이전 동의(선택)</h3>
+          <p>이전받는 자: Apple Inc.(미국, 개인정보 문의 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>)</p>
+          <p>이전되는 나라: 미국(Apple Inc.가 저장. 유럽경제지역, 영국, 스위스 이용자의 정보는 아일랜드의 Apple Distribution International Limited가 관리)</p>
+          <p>이전 시기와 방법: 이용자가 Apple에 환불을 요청하고 Apple이 소비 정보를 요청할 때, 회사 서버가 Apple 서버로 암호화된 통신(HTTPS)으로 보냅니다. 온라인 기능을 꺼도 동의를 철회하기 전에는 보냅니다.</p>
+          <p>이전 항목, 목적, 보유 기간: ①과 같습니다.</p>
+        </div>
+        <p>거부와 철회: 두 동의 각각을 거부할 권리가 있으며, 거부해도 불이익이 없습니다. 동의한 뒤에는 고객 번호와 함께 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>으로 요청하거나, 앱 버전 1.0.9부터 설정 화면에서 두 동의 각각을 철회할 수 있습니다. 하나라도 철회를 기록한 뒤 오는 요청에는 보내지 않습니다.</p>
+        <p>받지 않았거나 쓰지 않은 상품을 구매 뒤 7일 안에 환불하는 경우(스토어 처리 여유 3일 포함)에는 거절 의견을 보내지 않습니다.</p>
+      </section>
+
+      <section><h2>보관 기간과 파기</h2>
+        <div class="tbl"><table>
+          <tr><th>정보</th><th>보관 기간</th></tr>
+          <tr><td>플레이어 번호, 고객 번호, 설치 번호, 인증 값과 복구 코드의 해시</td><td>계정 삭제 때까지(삭제 예약 7일 뒤 삭제)</td></tr>
+          <tr><td>복구·기기 옮기기 때 암호화해 보관한 인증 값, 진행 복원 요청 처리 결과</td><td>복구와 복원 요청은 요청 때부터 하루. 기기 옮기기 코드는 만든 때부터 24시간 쓸 수 있고, 기한이 지나고 하루 뒤 기록과 암호화 인증 값을 삭제</td></tr>
+          <tr><td>백업이 멈췄을 때의 선택 기록</td><td>요청 처리 결과는 앱이 적용을 확인하거나 그 기기의 다음 백업이 받아들여지면 지우고, 확인이 오지 않으면 계정 삭제 때까지. 이전 진행 기준 기록은 최대 3개(새로 생기면 오래된 것부터 지움), 계정 삭제 때까지. 덮어쓰기 전 다른 기기의 진행 사본은 7일</td></tr>
+          <tr><td>광고 동의 기록</td><td>계정 삭제 때까지</td></tr>
+          <tr><td>서버 점검 중 보관한 광고 보상 확인 원문</td><td>지금 있는 계정(또는 그 계정의 광고 발급 기록)에 이어지는 원문은 처리될 때까지 보관하며, 끝내 처리하지 못하면 계정 삭제 때까지 남음. 처리를 마친 것(지급 또는 거절)과 어느 계정에도 이을 수 없는 것은 받은 때부터 90일이 지나면 삭제. 어느 계정에도 이을 수 없어 처리하지 못한 채 지운 것은 건수만 원문과 번호 없이 운영 장부에 남김. 계정을 삭제하면 그 계정의 원문을 함께 삭제</td></tr>
+          <tr><td>접속 기록</td><td>최신 값만 덮어씀. 계정 삭제 때까지</td></tr>
+          <tr><td>앱 정보</td><td>회사 데이터베이스에 따로 쌓지 않음(요청 처리에만 씀. 결제한 스토어는 구매 기록 기간)</td></tr>
+          <tr><td>게임 진행 사본</td><td>최신 1개와 최근 7일 안 날짜별 사본. 새로 시작하기 직전 사본은 최대 3개, 각각 7일. 30일 넘게 접속하지 않으면 날짜별 사본은 지우고 최신 1개만 남김. 메인 이야기 진행과 피버 상태는 계정 삭제 때까지</td></tr>
+          <tr><td>진행 검사용 사본과 검사 기록</td><td>검사용 사본 90일(최대 10개). 처리가 끝난 판정 기록은 기록한 때부터 90일, 처리되지 않은 판정 기록은 최대 1년</td></tr>
+          <tr><td>계정 신뢰 상태와 그 판정을 적은 장부 줄</td><td>계정 삭제 때까지</td></tr>
+          <tr><td>게임 안 행동 기록(날짜별 기록)</td><td>30일. 같은 내용이 진행 사본 안에도 있어 진행 사본 기간 동안 함께 남음</td></tr>
+          <tr><td>활동과 봉투 기록</td><td>90일</td></tr>
+          <tr><td>광고 보상 기록</td><td>지급 기록은 만든 때, 받음 확인, 만료, 처음 내려준 때 중 가장 늦은 시각부터 90일 뒤 지움. 다만 아직 받지 않은 보상, 만료 뒤 60일 안에 되살릴 수 있는 보상, 진행 검사가 아직 계산에 쓰는 보상은 남김. 발급 기록은 90일 뒤 지우되 연결된 지급 기록이 남아 있거나 점검 중 보관한 그 광고의 확인 원문이 처리를 기다리면 함께 남김. 같은 정산 보상을 두 번 받지 못하게 하는 표시(취소되지 않은 것)는 계정 삭제 때까지. 환불 회수로 금액을 줄인 수입 2배 광고 보상 기록(취소된 것 제외)은 회수 내용을 확인하기 위해 계정 삭제 때까지</td></tr>
+          <tr><td>정품 확인 결과</td><td>유효 시각은 최신 값만 덮어씀. iOS 기기 키 정보는 계정 삭제 때까지. 판정 결과 줄은 운영 장부 기간</td></tr>
+          <tr><td>요청 횟수 제한 기록(첫 등록, 복구, 기기 옮기기는 IP 주소 포함)</td><td>2일(제한 구간이 시작된 때부터)</td></tr>
+          <tr><td>결제 직전 구매 예약과 결과 확인 중 기록(구매 흐름 번호, Apple 앱 내려받기 거래 번호 포함)</td><td>결제가 확인되거나 취소되면 삭제. 기한(결제 전 Google 예약은 30분)이 지난 예약은 그 계정의 다음 구매 확인 때 삭제. Google 승인 대기는 Google이 최종 상태를 알려 줄 때까지. 결과를 모르는 App Store 예약은 Apple 기록에서 결제가 없음을 확인할 때까지(보통 약 이틀) 두고, 이어 "결과 확인 중" 기록을 30일 남긴 뒤 다시 확인해 삭제. Apple 조회가 되지 않는 등 확인할 수 없으면 확인될 때까지 더 남음. 계정 삭제 때 삭제</td></tr>
+          <tr><td>계정 표시 값과 플레이어 번호의 대응</td><td>계정 삭제 때까지</td></tr>
+          <tr><td>Apple 결제 알림 보관(거래 번호, 계정 표시 값, 상품, 시각)</td><td>알림 시각부터 200일. 계정을 삭제하면 함께 삭제</td></tr>
+          <tr><td>구매 기록</td><td>계정이 있는 동안 보관. 계정을 지우면 플레이어 번호와 Google Play 구매 토큰을 뗀 사본(주문 번호, 구매 토큰의 해시, 상품과 권한, 구매 시각, 시험 구매 여부, 확인 여부, 환불과 회수 시각과 사유, 서버 기록을 만든 시각, 처음 쓴 항목과 시각, 사본을 만든 시각)을 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 구매 시각부터 5년(1,827일) 보관한 뒤 지움. App Store 구매는 Apple 원거래 번호가 주문 번호이므로 이 사본에 주문 식별자로 남음. 환불 확인 기록은 구매 토큰 원문 대신 해시로 저장해 5년(1,827일), 주인을 찾지 못한 환불 기록과 확인 지연 기록(주문 번호만, 없으면 건수만)은 기록한 때부터 5년(1,827일). 환불 사건 기록(구매 토큰의 해시, 확정 시각, 취소 여부, 갱신 시각, 갱신 번호만 있고 구매 토큰 원문과 플레이어 번호는 없음)은 연결된 계정이 있거나 그 구매의 기록이 남아 있는 동안 보관하고, 둘 다 없으면 환불이 확정된 시각부터 5년(1,827일) 뒤 삭제함. 계정을 삭제하면 계정과의 연결 정보는 지우고 사건 기록은 확정 시각부터 5년까지 남음. Google 자동 환불 기록(주문 번호, 구매 토큰 원문, 상품, 처리 상태)은 기록한 때부터 5년(1,827일) 뒤 삭제하며, 계정을 지워도 플레이어 번호 없이 그 기간 동안 남김</td></tr>
+          <tr><td>환불 관련 기록(동의, 철회, 환불 건수, 이용 제한, 소비 정보 답변, 그 계정의 환불 이력 연결)</td><td>계정 삭제 때까지</td></tr>
+          <tr><td>스토어 알림 처리 기록(Apple 거래 번호 포함)</td><td>계정에 연결된 기록은 계정 삭제 때까지(계정이 있으면 5년이 지나도 남고, 삭제하면 함께 삭제). 계정을 알 수 없거나 계정 삭제와 겹쳐 플레이어 번호 없이 남는 기록은 기록한 때부터 5년(1,827일) 뒤 삭제</td></tr>
+          <tr><td>서버 점검 중 보관한 Apple 알림 원문과 처리한 알림 번호</td><td>원문은 처리를 마친 뒤(여러 번 실패해 처리를 멈춘 것 포함) 90일, 처리를 기다리는 것은 처리될 때까지. 원문에는 플레이어 번호가 없고 거래 번호와 계정 표시 값이 들어 있으며, 계정을 삭제해도 이 기간까지 남음. 처리한 알림 번호는 200일</td></tr>
+          <tr><td>운영 장부</td><td>계정 삭제 때까지. 계정 삭제 때 그 플레이어 번호의 줄을 모두 지움(겹쳐 결제된 주문의 청구액과 통화 포함). 계정을 알 수 없거나 계정 삭제와 겹쳐 플레이어 번호 없이 남는 줄(주문 번호, 금액, 거래 번호, 상품, 처리 결과, 운영 기록 등)은 기록한 때부터 5년(1,827일) 뒤 지움. 그중 점검 중 광고 확인 원문의 처리에 관한 줄은 90일 뒤 지우며, 그 원문이 아직 처리되지 않은 채(대기 또는 실패) 남아 있으면 원문이 처리되거나 삭제된 뒤에 지움</td></tr>
+          <tr><td>문의 메일과 처리 기록</td><td>소비자 불만 또는 분쟁 처리에 관한 기록 3년. 진행 중인 분쟁이나 법적 요청과 관련된 메일은 사건이 끝날 때까지</td></tr>
+          <tr><td>배포 전 점검용 암호화 사본</td><td>서버를 배포하기 전 점검과 되돌리기를 위해 서버 데이터베이스 일부(플레이어 번호, 진행 저장, 구매·광고 보상·환불 상태 등. 구매 토큰, 주문 번호, 고객 번호, 인증 해시는 빼고)를 담당자 컴퓨터에 암호화해 만들 수 있으며, 만든 지 만 6일이 지나면 지워 7일 안에 삭제함. 이 사본으로 되돌린 경우 그 사이 삭제가 끝난 계정은 다시 지움</td></tr>
+        </table></div>
+        <p>회사 서버 데이터베이스의 정보는 매일 한 번(한국 시각 새벽 4시) 도는 정리 작업이 위 기간이 지나면 다시 살릴 수 없는 방법으로 지웁니다. 하루에 지울 수 있는 양에 한도가 있어 지울 양이 많거나 처리가 실패하면 기간보다 늦게 지워질 수 있으며, 남은 것은 다음 실행에서 이어 지웁니다. 문의 메일함(Gmail)의 메일은 받을 때 빚더미 라벨을 붙이고, 담당자가 매월 한 번 라벨 기준으로 3년이 지난 메일을 지웁니다. 분쟁이나 법적 요청과 관련된 메일은 사건이 끝날 때까지 남깁니다.</p>
+      </section>
+
+      <section><h2>계정 삭제</h2>
+        <p>두 가지 방법이 있습니다. 어느 쪽이든 7일 뒤 삭제로 예약하고, 그 7일 안에는 취소할 수 있습니다. 자세한 방법은 <a href="https://qwove.com/debtboss/delete/">계정 삭제 안내</a>에 있습니다.</p>
+        <ul>
+          <li>게임 안(앱 버전 1.0.9부터): 온라인 기능을 켠 상태에서 설정 &gt; 계정·개인정보 &gt; 계정 삭제를 누른 뒤 "삭제 요청", 이어서 "요청하기"를 누릅니다. 7일 안에는 같은 화면에서 취소할 수 있습니다.</li>
+          <li>메일: 앱이 없거나 온라인 기능을 쓸 수 없으면 고객 번호와 본인 확인 정보를 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>으로 보내 주세요. 본인 확인 뒤 7일 뒤 삭제로 예약하고 결과를 메일로 알려 드리며, 7일 안에는 메일로 취소할 수 있습니다.</li>
+        </ul>
+        <p>예약 7일 뒤 매일 정리 작업이 서버의 플레이어 번호와 고객 번호, 인증 값과 복구 코드의 해시, 접속 기록, 진행 사본(새로 시작 전 사본 포함), 메인 이야기와 피버 기록, 행동 기록, 활동과 봉투 기록, 진행 검사 기록과 계정 신뢰 상태, 광고 보상 기록, 정품 확인 정보, 환불 관련 기록, 그 계정의 스토어 알림 처리 기록, 운영 장부를 지웁니다(보통 7일이 지난 뒤 첫 실행에서 지우며, 같은 때 구매 처리가 겹치거나 지울 양이 많으면 다음 실행으로 넘어갑니다). 요청 횟수 제한 기록은 7번의 기간(2일)이 지나면 지워집니다. 지운 정보는 서버 백업과 배포 전 점검용 암호화 사본에 최대 7일 더 남은 뒤 없어집니다(7번, 9번). 이때 환불 이력 연결, 광고 동의 기록, 구매 예약과 결과 확인 중 기록, 계정 표시 값의 대응과 Apple 결제 알림 보관, 서버 점검 중 보관한 광고 보상 확인 원문, 백업 선택 기록도 지우고, 다른 계정의 기록에 적힌 이 계정의 플레이어 번호도 지웁니다.</p>
+        <p>법이 보관을 요구하는 구매 기록은 플레이어 번호와 Google Play 구매 토큰을 뗀 사본만 7번의 기간 동안 따로 보관한 뒤 지웁니다(App Store 구매는 주문 번호인 Apple 원거래 번호가 남음). 산 상품은 스토어 구매 기록으로 남아, 삭제 뒤 새로 시작해 같은 스토어 계정으로 구매를 복원하면 새 플레이어 번호에 다시 연결됩니다. 이때 같은 주문 번호의 보관 사본이 기간 안에 있으면 청약철회 판단을 위해 처음 쓴 기록을 되살립니다. 다른 플레이어 번호로 옮겨 간 구매는 지금 주인의 기록이므로 남기고, 지운 계정의 플레이어 번호만 지웁니다. 삭제 뒤 늦게 도착한 광고 보상 확인은 처리하지 않고 기록에도 남기지 않습니다. 문의 기록은 7번의 기간 동안 보관합니다. 위 구매 기록 사본에는 구매 토큰의 해시가 남습니다. 7번의 환불 사건 기록, Google 자동 환불 기록(구매 토큰 원문 포함), 서버 점검 중 보관한 Apple 알림 원문은 플레이어 번호 없이 7번의 기간 동안 남습니다. 삭제 뒤 도착한 광고 보상 확인이라도 서버 점검 중이면 7번의 원문 보관 기간 동안 남을 수 있습니다.</p>
+        <p>기기 안 저장은 계정 삭제로 지워지지 않으며 앱을 지우면 지워집니다. 온라인 기능을 끄는 것만으로는 서버 기록이 지워지지 않습니다. 3번의 기기 백업에 들어간 파일도 계정 삭제로 지워지지 않으며, Google 계정이나 iCloud의 백업 설정에서 지울 수 있습니다.</p>
+      </section>
+
+      <section><h2>처리 위탁과 국외 이전</h2>
+        <p>아래 업체는 회사를 대신해 게임 서비스 제공(계약 이행)에 필요한 처리를 하거나 정보를 보관하며, 모두 국외 이전을 함께 뜻합니다. 6번의 Google AdMob과 Apple 제공은 위탁이 아니라 제3자 제공이며 6번에 따로 적었습니다.</p>
+        <div class="box">
+          <h3>Supabase: 서버와 데이터베이스 운영</h3>
+          <p>업체와 연락처: Supabase Pte. Ltd.(싱가포르, 서버 서비스 계약 상대이자 주 처리자), Supabase, Inc.(미국, 기술 지원과 운영), Supabase가 쓰는 하위 처리자(호스팅 Amazon Web Services 등, <a href="https://supabase.com/legal/customer-resources/subprocessor-list">목록</a>). 개인정보 문의 privacy@supabase.io</p>
+          <p>나라: 데이터베이스, 백업, 앱 요청과 매일 정리·환불 조회를 처리하는 서버 함수는 대한민국 서울(ap-northeast-2). Apple 서버 알림과 광고 보상 확인은 보내는 쪽에서 가까운 Supabase 지역에서 처리될 수 있습니다(일본, 대한민국, 인도, 싱가포르, 호주, 캐나다, 미국, 독일, 스위스, 아일랜드, 영국, 프랑스, 브라질, <a href="https://supabase.com/docs/guides/functions/regional-invocation">Supabase 지역 목록</a>). 서비스 운영과 보안을 위한 요청 기록은 Supabase 문서상 유럽연합 안의 Supabase 데이터 센터에 보관하며(구체적인 나라는 Supabase가 밝히지 않음), Supabase 계약(DPA 6.1)상 Supabase와 하위 처리자가 시설을 둔 미국, 싱가포르, 헝가리에서도 처리될 수 있습니다(<a href="https://supabase.com/legal/customer-resources/subprocessor-list">하위 처리자 목록</a> 2026-10-12). 회사가 지원을 요청하거나 보안 사고가 나면, 하위 처리자 목록상 지원을 맡은 Supabase, Inc.(미국)와 Supabase Pte. Ltd.(싱가포르)의 인력이 필요한 범위에서 조회할 수 있습니다. Supabase는 지원 인력이 전 세계에 분포해 있다고 밝히며 구체적인 나라는 밝히지 않습니다(Supabase 데이터 거주·이전 FAQ 2026-10-06 판).</p>
+          <p>항목: 2번 표의 서버 저장 항목, 서버 요청 기록(IP 주소가 들어갈 수 있음)</p>
+          <p>시기와 방법: 게임이 서버에 접속할 때마다 암호화된 통신(HTTPS)으로 전송. 지원 인력의 조회는 지원 요청이나 보안 사고 때만</p>
+          <p>보유·이용 기간: 서버 데이터베이스의 항목별 보관 기간은 7번과 같습니다. 회사가 쓰는 Supabase Pro 요금제의 요청 기록과 매일 백업은 각각 7일 보관하며, 시점 복구 기능은 쓰지 않습니다. 프로젝트가 삭제되거나 회사의 Supabase 계정이 삭제·종료되면 Supabase는 그 사건일부터 30일 안에 백업과 하위 처리자의 사본을 포함한 관련 데이터를 삭제합니다. 다만 시스템 기록에 든 데이터는 같은 사건일부터 최대 365일까지 표준 보관 일정에 따라 남을 수 있고, 적용 법률이 더 긴 보관을 요구하면 그 기간 동안 보관됩니다. 이렇게 남는 데이터는 법 준수에 필요한 경우를 제외하고 복원하거나 적극적으로 처리하지 않으며, 보관 기간이 끝나면 삭제합니다(<a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase DPA 11.2</a>).</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC: Google Play 결제 확인과 환불 조회, Play Integrity 정품 확인</h3>
+          <p>업체와 연락처: Google LLC(미국), 개인정보 문의 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>나라: Google 데이터 센터가 있는 미국, 칠레, 벨기에, 덴마크, 핀란드, 독일, 아일랜드, 네덜란드, 노르웨이, 영국, 대만, 일본, 싱가포르, 말레이시아(<a href="https://datacenters.google/locations/">Google 데이터 센터 위치</a>)</p>
+          <p>항목: 구매 토큰, 주문 정보, 계정 표시 값(플레이어 번호의 해시), 정품 확인 요청과 판정, 겹쳐 결제된 주문의 환불 요청(주문 번호)</p>
+          <p>시기와 방법: 결제와 복원 때, 환불 조회(6시간마다), 정품 확인 때 암호화된 통신으로 전송. 겹쳐 결제된 주문의 자동 환불 요청은 서버가 그 주문을 처리할 때 보냅니다.</p>
+          <p>보유·이용 기간: Google은 결제 관련 정보를 세금·회계·분쟁 해결 같은 사유로 오래 보관할 수 있다고 설명하지만(<a href="https://policies.google.com/technologies/retention">Google 보관 정책</a>), 이 게임이 보내는 구매 토큰, 주문 정보, 계정 표시 값, 환불 요청 정보 각각의 보관 기간은 확인한 공개 문서에 제시되어 있지 않습니다. Play Integrity가 수집하는 정보는 Google이 정한 고정 보관 기간이 지난 뒤 삭제되며, 해당 공식 문서는 그 기간의 길이를 밝히지 않습니다.</p>
+        </div>
+        <div class="box">
+          <h3>Apple Inc.: App Store 결제 확인과 환불 조회, App Attest 정품 확인</h3>
+          <p>업체와 연락처: Apple Inc.(미국), 개인정보 문의 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a></p>
+          <p>나라: 미국(Apple Inc.가 저장. 유럽경제지역, 영국, 스위스 이용자의 정보는 아일랜드의 Apple Distribution International Limited가 관리)</p>
+          <p>항목: 구매 거래 정보, 계정 표시 값(플레이어 번호의 해시), 기기 인증 요청, 앱 내려받기 거래 번호, 거래 번호(거래 이력과 알림 기록 조회)</p>
+          <p>시기와 방법: 결제와 복원 때, 환불 조회(6시간마다), 정품 확인 때 암호화된 통신으로 전송. 결제 결과를 확인하지 못한 구매는 구매 요청 때와 6시간마다 도는 예약 작업에서 거래 이력을 조회합니다.</p>
+          <p>보유·이용 기간: Apple은 App Store의 구입·다운로드와 연계된 정보를 지역별 재무 보고 법률이 정한 기간 동안 보관한다고 설명합니다(<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store 개인정보 고지</a>). 대부분의 고객은 최소 10년이며, 중국 등 일부 국가·지역에서는 30년 보관이 요구될 수 있습니다. 콘텐츠 구입·다운로드 기록은 다시 내려받을 수 있도록 Apple 계정이 있는 동안에도 유지되고, 일부 구입 정보는 계정을 닫은 뒤에도 사업 기록으로 남을 수 있습니다. 이 기준이 회사가 보내는 계정 표시 값, 앱 내려받기 거래 번호, 각 조회 요청 정보에 각각 어떻게 적용되는지는 확인한 공개 문서에 제시되어 있지 않습니다. App Attest 정보의 Apple 측 보유·이용 기간도 확인한 공식 문서에 제시되어 있지 않습니다.</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC: Gmail 문의 메일 보관</h3>
+          <p>업체와 연락처: Google LLC(미국), 개인정보 문의 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>나라: Google 데이터 센터가 있는 미국, 칠레, 벨기에, 덴마크, 핀란드, 독일, 아일랜드, 네덜란드, 노르웨이, 영국, 대만, 일본, 싱가포르, 말레이시아</p>
+          <p>항목: 이메일 주소, 문의 내용, 알려 주신 고객 번호와 본인 확인 정보</p>
+          <p>시기와 방법: 문의 메일을 받을 때</p>
+          <p>보유·이용 기간: 문의 메일과 처리 기록은 받은 날부터 3년간 보관하고, 기간이 지난 메일은 7번의 월별 정리 절차에 따라 삭제합니다. 진행 중인 분쟁이나 법적 요청에 관련된 메일은 그 사건이 끝날 때까지 보관합니다. 회사가 Gmail에서 지운 메일은 먼저 휴지통으로 가고, 직접 영구 삭제하지 않으면 30일 뒤 영구 삭제됩니다. Google의 일반 삭제 절차는 통상 약 2개월이 걸리고 백업에는 최대 6개월 남을 수 있으며 기술적 사유로 늦어질 수 있습니다(<a href="https://policies.google.com/technologies/retention">Google 보관 정책</a>). 이는 메일별 최종 삭제일을 보장하는 기간이 아닙니다.</p>
+        </div>
+        <p>앱의 새 전송을 원하지 않으면 1번의 "온라인 기능"을 끄면 됩니다. 끄면 앱은 서버, 광고, 결제로 새 요청을 보내지 않고 게임은 계속 할 수 있지만, 진행 백업, 광고 보상, 상점, 구매 복원은 쓸 수 없습니다. 이미 서버에 있는 기록의 처리(환불 조회, 동의한 경우의 Apple 제공)는 끄기만으로 멈추지 않으므로, 6번 동의 철회나 8번 계정 삭제를 요청해 주세요. 문의 메일 보관을 원하지 않으면 메일 문의를 하지 않으시면 됩니다.</p>
+      </section>
+
+      <section><h2>이용자의 권리</h2>
+        <p>이용자는 언제든 자기 정보의 열람, 정정, 삭제, 처리 정지와 6번 Apple 제공 동의의 철회를 요청할 수 있습니다. 5번처럼 자동으로 정해진 결정에 대해서는 설명과 담당자의 검토를 요구할 수 있습니다. 고객 번호와 함께 문의 메일로 요청하면 지체 없이 처리하고 결과를 알려 드립니다. 법이 보관을 요구하는 정보는 그 사실과 기간을 알려 드립니다. 만 14세 미만 아동의 법정대리인도 같은 권리를 가집니다.</p>
+        <h3>불만(고충) 접수와 처리</h3>
+        <p>개인정보나 게임 이용(결제, 상품 지급, 광고 보상, 환불과 이용 제한, 계정 삭제 등)에 관한 불만은 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>으로 보내 주세요. 담당은 QWOVE 고객지원입니다. 있었던 일과 원하는 조치를 적고, 고객 번호가 있으면 함께, 결제에 관한 것이면 주문 번호도 알려 주세요. 고객 번호가 없어도 접수합니다.</p>
+        <p>처리 절차: 접수한 뒤 필요하면 본인 확인 정보를 요청하고, 기록을 확인해 처리 결과를 메일로 알려 드립니다. 지체 없이 처리하며, 늦어지면 그 사유와 일정을 알려 드립니다. 5번의 자동 결정에 대한 설명과 검토 요구에는 접수한 날부터 30일 안에 답합니다.</p>
+        <p>인도 이용자: 게임에 관한 불만에 대한 회사의 결정에 만족하지 않으면, 회사가 결정을 알린 날부터 30일 안에 Online Gaming Authority of India에 이의를 제기할 수 있습니다(Promotion and Regulation of Online Gaming Rules, 2026). 불만이 해결되지 않고 있는 경우에도 이 기관에 제기할 수 있습니다. 이 기관의 결정에는 인도 전자정보기술부(MeitY)의 Secretary에게 다시 이의를 제기할 수 있습니다.</p>
+      </section>
+
       <section><h2>아동</h2>
-        <p>게임은 만 13세 미만 아동을 주요 대상으로 하지 않습니다. 만 14세 미만 아동이 문의를 보내려면 법정대리인의 동의가 필요합니다.</p>
+        <p>게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 처음 실행할 때 만 14세 미만이라고 답하면 온라인 기능이 꺼진 채로 시작하여 서버, 광고, 결제 확인으로 요청을 보내지 않습니다. 만 14세 미만 아동이 문의를 보내려면 법정대리인의 동의가 필요합니다.</p>
       </section>
+
       <section><h2>안전 조치</h2>
-        <p>게임은 기기 밖으로 정보를 보내지 않습니다. 문의 메일은 접근 권한을 담당자로 제한한 메일함에 보관합니다.</p>
+        <p>서버와의 모든 통신은 암호화(HTTPS)합니다. 인증 값과 복구·옮기기 코드는 해시로만 저장합니다(7번의 잠시 보관하는 암호화 인증 값은 예외). 앱은 데이터베이스에 직접 닿지 못하고 서버 함수만 데이터를 읽고 씁니다. 데이터베이스 접근은 담당자로 제한합니다. 문의 메일은 접근 권한을 담당자로 제한한 메일함에 보관합니다.</p>
       </section>
+
+      <section><h2>자동 수집 장치</h2>
+        <p>게임은 쿠키를 쓰지 않습니다. 광고 SDK의 식별자 처리는 4번과 같습니다.</p>
+      </section>
+
       <section><h2>방침의 변경</h2>
-        <p>게임에 광고, 결제, 서버 기능을 넣는 등 정보 처리가 바뀌면, 그 기능이 들어간 버전을 배포하기 전에 이 방침을 고치고 시행일과 바뀐 내용을 이 페이지와 게임 안에 알립니다.</p>
+        <p>바뀐 내용과 시행일을 시행 7일 전부터 이 페이지와 게임 안에 알립니다. 이용자에게 불리하거나 수집 항목이 늘어나는 변경은 30일 전부터 알리고, 법이 동의를 요구하면 동의를 받습니다. 이 사전 알림은 이 방침이 시행된 뒤의 변경부터 적용합니다.</p>
       </section>
+
       <section><h2>회사 정보와 문의</h2>
         <div class="box">
-          <p>상호: 쿼브(QWOVE)<br>개인정보 보호 담당 부서: QWOVE 고객지원</p>
-          <p>문의: <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>상호: 쿼브(QWOVE)<br>사업자등록번호: 309-05-67693<br>개인정보 보호 담당 부서: QWOVE 고객지원</p>
+          <p>연락처: <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>전화: <a href="tel:+827045716567">070-4571-6567</a></p>
+          <p>권리 침해 상담: 개인정보침해신고센터(국번 없이 118, <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>), 개인정보분쟁조정위원회(1833-6972, <a href="https://www.kopico.go.kr">www.kopico.go.kr</a>)</p>
         </div>
       </section>
     </div>
@@ -87,37 +283,225 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>Debt Boss Tycoon Privacy Policy</h1>
-      <div class="meta">Effective November 15, 2026 · Package <code>com.kokokopam.debtboss</code></div>
+      <div class="meta">Effective 2026-12-13 · Package <code>com.kokokopam.debtboss</code></div>
     </header>
     <div class="body">
-      <p>QWOVE (쿼브, "we") explains below how the mobile game "Debt Boss Tycoon" (Korean title 빚더미 사장 키우기, the "Game") handles your personal information.</p>
-      <p>This policy is provided in Korean, English, Japanese, Simplified Chinese and Traditional Chinese. If a translation differs from the Korean version, the Korean version prevails.</p>
-      <section><h2>Information we collect</h2>
-        <p>The Game has no sign-up or login, and it does not ask for or read your name, phone number, email address, location, contacts or photos. The Game does not send information to our servers or to any advertising or analytics company. Therefore we do not collect your personal information through the Game.</p>
+      <p>QWOVE (쿼브, "we") lists below all the information processed by the mobile game "Debt Boss Tycoon" (Korean title 빚더미 사장 키우기, the "Game"). The Game has no sign-up or login, and does not ask for your name, phone number, email address or postal address. It does not access your device's location, contacts, photos, microphone or camera.</p>
+      <p>This policy is provided in Korean, English, Japanese, Simplified Chinese and Traditional Chinese. If a translation differs from the Korean version, the Korean version prevails. The previous policy is the version effective from November 15, 2026 until the day before this policy's effective date (for versions without online features).</p>
+
+      <section><h2>Online features and age check</h2>
+        <p>When you first open the Game, it asks whether you are 14 or older and shows "About online features". The server transmission, advertising and purchase verification described from section 2 onward happen only if you answer that you are 14 or older and turn online features on.</p>
+        <p>If you answer that you are under 14, the Game starts with online features off: it sends no requests to our server or to the ad company, and you can keep playing with on-device saves only. You can turn this off or on at any time under "Online features" in Settings. When it is off, the Game sends no new requests to our server or to the ad company, and progress backup, ad rewards, the shop and Restore Purchases are unavailable. </p>
+        <p>Turning off online features does not erase records already on the server, and our server continues the processing it does with those records: refund checks and revocations every 6 hours, handling Apple server notifications, providing consumption information when Apple asks if you agreed to the provision to Apple in section 6, and cleanup under the periods in section 7. To stop the provision to Apple, withdraw your consent as described in section 6; to erase all server records, request account deletion in section 8. It also continues to check purchases whose payment result has not been confirmed (looking up Apple purchase notifications and transaction history) and to refund overlapping Google purchases automatically.</p>
       </section>
-      <section><h2>Information stored on your device</h2>
-        <p>Your game progress (money, rank, staff, settings and so on) is stored only on your device. It is deleted when you uninstall the app.</p>
-        <p>If automatic backup is turned on for your Android device, the operating system may include the game's save file in the backup of your own Google account. Google handles this backup according to your device settings, and we cannot see it. You can turn it off in your device settings.</p>
+
+      <section><h2>Information we process and why</h2>
+        <div class="tbl"><table>
+          <tr><th>Item</th><th>Details and when</th><th>Purpose</th><th>Legal basis</th></tr>
+          <tr><td>Player ID</td><td>A random number the server creates on your first server connection, a human-readable Customer ID (e.g. ABCD-1234), and a random install ID created when the Game first runs, with its registration time</td><td>Progress backup, delivering purchases and ad rewards, verifying inquiries and account deletion requests, preventing duplicate registration of the same install</td><td>Contract performance</td></tr>
+          <tr><td>Authentication value</td><td>A value that proves your device owns your records. The server stores only a hash, never the original (except the short-term storage in the recovery and device transfer row below). On first connection</td><td>Preventing others from accessing your records</td><td>Contract performance</td></tr>
+          <tr><td>Recovery code and restoring progress</td><td>From app version 1.0.9, when you get a code with "View recovery code" in Settings, our server stores a hash of the code. When you use "Continue with recovery code", it stores a new authentication value kept briefly in encrypted form so that a resent request gets the same result, and the request IP address (rate-limit record). When progress is fetched from the server (after continuing with a code, when the save on the device cannot be read, and so on), it stores the result of the restore request (including the restored progress copy). The device transfer code exists only on the server and is not in the Game screens; only when it is used, a hash of the code, its expiry and a new encrypted authentication value are stored</td><td>Recovering records when a device is lost or replaced, handling requests resent after a dropped connection, preventing abuse</td><td>Contract performance</td></tr>
+          <tr><td>Choices when backup has stopped</td><td>If backup on this device stops because progress was continued on another device, you can choose "Continue on this device"; if the save on the device is tied to a different player ID and the current account has no progress on the server, it can be tied to the current account. We then store the request number, the result (restore number, next save number, inheritance number), earlier progress reference records used to roll back (up to 3), and the other device's progress copy from before it is overwritten</td><td>Resuming backup without losing progress, checking abnormal progress</td><td>Contract performance</td></tr>
+          <tr><td>App information</td><td>App version number and the store you paid through (Google Play or App Store). With every request</td><td>Version compatibility, minimum version notice, per-store purchase verification</td><td>Contract performance</td></tr>
+          <tr><td>Connection records</td><td>Last connection time, number of connections, total connection time accepted by the server, whether you have paid off your debt. Sent at app start, on returning to the app, every 10 minutes, and as a check signal every minute while the screen is on</td><td>Verifying envelope rewards earned by connection time, operating the service, preventing abuse</td><td>Contract performance</td></tr>
+          <tr><td>IP address</td><td>The address the server sees when it receives a request. For first registration, recovery code use and device transfer code use, the address is also stored in the rate-limit record</td><td>Limiting excessive requests, preventing abuse</td><td>Contract performance</td></tr>
+          <tr><td>Game progress copy</td><td>A copy of your save file (game data such as money, debt, generation, rank, play time, outfits worn and companions, in-game spending records, and in-game money earned per source), main story progress, fever state, and the latest copy from just before a fresh start (only when you start over). At app start, on returning to the app, on promotion, on inheritance, on switching apps, and every 10 minutes during play</td><td>Keeping your progress, calculating ad reward caps, detecting abnormal progress</td><td>Contract performance</td></tr>
+          <tr><td>In-game activity records</td><td>In-game money spending (category, amount, target, level) and in-game money earned per source. Sent together with the progress copy</td><td>Checking and correcting wrong payouts, detecting abnormal progress</td><td>Contract performance</td></tr>
+          <tr><td>Progress checks and account trust state</td><td>When progress speed exceeds a threshold: a progress summary, the reason for the judgment, and a progress copy for review. Results of the save file format check, judgments on whether paid outfits or companions you do not own were equipped and whether it was a trial, and the account trust state (new account, previous account, approved, restricted) with its time. When a progress copy is uploaded and when server functions are processed</td><td>Detecting abnormal progress and tampering, adjusting ad reward caps</td><td>Contract performance</td></tr>
+          <tr><td>Activity and envelope records</td><td>Type and start time of activity rounds (a debt repayment round, negotiation, etc.), the date you completed today's closing, envelope issue numbers and times, whether used, and generation</td><td>Verifying the basis for ad rewards (one reward per round), once-a-day limits</td><td>Contract performance</td></tr>
+          <tr><td>Ad reward records</td><td>Ad placement, payout number, payout amount (in-game money), the ad company's reward confirmation data (transaction ID), whether it was claimed without an ad, time, and the server configuration version at that time</td><td>Paying rewards, daily caps, preventing duplicate payouts</td><td>Contract performance (sending to Google is based on the two consents in section 6 A)</td></tr>
+          <tr><td>Ad consent records</td><td>A record of each of the two consents in section 6 A being turned on or off (wording version number and time). When you change them on the consent screen or in Settings</td><td>Confirming consent and withdrawal</td><td>Record of consent under section 6 A</td></tr>
+          <tr><td>Raw ad reward confirmations during server maintenance</td><td>Google's ad reward confirmation requests that arrive while the server is under maintenance are kept as received and processed afterwards: player ID, ad payout number, ad transaction ID, ad unit, reward value, time and signature</td><td>Not losing ad rewards because of maintenance</td><td>Contract performance</td></tr>
+          <tr><td>Genuine app check results</td><td>Android: Google Play Integrity verdict (whether the app was installed from Google Play with a valid license, device integrity). iOS: Apple App Attest device key ID, public key and use counter. If passed, the validity time (6 hours); if failed, the verdict value or reason. When the server requests it for ad rewards, fever, progress restore or device transfer</td><td>Preventing modified apps and abuse</td><td>Contract performance</td></tr>
+          <tr><td>Purchase records</td><td>Product ID and the entitlements it grants, Google Play purchase token or Apple original transaction ID, order number, purchase time, whether it was a test purchase, processing state (verified, refunded, revoked and the reason), the player ID that holds the entitlement and when it was moved, and the item and time when the product was first used. On purchase, restore and first use of a product. For a Google purchase that overlapped and gives nothing new, a separate automatic refund record is kept (order number, the original purchase token, product, processing status). For a Google purchase that overlaps, even in part, with products already paid for, we obtain from Google the amount actually charged, the currency and the order status of the related orders (up to 6) and store them with the order numbers in the operations ledger so that a refund can be handled</td><td>Delivering and restoring products, verifying refunds, preventing duplicate delivery, deciding on withdrawal of purchase (time of first use)</td><td>Contract performance; retention required by law under the laws in section 7</td></tr>
+          <tr><td>Pre-purchase reservations and "result being checked" records</td><td>Product, reservation time, a purchase flow ID created by the device, status (before payment, awaiting approval, result being checked), the purchase token for a Google purchase awaiting approval, and for the App Store the app download transaction ID (next row). Just before the payment screen opens and when a pending approval is reported. A pending approval left over after the account on the device changed is sent with the previous player ID and processed for the original account. If a reservation is released while the payment result of an App Store purchase could never be confirmed, it is kept for about 30 days as a "result being checked" record, during which the same and overlapping products cannot be bought</td><td>Preventing duplicate payment for overlapping products and simultaneous payment from another device, recognizing retries from the same device, delivering payments whose result is unknown</td><td>Contract performance</td></tr>
+          <tr><td>Apple app download transaction ID</td><td>The App Store assigns an ID (appTransactionId) for each Apple Account and app. The iOS app (iOS 16 or later) obtains the Apple-signed app download record on the device and sends it to our server when you start an App Store purchase or when a pending approval is reported; the server stores only this ID from it in the reservation record. Once the payment is confirmed, only whether the IDs matched is written to the operations ledger. If this record cannot be obtained, the payment screen is not opened, and an App Store sign-in prompt may appear when you tap buy again</td><td>Looking up Apple transaction history to deliver or release a reservation when the payment result is unknown, preventing duplicate payment</td><td>Contract performance</td></tr>
+          <tr><td>Account tag and Apple purchase notifications</td><td>When an App Store purchase is reserved, we store which player ID the account tag (a hash of the player ID) corresponds to. Every 6 hours our server reads Apple's notification history and keeps, for one-time purchase notifications, the transaction ID, account tag, product, notification time, time received and time processed. Only notifications for accounts that have reserved an App Store purchase in the Game are kept</td><td>Delivering purchased products even if the app could not report the payment, settling reservations with unknown results</td><td>Contract performance</td></tr>
+          <tr><td>Refund-related records</td><td>Whether you gave the consent in section 6, the version and time of the text you agreed to, withdrawal of consent, the number of refund revocations and incidents, restriction status, and records of consumption information answers sent to Apple</td><td>Refund revocation and restrictions in section 5, provision in section 6</td><td>Contract performance (provision to Apple and its consent records are based on the two consents in section 6 B)</td></tr>
+          <tr><td>Refund history links between accounts</td><td>Refund case records (purchase token hash, time the refund was confirmed, whether it was reversed) and link records of which account each case is tied to (hash and player ID). When a purchase moves to another account through restore or device transfer, the purchases of the account that gave it (including ones not yet refunded) and its refund cases are also linked to the receiving account. When a refund is confirmed and when a purchase moves. Retention periods are in section 7</td><td>Preventing users from avoiding use restrictions by switching accounts after a refund</td><td>Contract performance (fraud prevention)</td></tr>
+          <tr><td>Store notification records</td><td>Type, transaction ID and processing result of server notifications sent by Apple. Notifications received during server maintenance are kept in their original form (the Apple-signed notification and transaction data: transaction ID, product, purchase time, account tag, amount and currency, and so on) and processed afterwards. Notification numbers are also kept so that the same notification is not processed twice</td><td>Verifying refunds and keeping proof of processing</td><td>Contract performance; retention required by law under the laws in section 7</td></tr>
+          <tr><td>Operations ledger</td><td>A record of what the server processed: registration, progress uploads (sequence number, reason, check result), account deletion requests and cancellations, ad reward issuance and payouts (promised amount, actual amount, amount cut by caps, ad transaction ID), purchase verification and entitlement moves, refund revocations and restrictions, genuine app check results, progress check and trust state judgments, and game processing such as inheritance. Most rows contain the player ID and a time</td><td>Checking and correcting wrong payouts, handling inquiries, detecting abuse</td><td>Contract performance</td></tr>
+          <tr><td>Inquiries</td><td>Your email address, the content of your inquiry, and the Customer ID and identity verification details you give us. When you contact us</td><td>Replying and handling, verifying identity for account deletion requests</td><td>Contract performance; retention required by law under the laws in section 7</td></tr>
+        </table></div>
+        <p>"Contract performance" in the basis column means processing needed to provide the game services you request (progress backup, payment and delivery of products, ad rewards, answers to inquiries, fraud prevention); under Article 15(1)4 of Korea's Personal Information Protection Act, we process it without separate consent. Retention required by law follows the laws listed in section 7. Processing based on consent is the provision to third parties and international transfer in section 6 A (AdMob ads) and section 6 B (provision to Apple), all of which are optional.</p>
+        <p>When you make a purchase, the Game sends Google Play or the App Store an account tag made by hashing your player ID (a value from which the original ID cannot be recovered), so that another account's purchase is not linked by mistake. Payment card details are handled directly by Google Play and the App Store; we never receive them. For App Store purchases, as shown in the table above, our server also stores which player ID the tag corresponds to. Payment amounts are not stored in our purchase records. However, the amounts and currency of overlapping Google orders are stored in the operations ledger as shown in the table above, and the original Apple notifications kept during server maintenance may contain the amount and currency.</p>
       </section>
-      <section><h2>Information handled by Google Play</h2>
-        <p>Google Play handles installing the Game and downloading additional story content. Any information Google processes in doing so is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+      <section><h2>On-device data, backups and notifications</h2>
+        <p>Game progress is saved on your device in encrypted form. Along with your progress, the save file contains your player ID and the save, restore and inheritance numbers. The same app storage also holds an identity file (player ID, Customer ID, authentication value for server access), the device key that opens the save file, the identity and save copies from before you continued with a recovery code, and setting values (consent marks, purchase notices still being processed, and so on).</p>
+        <p>If you use device backup such as Android Auto Backup or device-to-device transfer, or iCloud Backup on iOS, the operating system may move these files to your own Google account or iCloud backup, or to a new device, and a device that restores them continues with the same account. The installation number and lock files are excluded from backup. That backup is processed by Google or Apple according to your device settings, and we cannot see it.</p>
+        <p>There is one kind of notification: it tells you when your vault is full. Scheduling and content are handled only on the device and are not sent to us or anywhere else. The Game asks for notification permission only once, after you first see your vault full, and declining does not affect the Game. You can turn notifications off in device settings.</p>
+        <p>Installing and updating the Game and downloading additional story content are handled by Google Play or the App Store, and that information is governed by each company's policy (<a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>).</p>
       </section>
-      <section><h2>When you contact us</h2>
-        <p>If you contact us by email, we use your email address and message only to reply to and handle your inquiry. Records of inquiries are kept for 3 years as required by Korea's Act on the Consumer Protection in Electronic Commerce, and then deleted. To request deletion, write to the same address. If the law requires us to keep a record for a period, we will tell you so.</p>
+
+      <section><h2>Advertising</h2>
+        <p>The Game shows rewarded ads only when you choose to receive a reward. The Google AdMob SDK collects and processes the following for ad delivery, ad measurement, analytics and fraud prevention: IP address (which may be used to estimate approximate location), app interactions such as app launches, taps and video views, and the ads shown, diagnostic and performance data such as app launch time, hang rate and energy use, and device identifiers (Android advertising ID and app set ID; on iOS, app- or developer-scoped identifiers). The Game does not ask for App Tracking Transparency permission on iOS. The ad company's processing is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, and what we provide to Google is described in section 6 A.</p>
+        <p>An ad reward is paid only after the Game sends the player ID and an ad payout number to the ad company when requesting the ad, and the ad company, once viewing is finished, sends these values and the ad transaction ID to our server. Rewards claimed with the "Get without ads" purchase entitlement involve no ad, so the server pays them right after checking the entitlement, and nothing is sent to the ad company.</p>
+        <ul>
+          <li>In regions where consent is required, such as the European Economic Area, the United Kingdom and Switzerland, Google's consent screen also asks you when ads are prepared after you agree on our consent screen.</li>
+          <li>You can reset or delete your advertising ID and turn off personalized ads in device settings.</li>
+          <li>The ad SDK is started only if you give both consents in section 6 A (provision to a third party and international transfer) on our consent screen when you first tap a rewarded ad button. If you refuse either one, you only lose ad rewards, and you can withdraw each consent in Settings.</li>
+          <li>If online features are off, the ad SDK is not started; if you turn them off after they were on, no new ad requests are sent.</li>
+        </ul>
       </section>
-      <section><h2>Children</h2>
-        <p>The Game is not primarily directed at children under 13. Children under 14 need the consent of a legal guardian to send us an inquiry.</p>
+
+      <section><h2>Refund checks and restrictions</h2>
+        <p>Every 6 hours our server checks Google Play's list of voided purchases and Apple's refund history, and it also receives Apple's server notifications. When a refund is confirmed, we revoke that product and the benefits received through it.</p>
+        <p>If you refund a product you received, starting activities, envelopes, ad rewards, fever, story progress, inheritance and new purchases are restricted until the app confirms that the revocation has been applied. Progress saves uploaded during that time are only stored and the progress in them is not accepted, and saves from a fresh start are not accepted. Purchase verification, Restore Purchases, receiving your entitlement list, account deletion and Settings remain available. Refunds whose finalization times fall within 3 days of each other count as one incident, and from the second incident onward the restriction is not lifted (permanent restriction). Refunds of products not received or not used within 7 days of purchase (with 3 extra days allowed for store processing time), test purchases and developer refunds are only revoked, without restriction.</p>
+        <p>If a purchase moves to another account through restore or device transfer, the refund cases of the account that gave it are carried over to the receiving account and counted together. This includes what that account had itself received from other accounts, and purchases it held at the time of the move are also counted if they are refunded later. The same refund is counted only once, and if the original refund is reversed, the receiving account's restriction is recalculated and lifted as well. If the account that gave the purchase is deleted, the links of the receiving account remain, but the deleted account's player ID does not. The information used is refund case identifiers (purchase token hashes) and the link records, and the purpose is to prevent users from avoiding restrictions by switching accounts after a refund. The basis is contract performance (fraud prevention), and retention periods are as in section 7.</p>
+        <p>While a purchase whose payment result has not been confirmed remains (the purchase reservations and "result being checked" records in section 2), the server automatically does not accept a new purchase of the same or an overlapping product. Also, when unconfirmed App Store reservations, pending approvals and "result being checked" records add up to 5, no new App Store purchase of any product is accepted and you are directed to customer support. You can also ask for an explanation and review of this decision as described below.</p>
+        <p>The server decides this restriction automatically, based on store refund records and purchase and use records. You can ask for an explanation of the decision and a review by a staff member by writing to <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> with your Customer ID.</p>
       </section>
-      <section><h2>Security</h2>
-        <p>The Game does not send information off your device. Inquiry emails are kept in a mailbox with access limited to the people handling them.</p>
-      </section>
-      <section><h2>Changes to this policy</h2>
-        <p>If the way information is handled changes, for example by adding advertising, purchases or server features to the Game, we will update this policy before releasing the version with that feature, and announce the effective date and the changes on this page and in the Game.</p>
-      </section>
-      <section><h2>Company and contact</h2>
+
+      <section><h2>Provision to third parties</h2>
+        <p>We provide personal information to third parties only in the two cases below. Both recipients are abroad, so each provision involves an international transfer; for each case we ask separately for (1) consent to provision to a third party and (2) consent to international transfer. Both boxes start unchecked, we send only when both consents are given, and we do not send if you refuse or withdraw either one. For each consent we record whether you agreed, the version of the text and the time.</p>
+        <h3>A. Google: AdMob rewarded ads (optional consent)</h3>
+        <p>When you first tap a rewarded ad button, you can choose the two consents below separately on our consent screen. Until both consents are given, the ad SDK is not started and nothing is sent to Google.</p>
         <div class="box">
-          <p>Company: QWOVE (쿼브)<br>Privacy contact: QWOVE Customer Support</p>
+          <h3>(1) Consent to provision to a third party (optional)</h3>
+          <p>Recipient: Google LLC (United States; privacy contact <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>). For AdMob, Google is an independent controller that decides how it processes data separately from us (<a href="https://support.google.com/admob/answer/7666366">Google's explanation</a>).</p>
+          <p>Purpose: Google's rewarded ad delivery, ad measurement, analytics and fraud prevention; our confirmation that an ad was watched</p>
+          <p>Items: the ad SDK collection items in section 4 (IP address, app interactions and ads shown, diagnostic and performance data, device identifiers), and the player ID and ad payout number for reward confirmation</p>
+          <p>Retention and use period: Google sets retention periods by type of information and reason for collection (<a href="https://policies.google.com/technologies/retention">Google retention policy</a>). As published examples, ad server logs are anonymized by deleting part of the IP address after 9 months and cookie information after 18 months, and information kept for security, fraud prevention, financial record keeping or legal compliance may be kept longer. These criteria are not a deletion deadline for every item provided. The individual retention and use period of each provided item, including the player ID and ad payout number, is not stated in the Google public documents we checked.</p>
+        </div>
+        <div class="box">
+          <h3>(2) Consent to international transfer (optional)</h3>
+          <p>Recipient of the transfer: Google LLC (United States; privacy contact <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>). For AdMob, Google is an independent controller that decides how it processes data separately from us (<a href="https://support.google.com/admob/answer/7666366">Google's explanation</a>).</p>
+          <p>Destination country: countries with Google data centers: United States, Chile, Belgium, Denmark, Finland, Germany, Ireland, Netherlands, Norway, United Kingdom, Taiwan, Japan, Singapore and Malaysia (<a href="https://datacenters.google/locations/">Google data center locations</a>)</p>
+          <p>When and how it is transferred: after you agree, the app's ad SDK sends them to Google's servers over encrypted communication (HTTPS) when ads are prepared, requested and viewed.</p>
+          <p>Items transferred, purpose and retention: the same as in (1).</p>
+        </div>
+        <p>Refusal and withdrawal: you have the right to refuse each of the two consents. If you refuse either one, you only lose ad rewards; nothing else in the Game is affected. After agreeing, you can withdraw each consent at any time in Settings, and if you withdraw either one, the app sends no new requests through the ad SDK. In the European Economic Area, the United Kingdom, Switzerland and similar regions, Google's consent screen is also shown.</p>
+        <h3>B. Apple: delivery and use records on refund requests (optional consent)</h3>
+        <p>When you buy on the App Store, you can choose the two consents below separately in the purchase confirmation window. If you do not agree, there is no disadvantage at all to payment or to playing the Game. It applies only to App Store purchases of users who gave both consents; nothing is sent to Google about Google Play purchases.</p>
+        <div class="box">
+          <h3>(1) Consent to provision to a third party (optional)</h3>
+          <p>Recipient: Apple Inc. (United States; privacy contact <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>)</p>
+          <p>Purpose: material for Apple's refund review decision</p>
+          <p>Items: whether that purchase was delivered, whether it was used (whether there is a record of first use), the fact that the product's appearance and stats were shown before purchase, and our opinion on the refund. Your name, contact details and player ID are not sent.</p>
+          <p>Retention and use period: Apple explains that, with the user's consent, it may receive information such as whether a purchase was used from developers to process refund requests (<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store privacy notice</a>). However, the retention and use period and the deletion timing of each item we provide (whether it was delivered, whether it was used, the fact that product information was shown before purchase, and our refund opinion) are not stated in the Apple public documents we checked. The consent record we keep is separate from what Apple keeps; we keep whether each of the two consents was given, the wording version number and the time until the account is deleted.</p>
+        </div>
+        <div class="box">
+          <h3>(2) Consent to international transfer (optional)</h3>
+          <p>Recipient of the transfer: Apple Inc. (United States; privacy contact <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>)</p>
+          <p>Destination country: United States (stored by Apple Inc.; information about individuals in the European Economic Area, the United Kingdom and Switzerland is controlled by Apple Distribution International Limited in Ireland)</p>
+          <p>When and how it is transferred: when you request a refund from Apple and Apple asks for consumption information, our server sends it to Apple's server over encrypted communication (HTTPS). This continues even if you turn off online features, until you withdraw consent.</p>
+          <p>Items transferred, purpose and retention: the same as in (1).</p>
+        </div>
+        <p>Refusal and withdrawal: you have the right to refuse each of the two consents, and refusing causes no disadvantage. After agreeing, you can withdraw either consent by writing to <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> with your Customer ID, or in Settings from app version 1.0.9. Once a withdrawal of either consent is recorded, nothing is sent for later requests.</p>
+        <p>For refunds of products not received or not used within 7 days of purchase (including the 3-day margin for store processing), we do not send an opinion against the refund.</p>
+      </section>
+
+      <section><h2>Retention and destruction</h2>
+        <div class="tbl"><table>
+          <tr><th>Information</th><th>Retention period</th></tr>
+          <tr><td>Player ID, Customer ID, install ID, hashes of the authentication value and recovery code</td><td>Until account deletion (deleted 7 days after the deletion is scheduled)</td></tr>
+          <tr><td>Authentication value kept in encrypted form for recovery or device transfer, results of progress restore requests</td><td>Recovery and restore requests: one day from the request. A device transfer code can be used for 24 hours after it is created; the record and encrypted authentication value are deleted one day after it expires</td></tr>
+          <tr><td>Records of choices when backup has stopped</td><td>The request result is deleted once the app confirms it has applied it or the device's next backup is accepted; if no confirmation arrives, until account deletion. Earlier progress reference records: up to 3 (older ones are removed as new ones are made), until account deletion. The other device's progress copy from before overwriting: 7 days</td></tr>
+          <tr><td>Ad consent records</td><td>Until account deletion</td></tr>
+          <tr><td>Raw ad reward confirmations kept during server maintenance</td><td>Originals that can be linked to an existing account (or to that account's ad issuance record) are kept until processed, and remain until account deletion if processing never succeeds. Processed ones (rewarded or rejected) and ones that cannot be linked to any account are deleted once 90 days have passed since receipt. For ones that cannot be linked to any account and are deleted without being processed, only their count, with no original and no player ID, is left in the operations ledger. When an account is deleted, its raw confirmations are deleted with it</td></tr>
+          <tr><td>Connection records</td><td>Only the latest value is overwritten. Until account deletion</td></tr>
+          <tr><td>App information</td><td>Not accumulated separately in our database (used only to process requests; the store you paid through is kept for the purchase record period)</td></tr>
+          <tr><td>Game progress copies</td><td>The latest one plus daily copies from the last 7 days. Copies from just before a fresh start: up to 3, each for 7 days. If you do not connect for more than 30 days, the daily copies are deleted and only the latest one is kept. Main story progress and fever state are kept until account deletion</td></tr>
+          <tr><td>Progress copies for review and check records</td><td>Copies for review: 90 days (up to 10). Judgment records that have been handled: 90 days from recording; judgment records not yet handled: up to 1 year</td></tr>
+          <tr><td>Account trust state and the ledger rows recording those judgments</td><td>Until account deletion</td></tr>
+          <tr><td>In-game activity records (daily records)</td><td>30 days. The same content is also inside the progress copy, so it remains for the progress copy's retention period</td></tr>
+          <tr><td>Activity and envelope records</td><td>90 days</td></tr>
+          <tr><td>Ad reward records</td><td>Payout records are deleted 90 days after the latest of creation, claim confirmation, expiry and first delivery. However, rewards not yet claimed, rewards that can still be revived within 60 days after expiry, and rewards a progress check still uses in its calculation are kept. Issuance records are deleted after 90 days, but kept together while a linked payout record remains or while a confirmation original for that ad, kept during maintenance, is waiting to be processed. Markers that prevent claiming the same settlement reward twice (those not cancelled) are kept until account deletion. Income-doubling ad reward records whose amount was reduced by a refund clawback (except cancelled ones) are kept until account deletion so that the clawback can be checked</td></tr>
+          <tr><td>Genuine app check results</td><td>The validity time is overwritten with the latest value. iOS device key data is kept until account deletion. Verdict rows follow the operations ledger period</td></tr>
+          <tr><td>Rate-limit records (with IP address for first registration, recovery and device transfer)</td><td>2 days (from the start of the limit window)</td></tr>
+          <tr><td>Pre-purchase reservations and "result being checked" records (including purchase flow IDs and Apple app download transaction IDs)</td><td>Deleted when the payment is confirmed or cancelled. A reservation past its time limit (30 minutes for a Google reservation before payment) is deleted at the account's next purchase check. Google purchases awaiting approval are kept until Google reports the final state. An App Store reservation with an unknown result is kept until Apple's records confirm there was no payment (usually about two days), then kept for 30 days as a "result being checked" record, checked again and deleted. If it cannot be checked, for example because Apple's lookup is unavailable, it remains until it can. Deleted on account deletion</td></tr>
+          <tr><td>Which player ID an account tag corresponds to</td><td>Until account deletion</td></tr>
+          <tr><td>Kept Apple purchase notifications (transaction ID, account tag, product, times)</td><td>200 days from the notification time. Deleted when the account is deleted</td></tr>
+          <tr><td>Purchase records</td><td>Kept while the account exists. When the account is deleted, a copy with the player ID and Google Play purchase token removed (order number, hash of the purchase token, product and entitlements, purchase time, test purchase flag, verification status, refund and revocation times and reasons, time the server record was created, item and time of first use, time the copy was made) is kept for 5 years (1,827 days) from the purchase time under Korea's Act on the Consumer Protection in Electronic Commerce, and then deleted. For App Store purchases, the Apple original transaction ID is the order number, so it remains in this copy as the order identifier. Refund verification records store a hash instead of the original purchase token and are kept for 5 years (1,827 days); refund records whose owner could not be found and verification delay records (order number only, or only a count if there is none) are kept for 5 years (1,827 days) from recording. Refund case records (only the purchase token hash, confirmation time, whether reversed, update time and update number; no original purchase token and no player ID) are kept while an account is linked to them or a record of that purchase remains; when neither exists they are deleted 5 years (1,827 days) after the time the refund was confirmed. When an account is deleted, the information linking it to a case is deleted, and the case record remains until 5 years after confirmation. Google automatic refund records (order number, the original purchase token, product, processing status) are deleted 5 years (1,827 days) after recording; if the account is deleted they remain for that period without the player ID</td></tr>
+          <tr><td>Refund-related records (consent, withdrawal, refund counts, restrictions, consumption information answers, the account's refund history links)</td><td>Until account deletion</td></tr>
+          <tr><td>Store notification records (including Apple transaction IDs)</td><td>Records linked to an account are kept until account deletion (they remain past 5 years while the account exists, and are deleted with it). Records left without a player ID, because no account could be identified or because they coincided with account deletion, are deleted 5 years (1,827 days) after recording</td></tr>
+          <tr><td>Original Apple notifications kept during server maintenance, and processed notification numbers</td><td>Originals: 90 days after processing ends (including ones given up after repeated failures); ones still waiting are kept until processed. They do not contain the player ID but do contain the transaction ID and the account tag, and they remain for this period even if the account is deleted. Processed notification numbers: 200 days</td></tr>
+          <tr><td>Operations ledger</td><td>Until account deletion. On account deletion, all rows for that player ID are deleted (including the amounts and currency of overlapping orders). Rows left without a player ID because no account could be identified or because they coincided with account deletion (order numbers, amounts, transaction IDs, products, processing results, operational records and so on) are deleted 5 years (1,827 days) after recording. Among them, rows about processing the ad confirmation originals kept during maintenance are deleted after 90 days, or, if that original is still waiting or failed and not yet processed, after it has been processed or deleted</td></tr>
+          <tr><td>Inquiry emails and handling records</td><td>3 years (records of consumer complaints or dispute handling). Mail related to an ongoing dispute or legal request is kept until the matter is closed</td></tr>
+          <tr><td>Encrypted pre-deployment check copies</td><td>To check and, if needed, roll back a server deployment, we may make an encrypted copy of part of the server database (player IDs, progress saves, purchase, ad reward and refund status, etc., excluding purchase tokens, order numbers, Customer IDs and authentication hashes) on a staff computer, and delete it once 6 full days have passed, so that it is gone within 7 days of making it. If we roll back from such a copy, accounts whose deletion was completed in the meantime are deleted again</td></tr>
+        </table></div>
+        <p>Information in our server database is deleted in a way that cannot be restored by a cleanup job that runs once a day (4:00 a.m. Korea time) after the periods above end. Because there is a daily limit on how much can be deleted, information may be deleted later than the period when there is a lot to delete or when processing fails, and anything left is deleted in the next run. Emails in the inquiry mailbox (Gmail) are given a Debt Boss label when received, and once a month staff delete labeled emails that are more than 3 years old. Mail related to a dispute or legal request is kept until the matter is closed.</p>
+      </section>
+
+      <section><h2>Account deletion</h2>
+        <p>There are two ways. Either way, deletion is scheduled for 7 days later and you can cancel within those 7 days. Details are in the <a href="https://qwove.com/debtboss/delete/?lang=en">account deletion guide</a>.</p>
+        <ul>
+          <li>In the Game (from app version 1.0.9): with online features on, go to Settings &gt; Account &amp; Privacy &gt; Delete account, tap "Request deletion", then "Request". You can cancel on the same screen within 7 days.</li>
+          <li>Email: if you no longer have the app or cannot use online features, send your Customer ID and identity details to <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>. After verifying your identity, we schedule deletion for 7 days later and tell you the result by email; you can cancel by email within those 7 days.</li>
+        </ul>
+        <p>7 days after scheduling, the daily cleanup job deletes from the server the player ID and Customer ID, hashes of the authentication value and recovery code, connection records, progress copies (including copies from before a fresh start), main story and fever records, activity records, activity and envelope records, progress check records and account trust state, ad reward records, genuine app check data, refund-related records, that account's store notification records and the operations ledger (usually in the first run after 7 days pass; if purchase processing happens at the same time or there is a lot to delete, it moves to the next run). Rate-limit records are deleted when the period in section 7 (2 days) ends. Deleted information remains in server backups and encrypted pre-deployment check copies for up to 7 more days and then disappears (sections 7 and 9). Refund history links, ad consent records, purchase reservations and "result being checked" records, the account tag correspondence and kept Apple purchase notifications, raw ad reward confirmations kept during maintenance, and backup choice records are deleted at the same time, as is this account's player ID wherever it appears in other accounts' records.</p>
+        <p>For purchase records the law requires us to keep, only a copy with the player ID and Google Play purchase token removed is kept separately for the period in section 7 and then deleted (for App Store purchases, the Apple original transaction ID, which is the order number, remains). Products you bought remain in the store's purchase records, so if you start over after deletion and restore purchases with the same store account, they are linked to your new player ID again. If a retained copy with the same order number is still within its period, the first-use record is restored for deciding on withdrawal of purchase. Purchases that moved to another player ID are the current owner's records, so they are kept and only the deleted account's player ID is removed. Ad reward confirmations that arrive after deletion are not processed or recorded. Inquiry records are kept for the period in section 7. The purchase record copy described above keeps a hash of the purchase token. The refund case records, Google automatic refund records (including the original purchase token) and original Apple notifications kept during maintenance in section 7 remain for the periods there without the player ID. An ad reward confirmation that arrives after deletion may still remain for the raw retention period in section 7 if it arrives during server maintenance.</p>
+        <p>On-device saves are not erased by account deletion; they are erased when you delete the app. Turning off online features alone does not erase server records. Files included in the device backups described in section 3 are not deleted by account deletion either; you can delete them in the backup settings of your Google account or iCloud.</p>
+      </section>
+
+      <section><h2>Processors and international transfers</h2>
+        <p>The companies below carry out processing or store information on our behalf as needed to provide the Game service (performance of contract), and each also involves an international transfer. The provisions to Google AdMob and Apple in section 6 are not processing on our behalf but provision to third parties, and are described separately in section 6.</p>
+        <div class="box">
+          <h3>Supabase: server and database operation</h3>
+          <p>Company and contact: Supabase Pte. Ltd. (Singapore, our server service contracting party and main processor), Supabase, Inc. (United States, technical support and operations), and sub-processors used by Supabase (hosting by Amazon Web Services and others, <a href="https://supabase.com/legal/customer-resources/subprocessor-list">list</a>). Privacy contact: privacy@supabase.io</p>
+          <p>Country: the database, backups, and the server functions that handle app requests and the daily cleanup and refund checks are in Seoul, Republic of Korea (ap-northeast-2). Apple server notifications and ad reward confirmations may be processed in the Supabase region closest to the sender (Japan, Republic of Korea, India, Singapore, Australia, Canada, United States, Germany, Switzerland, Ireland, United Kingdom, France, Brazil; <a href="https://supabase.com/docs/guides/functions/regional-invocation">Supabase region list</a>). Request logs for service operation and security are kept in Supabase data centers within the European Union (Supabase does not name the specific country) according to Supabase documentation, and under the Supabase contract (DPA 6.1) may also be processed in the United States, Singapore and Hungary, where Supabase and its sub-processors have facilities (<a href="https://supabase.com/legal/customer-resources/subprocessor-list">sub-processor list</a> of October 12, 2026). If we ask for support or a security incident occurs, staff of Supabase, Inc. (United States) and Supabase Pte. Ltd. (Singapore), which provide support according to the sub-processor list, may view data as needed. Supabase states that its support team is distributed globally and does not name the specific countries (Supabase data residency and transfers FAQ, version of October 6, 2026).</p>
+          <p>Items: the server-stored items in the table in section 2, and server request records (which may include IP addresses)</p>
+          <p>When and how: sent over encrypted communication (HTTPS) each time the Game connects to the server. Viewing by support staff happens only on a support request or security incident</p>
+          <p>Retention and use period: the retention period of each item in the server database is as in section 7. Under the Supabase Pro plan we use, request logs and daily backups are each kept for 7 days, and point-in-time recovery is not used. If the project is deleted or our Supabase account is deleted or terminated, Supabase deletes the related data, including copies in backups and with sub-processors, within 30 days of that event. However, data contained in system logs may remain under Supabase's standard retention schedule for up to 365 days from the same event, and for longer if applicable law requires it. Data retained this way is not restored or actively processed except as needed to comply with law, and is deleted when the retention period ends (<a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase DPA 11.2</a>).</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC: Google Play purchase verification and refund checks, Play Integrity genuine app check</h3>
+          <p>Company and contact: Google LLC (United States), privacy contact <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>Country: countries with Google data centers: United States, Chile, Belgium, Denmark, Finland, Germany, Ireland, Netherlands, Norway, United Kingdom, Taiwan, Japan, Singapore and Malaysia (<a href="https://datacenters.google/locations/">Google data center locations</a>)</p>
+          <p>Items: purchase token, order information, account tag (hash of the player ID), genuine app check requests and verdicts, refund requests for overlapping orders (order number)</p>
+          <p>When and how: sent over encrypted communication on purchase and restore, in refund checks (every 6 hours), and in genuine app checks. Automatic refund requests for overlapping orders are sent when the server processes the order.</p>
+          <p>Retention and use period: Google explains that it may keep payment-related information for a long time for reasons such as tax, accounting and dispute resolution (<a href="https://policies.google.com/technologies/retention">Google retention policy</a>), but the retention period of each of the purchase token, order information, account marker and refund request information this game sends is not stated in the public documents we checked. Information collected by Play Integrity is deleted after a fixed retention period set by Google, and the official document does not state the length of that period.</p>
+        </div>
+        <div class="box">
+          <h3>Apple Inc.: App Store purchase verification and refund checks, App Attest genuine app check</h3>
+          <p>Company and contact: Apple Inc. (United States), privacy contact <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a></p>
+          <p>Country: United States (stored by Apple Inc.; information about individuals in the European Economic Area, the United Kingdom and Switzerland is controlled by Apple Distribution International Limited in Ireland)</p>
+          <p>Items: purchase transaction information, account tag (hash of the player ID), device attestation requests, app download transaction ID, transaction IDs (transaction history and notification history lookups)</p>
+          <p>When and how: sent over encrypted communication on purchase and restore, in refund checks (every 6 hours), and in genuine app checks. For purchases whose payment result is unconfirmed, transaction history is looked up at the time of a purchase request and by a job that runs every 6 hours.</p>
+          <p>Retention and use period: Apple explains that it keeps information linked to App Store purchases and downloads for the period set by regional financial reporting laws (<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store privacy notice</a>). For most customers this is at least 10 years, and in some countries and regions such as China 30 years may be required. Records of content purchases and downloads are also kept while the Apple Account exists so that content can be downloaded again, and some purchase information may remain as business records after the account is closed. How this applies to the account marker, the app download transaction number and each lookup request we send is not stated in the public documents we checked. The Apple-side retention and use period of App Attest information is also not stated in the official documents we checked.</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC: Gmail inquiry mail storage</h3>
+          <p>Company and contact: Google LLC (United States), privacy contact <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>Country: countries with Google data centers: United States, Chile, Belgium, Denmark, Finland, Germany, Ireland, Netherlands, Norway, United Kingdom, Taiwan, Japan, Singapore and Malaysia</p>
+          <p>Items: email address, inquiry content, and the Customer ID and identity verification details you give us</p>
+          <p>When and how: when we receive your inquiry email</p>
+          <p>Retention and use period: inquiry emails and handling records are kept for 3 years from the day received, and emails past that period are deleted by the monthly cleanup in section 7. Emails tied to a dispute or legal request in progress are kept until the matter ends. An email we delete in Gmail first goes to the trash and, unless permanently deleted by hand, is permanently deleted after 30 days. Google's general deletion process usually takes about 2 months, backups may keep it up to 6 months, and technical reasons can cause delay (<a href="https://policies.google.com/technologies/retention">Google retention policy</a>). This is not a guaranteed final deletion date for each email.</p>
+        </div>
+        <p>If you do not want the app to send anything new, turn off "Online features" as described in section 1. When it is off, the app sends no new requests to the server, ads or payment services and you can keep playing, but progress backup, ad rewards, the shop and Restore Purchases are unavailable. Turning it off does not stop processing of records already on the server (refund checks, and the provision to Apple if you agreed), so please withdraw the consent in section 6 or request account deletion in section 8. If you do not want inquiry mail stored, please do not contact us by email.</p>
+      </section>
+
+      <section><h2>Your rights</h2>
+        <p>You may request access to, correction, deletion or suspension of processing of your information, and withdrawal of the consent to the provision to Apple in section 6, at any time. For decisions made automatically, such as those in section 5, you may ask for an explanation and a review by a staff member. If you send a request by email with your Customer ID, we will handle it without delay and tell you the result. For information the law requires us to keep, we will tell you that fact and the period. Legal guardians of children under 14 have the same rights.</p>
+        <h3>Complaints (grievances)</h3>
+        <p>Send complaints about personal data or your use of the Game (payments, delivery of products, ad rewards, refunds and restrictions, account deletion and so on) to <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>. QWOVE Customer Support handles them. Tell us what happened and what you want us to do, with your Customer ID if you have one, and the order number if it concerns a purchase. We accept complaints without a Customer ID too.</p>
+        <p>How we handle them: after receiving your complaint we ask for identity verification information if needed, check our records and tell you the result by email. We handle it without delay, and if it is delayed we tell you the reason and the schedule. We answer requests for an explanation or review of the automated decisions in section 5 within 30 days of receipt.</p>
+        <p>Users in India: if you are not satisfied with our decision on a complaint about the Game, you may appeal to the Online Gaming Authority of India within 30 days from the day we tell you our decision (Promotion and Regulation of Online Gaming Rules, 2026). You may also approach it if your complaint remains unresolved. A further appeal against its decision lies to the Secretary of India's Ministry of Electronics and Information Technology (MeitY).</p>
+      </section>
+
+      <section><h2>Children</h2>
+        <p>The Game is not directed at children under 13. If you answer that you are under 14 when you first open the Game, it starts with online features off and sends no requests to the server, ads or purchase verification. A child under 14 needs a legal guardian's consent to send us an inquiry.</p>
+      </section>
+
+      <section><h2>Security measures</h2>
+        <p>All communication with the server is encrypted (HTTPS). Authentication values and recovery and transfer codes are stored only as hashes (except the encrypted authentication value kept briefly as described in section 7). The app cannot reach the database directly; only server functions read and write data. Database access is limited to authorized staff. Inquiry emails are kept in a mailbox whose access is limited to authorized staff.</p>
+      </section>
+
+      <section><h2>Automatic collection tools</h2>
+        <p>The Game does not use cookies. Identifier processing by the ad SDK is as described in section 4.</p>
+      </section>
+
+      <section><h2>Changes to this policy</h2>
+        <p>We announce changes and their effective date on this page and in the Game from 7 days before they take effect. Changes that are unfavorable to you or add collected items are announced 30 days in advance, and we obtain consent where the law requires it. This advance notice applies to changes made after this policy takes effect.</p>
+      </section>
+
+      <section><h2>Company information and contact</h2>
+        <div class="box">
+          <p>Company: QWOVE (쿼브)<br>Business registration number: 309-05-67693<br>Privacy contact: QWOVE Customer Support</p>
           <p>Contact: <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>Phone: <a href="tel:+827045716567">+82-70-4571-6567</a></p>
+          <p>Privacy complaints in Korea: Personal Information Infringement Report Center (118 in Korea, <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>), Personal Information Dispute Mediation Committee (1833-6972, <a href="https://www.kopico.go.kr">www.kopico.go.kr</a>)</p>
         </div>
       </section>
     </div>
@@ -128,37 +512,225 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>借金社長ビルドアップ プライバシーポリシー</h1>
-      <div class="meta">施行日 2026年11月15日 · パッケージ <code>com.kokokopam.debtboss</code></div>
+      <div class="meta">施行日 2026-12-13 · パッケージ <code>com.kokokopam.debtboss</code></div>
     </header>
     <div class="body">
-      <p>QWOVE（쿼브、以下「当社」）は、モバイルゲーム「借金社長ビルドアップ」（英語名 Debt Boss Tycoon、以下「本ゲーム」）における利用者の個人情報の取り扱いを、以下のとおりお知らせします。</p>
-      <p>本ポリシーは韓国語、英語、日本語、簡体字中国語、繁体字中国語で提供します。翻訳と韓国語版が異なる場合は、韓国語版が優先します。</p>
-      <section><h2>当社が収集する情報</h2>
-        <p>本ゲームには会員登録やログインがなく、氏名、電話番号、メールアドレス、位置情報、連絡先、写真を求めたり読み取ったりしません。本ゲームは当社のサーバーや広告・分析会社に情報を送りません。したがって、当社は本ゲームを通じて利用者の個人情報を収集しません。</p>
+      <p>QWOVE（쿼브、以下「当社」）は、モバイルゲーム「借金社長ビルドアップ」（英語名 Debt Boss Tycoon、以下「本ゲーム」）で取り扱う情報をすべて以下に記載しました。本ゲームには会員登録やログインがなく、氏名、電話番号、メールアドレス、住所を求めません。端末の位置情報、連絡先、写真、マイク、カメラにはアクセスしません。</p>
+      <p>本ポリシーは韓国語、英語、日本語、簡体字中国語、繁体字中国語で提供します。翻訳と韓国語版が異なる場合は、韓国語版が優先します。以前のポリシーは 2026年11月15日から本ポリシー施行日の前日まで施行した版（オンライン機能のないバージョン用）です。</p>
+
+      <section><h2>オンライン機能と年齢確認</h2>
+        <p>本ゲームは初回起動時に 14 歳以上かどうかを確認し、「オンライン機能について」を表示します。第2項以降に記載するサーバーへの送信、広告、購入確認は、14 歳以上と回答し、オンライン機能をオンにした場合にのみ行われます。</p>
+        <p>14 歳未満と回答すると、オンライン機能がオフの状態で始まり、本ゲームは当社サーバーや広告会社にリクエストを送らず、端末内の保存だけでプレイを続けられます。設定の「オンライン機能」でいつでもオフ・オンを切り替えられます。オフにすると、本ゲームは当社サーバーや広告会社に新しいリクエストを送らず、進行のバックアップ、広告報酬、ショップ、購入の復元は使えません。</p>
+        <p>オンライン機能をオフにしても、すでにサーバーにある記録は削除されず、当社サーバーはその記録で行っていた処理を続けます: 6時間ごとのストアの返金照会と回収、Apple のサーバー通知の処理、第6項の Apple への提供に同意した場合の Apple の求めに応じた消費情報の提供、第7項の期間に従った整理。Apple への提供を止めるには第6項の方法で同意を撤回し、サーバーの記録をすべて削除するには第8項のアカウント削除をお申し込みください。決済結果が確認できていない購入の確認（Apple の購入通知と取引履歴の照会）と、重複して決済された Google の購入の自動返金も続けます。</p>
       </section>
-      <section><h2>端末に保存される情報</h2>
-        <p>ゲームの進行状況（お金、身分、従業員、設定など）は利用者の端末内にのみ保存されます。アプリを削除すると一緒に削除されます。</p>
-        <p>Android 端末の自動バックアップ機能がオンの場合、端末のオペレーティングシステムがゲームの保存ファイルを利用者ご本人の Google アカウントのバックアップに含めることがあります。このバックアップは利用者の端末設定に従って Google が処理し、当社は見ることができません。端末の設定でオフにできます。</p>
+
+      <section><h2>取り扱う情報と目的</h2>
+        <div class="tbl"><table>
+          <tr><th>項目</th><th>内容と時点</th><th>目的</th><th>根拠</th></tr>
+          <tr><td>プレイヤー番号</td><td>初めてサーバーに接続したときにサーバーが無作為に作る番号、人が読めるお客様番号（例: ABCD-1234）、本ゲームが初回起動時に作る無作為のインストール番号とその登録時刻</td><td>進行のバックアップ、購入と広告報酬の付与、お問い合わせとアカウント削除申請の確認、同じインストールの重複登録防止</td><td>契約の履行</td></tr>
+          <tr><td>認証値</td><td>自分の端末が自分の記録であることを確かめる値。サーバーには原文ではなくハッシュのみを保存します（下の復旧・機種変更の行の一時保管を除く）。初回接続時</td><td>他人が自分の記録にアクセスできないようにする</td><td>契約の履行</td></tr>
+          <tr><td>復旧コードと進行の復元</td><td>アプリのバージョン1.0.9から、設定の「復旧コードを見る」でコードを受け取ると、サーバーにコードのハッシュを保存します。「復旧コードで引き継ぐ」を行うと、同じリクエストを再送したときに同じ結果を返すため暗号化して一時保管する新しい認証値と、リクエスト元 IP アドレス（回数制限の記録）を保存します。サーバーの進行を受け取るとき（引き継ぎの後、端末の保存データが読めないときなど）は、復元リクエストの処理結果（復元した進行のコピーを含む）を保存します。機種変更コードはサーバーにのみある機能でゲーム画面にはなく、使われたときにのみコードのハッシュと期限、暗号化した新しい認証値を保存します</td><td>端末の紛失・交換時の記録の取り戻し、通信が切れて再送されたリクエストの処理、不正利用防止</td><td>契約の履行</td></tr>
+          <tr><td>バックアップが止まったときの選択</td><td>別の端末で進行を引き継いだためこの端末のバックアップが止まった場合は「この端末の進行で続ける」を選べます。また、端末の保存データが別のプレイヤー番号に結び付いていて、現在のアカウントにサーバーの進行がない場合は、現在のアカウントに結び直せます。このとき、リクエスト番号、処理結果（復元番号、次の保存番号、相続番号）、巻き戻しに使う以前の進行の基準記録（最大3件）、上書き前の別の端末の進行のコピーを保存します</td><td>進行を失わずにバックアップを再開、異常な進行の確認</td><td>契約の履行</td></tr>
+          <tr><td>アプリ情報</td><td>アプリのバージョン番号、購入したストア（Google Play または App Store）。すべてのリクエスト</td><td>バージョン互換、最低バージョンの案内、ストア別の購入確認</td><td>契約の履行</td></tr>
+          <tr><td>接続記録</td><td>最終接続時刻、接続回数、サーバーが認めた接続時間の合計、借金を返し終えたかどうか。アプリ起動時、画面復帰時、10分ごと、画面がオンの間は1分ごとに送る確認信号</td><td>接続時間に応じて出る封筒報酬の確認、サービス運営、不正利用防止</td><td>契約の履行</td></tr>
+          <tr><td>接続 IP アドレス</td><td>サーバーがリクエストを受けるときに見えるアドレス。初回登録、復旧コードの使用、機種変更コードの使用のリクエストでは、回数制限の記録にアドレスもあわせて保存します</td><td>過度なリクエストの制限、不正利用防止</td><td>契約の履行</td></tr>
+          <tr><td>ゲーム進行のコピー</td><td>保存ファイルのコピー（お金、借金、世代、身分、プレイ時間、着ている服と連れている仲間、ゲーム内の消費記録、経路別に稼いだゲーム内マネーの合計などのゲーム情報）、メインストーリーの進行記録、フィーバーの状態、新しく始める直前の最新のコピー（新しく始めるときのみ）。アプリ起動時、画面復帰時、昇格、相続、アプリ切り替え、プレイ中10分ごと</td><td>進行記録の保管、広告報酬の上限計算、異常な進行の確認</td><td>契約の履行</td></tr>
+          <tr><td>ゲーム内の行動記録</td><td>ゲーム内マネーの消費内容（分野、金額、対象、段階）、経路別に稼いだゲーム内マネーの合計。進行のコピーをアップロードするときにあわせて</td><td>誤付与の確認と修正、異常な進行の確認</td><td>契約の履行</td></tr>
+          <tr><td>進行の検査とアカウントの信頼状態</td><td>進行速度が基準を超えたときの進行の要約、判定理由、検査用の進行のコピー。保存ファイル形式の検査結果、持っていない有料の服・仲間を装備したかどうかと体験かどうかの判定、アカウントの信頼状態（新規アカウント、以前のアカウント、承認、制限）とその時刻。進行のコピーのアップロード時とサーバー関数の処理時</td><td>異常な進行と改ざんの確認、広告報酬の上限調整</td><td>契約の履行</td></tr>
+          <tr><td>アクティビティと封筒の記録</td><td>アクティビティ（借金返済の1回、交渉など）の種類と開始時刻、今日の締め切りを完了した日付、封筒の発行番号と時刻、使用の有無、世代</td><td>広告報酬の根拠確認（同じ回に報酬は1回）、1日1回の制限</td><td>契約の履行</td></tr>
+          <tr><td>広告報酬の記録</td><td>広告の場所、付与番号、付与額（ゲーム内マネー）、広告会社の報酬確認情報（取引番号）、広告なしで受け取ったかどうか、時刻、そのときのサーバー設定のバージョン</td><td>報酬の付与、1日の上限、重複付与の防止</td><td>契約の履行（Google への送信は第6項アの2つの同意）</td></tr>
+          <tr><td>広告の同意記録</td><td>第6項アの2つの同意をそれぞれオン・オフにした記録（文言の版番号、時刻）。同意画面や設定で変更したとき</td><td>同意と撤回の確認</td><td>第6項アの同意の記録</td></tr>
+          <tr><td>サーバー点検中の広告報酬確認の原文</td><td>サーバー点検中に届いた Google の広告報酬確認リクエストは原文のまま保管し、点検後に処理します: プレイヤー番号、広告の付与番号、広告の取引番号、広告ユニット、報酬の値、時刻、署名</td><td>点検のために広告報酬が失われないようにする</td><td>契約の履行</td></tr>
+          <tr><td>正規品確認の結果</td><td>Android: Google Play Integrity の判定（アプリが Google Play からインストールされ正規のライセンスか、端末の完全性）。iOS: Apple App Attest の端末キー番号、公開鍵、使用回数。合格すれば有効時刻（6時間）、不合格なら判定値や理由。広告報酬、フィーバー、進行の復元、機種変更でサーバーが要求したとき</td><td>改ざんアプリと不正利用の防止</td><td>契約の履行</td></tr>
+          <tr><td>購入記録</td><td>商品番号とその商品が与える権利、Google Play の購入トークンまたは Apple の元の取引 ID、注文番号、購入時刻、テスト購入かどうか、処理状態（確認、返金、回収とその理由）、権利を持つプレイヤー番号と権利を移した時刻、商品を初めて使った項目と時刻。購入、復元、商品の初回使用時。重複して決済され、新たに受け取るものがない Google の購入については、自動返金の記録（注文番号、購入トークンの原文、商品、処理状態）を別に残します。商品が一部でも重複して決済された Google の購入については、返金処理のため、関連する注文（最大6件）の実際の請求額、通貨、注文状態を Google から取得し、注文番号とともに運営台帳に保存します</td><td>商品の付与と復元、返金の確認、重複付与の防止、申込みの撤回の判断（初めて使った時刻）</td><td>契約の履行。法令上の保管は第7項の法律</td></tr>
+          <tr><td>購入直前の予約と「結果確認中」の記録</td><td>商品、予約時刻、端末が作る購入フロー番号、状態（決済前、承認待ち、結果確認中）、Google の承認待ちは購入トークン、App Store はアプリのダウンロード取引番号（次の行）。購入画面を開く直前と、承認待ちを知らせるとき。端末のアカウントが変わった後に残った承認待ちは、以前のプレイヤー番号をあわせて送り、元のアカウントで処理します。App Store の購入の決済結果が最後まで確認できないまま予約を解くときは、「結果確認中」の記録として約30日残し、その間は同じ商品と重なる商品を購入できません</td><td>重なる商品の重複購入と別の端末での同時購入の防止、同じ端末の再試行の区別、結果が不明な決済の付与</td><td>契約の履行</td></tr>
+          <tr><td>Apple のアプリダウンロード取引番号</td><td>App Store は Apple アカウントとアプリごとに番号（appTransactionId）を付与します。iOS アプリ（iOS 16 以降）は、Apple が署名したアプリのダウンロード記録を端末で取得し、App Store の購入を始めるときや承認待ちを知らせるときにサーバーへ送り、サーバーはそのうちこの番号だけを予約記録に保存します。決済が確認されると、番号が一致したかどうかだけを運営台帳に残します。この記録を取得できない場合は購入画面を開かず、もう一度購入を押したときに App Store のサインイン画面が表示されることがあります</td><td>決済結果が不明なときに Apple の取引履歴を照会して付与または予約を解除、重複決済の防止</td><td>契約の履行</td></tr>
+          <tr><td>アカウント識別値と Apple の購入通知</td><td>App Store の購入を予約するときに、アカウント識別値（プレイヤー番号のハッシュ）とプレイヤー番号の対応を保存します。サーバーは6時間ごとに Apple の通知履歴を照会し、1回限りの購入通知の取引番号、アカウント識別値、商品、通知時刻、受信時刻、処理時刻を保管します。ゲームで App Store の購入を予約したアカウントの通知のみを保管します</td><td>アプリが決済を知らせられなくても購入した商品を付与、結果が不明な予約の精算</td><td>契約の履行</td></tr>
+          <tr><td>返金関連の記録</td><td>第6項の同意の有無、同意した文言の版番号と時刻、同意の撤回、返金で回収した件数と事案数、利用制限の状態、Apple に送った消費情報の回答記録</td><td>第5項の返金回収と利用制限、第6項の提供</td><td>契約の履行（Apple への提供とその同意記録は第6項イの2つの同意）</td></tr>
+          <tr><td>アカウント間の返金履歴の連結</td><td>返金事案の記録（購入トークンのハッシュ、返金の確定時刻、取り消しの有無）と、その事案がどのアカウントに結び付くかの連結記録（ハッシュとプレイヤー番号）。購入が復元や端末の移行で別のアカウントに移ると、移した側のアカウントの購入（まだ返金されていないものを含む）と返金事案を受け取った側のアカウントにも連結します。返金を確認するときと購入を移すとき。保管期間は第7項</td><td>返金の後にアカウントを替えて利用制限を逃れることを防ぐ</td><td>契約の履行（不正利用の防止）</td></tr>
+          <tr><td>ストア通知の処理記録</td><td>Apple が送ったサーバー通知の種類、取引番号、処理結果。サーバー点検中に受け取った通知は原文（Apple が署名した通知と取引情報: 取引番号、商品、購入時刻、アカウント識別値、金額と通貨など）を保管して後で処理します。同じ通知を2回処理しないための通知番号も残します</td><td>返金の確認と処理の証拠</td><td>契約の履行。法令上の保管は第7項の法律</td></tr>
+          <tr><td>運営台帳</td><td>サーバーが処理したことの記録: 登録、進行のコピーのアップロード（順番、理由、検査結果）、アカウント削除申請と取り消し、広告報酬の発行と付与（約束額、実際の額、上限で削られた額、広告の取引番号）、購入確認と権利の移動、返金回収と利用制限、正規品確認の結果、進行の検査と信頼状態の判定、相続などのゲーム処理。ほとんどの行にプレイヤー番号と時刻</td><td>誤付与の確認と修正、お問い合わせの対応、不正利用の確認</td><td>契約の履行</td></tr>
+          <tr><td>お問い合わせ</td><td>メールアドレス、お問い合わせ内容、お知らせいただいたお客様番号と本人確認情報。お問い合わせ時</td><td>回答と対応、アカウント削除申請の本人確認</td><td>契約の履行。法令上の保管は第7項の法律</td></tr>
+        </table></div>
+        <p>根拠の欄の「契約の履行」は、お客様が求めたゲームサービス（進行のバックアップ、決済と商品の付与、広告報酬、お問い合わせへの回答、不正利用の防止）を提供するために必要な処理で、韓国の個人情報保護法第15条第1項第4号に基づき、別途の同意なく処理します。法令上の保管は第7項に記載した法律に従います。同意に基づいて処理するのは、第6項ア（AdMob 広告）と第6項イ（Apple への提供）の第三者提供と国外移転で、いずれも任意の同意です。</p>
+        <p>購入時、本ゲームはプレイヤー番号をハッシュにしたアカウント識別値（元の番号がわからない値）を Google Play または App Store にあわせて送り、別のアカウントの購入が誤って結び付かないようにします。決済カード情報は Google Play と App Store が直接処理し、当社は受け取りません。App Store の購入については、上の表のとおり当社サーバーがこの識別値とプレイヤー番号の対応もあわせて保存します。決済金額は購入記録には保存しません。ただし、重複して決済された Google の注文の請求額と通貨は上の表のとおり運営台帳に保存し、サーバー点検中に保管する Apple の通知の原文には金額と通貨が含まれることがあります。</p>
       </section>
-      <section><h2>Google Play が処理する情報</h2>
-        <p>本ゲームのインストールと追加ストーリーコンテンツのダウンロードは Google Play が処理します。この過程で Google が処理する情報は <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>に従います。</p>
+
+      <section><h2>端末内の情報とバックアップ、通知</h2>
+        <p>ゲームの進行は端末内に暗号化して保存します。保存ファイルには進行内容とともに、プレイヤー番号、保存・復元・相続の番号が入ります。同じアプリの保存領域には、本人識別ファイル（プレイヤー番号、お客様番号、サーバー接続用の認証値）、保存ファイルを開く端末キー、復旧コードで引き継ぐ前の識別情報と保存データのコピー、設定値（同意の表示、処理中の購入通知など）もあります。</p>
+        <p>Android の自動バックアップや端末間の移行、iOS の iCloud バックアップなどの端末バックアップを使う場合、OS がこれらのファイルをご本人の Google アカウントや iCloud のバックアップ、または新しい端末に移すことがあり、それを復元した端末は同じアカウントで続きになります。インストール番号とロックファイルはバックアップから除外します。このバックアップは Google または Apple がお客様の端末設定に従って処理し、当社は見ることができません。</p>
+        <p>通知は金庫がいっぱいになったときにお知らせする1種類のみです。通知の予約と内容は端末内でのみ処理し、当社やほかの場所には送りません。通知の許可は金庫が初めていっぱいになったのを見た後に一度だけ確認し、拒否してもゲームには影響しません。通知は端末の設定でオフにできます。</p>
+        <p>本ゲームのインストール、アップデート、追加ストーリーコンテンツのダウンロードは Google Play または App Store が処理し、その情報は各社のポリシー（<a href="https://policies.google.com/privacy">Google</a>、<a href="https://www.apple.com/legal/privacy/">Apple</a>）に従います。</p>
       </section>
-      <section><h2>お問い合わせの際</h2>
-        <p>メールでお問い合わせいただいた場合、送信元のメールアドレスとお問い合わせ内容は回答と対応にのみ使用します。お問い合わせの対応記録は、韓国の「電子商取引等における消費者保護に関する法律」に従い 3 年間保管した後に削除します。削除をご希望の場合は同じアドレスまでご依頼ください。法律により保管が必要な期間はその旨をお知らせします。</p>
+
+      <section><h2>広告</h2>
+        <p>本ゲームは、お客様が報酬を受け取ることを自分で選んだ場合にのみリワード広告を表示します。広告会社 Google AdMob の SDK は、広告の配信、広告効果の測定、分析、不正利用の防止のために次を収集・処理します: IP アドレス（おおよその位置の推定に使われることがあります）、アプリの起動・タップ・動画の視聴などのアプリ利用のやり取りと表示された広告、アプリの起動時間・フリーズ率・電力使用などの診断とパフォーマンスの情報、端末識別子（Android の広告 ID とアプリセット ID、iOS のアプリ・デベロッパー範囲の識別子）。本ゲームは iOS でアプリのトラッキングの許可を求めません。広告会社の処理は <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>に従い、Google に提供する内容は第6項アに記載しました。</p>
+        <p>広告視聴の報酬は、本ゲームが広告をリクエストするときにプレイヤー番号と広告の付与番号を広告会社に送り、広告会社が視聴終了後にこれらの値と広告の取引番号を当社サーバーに送ってきた後にのみ付与します。「広告なしで受け取る」購入権利で受け取る報酬は広告を見ないため、サーバーが権利を確認した後すぐに付与し、広告会社には送りません。</p>
+        <ul>
+          <li>欧州経済領域、英国、スイスなど同意が必要な地域では、当社の同意画面で同意した後、広告を準備するときに Google の同意画面でも確認します。</li>
+          <li>広告 ID は端末の設定でリセットや削除ができ、パーソナライズ広告をオフにできます。</li>
+          <li>初めてリワード広告のボタンを押したときに、当社の同意画面で第6項アの2つの同意（第三者提供、国外移転）をどちらもした場合にのみ広告 SDK を開始します。どちらか一方でも拒否すると広告報酬だけが受け取れなくなり、設定でそれぞれの同意を撤回できます。</li>
+          <li>オンライン機能がオフの場合は広告 SDK を開始せず、オンからオフにした場合は新しい広告リクエストを送りません。</li>
+        </ul>
       </section>
+
+      <section><h2>返金の確認と利用制限</h2>
+        <p>当社サーバーは6時間ごとに Google Play の取り消し・返金された購入の一覧と Apple の返金履歴を照会し、Apple のサーバー通知も受け取ります。返金が確認されると、その商品とその商品で受け取った特典を回収します。</p>
+        <p>受け取った商品を返金した場合、回収がアプリに反映されたという確認が届くまで、アクティビティの開始、封筒、広告報酬、フィーバー、ストーリーの進行、相続、新しい購入を制限します。その間にアップロードされた進行の保存は保管するだけでその進行を認めず、新しく始めた保存は受け付けません。購入確認、購入の復元、権利一覧の受け取り、アカウント削除、設定は引き続き使えます。確定時刻が3日以内に集まった返金は1つの事案とみなし、2つ目の事案からは制限を解除しません（永久制限）。受け取っていない、または使っていない商品を購入後7日以内に返金した場合（ストアの処理時間を考慮して3日を加えます）、テスト購入、開発者による返金は、回収のみで制限しません。</p>
+        <p>購入が復元や端末の移行で別のアカウントに移ると、移した側のアカウントの返金事案も受け取った側のアカウントに引き継いであわせて数えます。移した側のアカウントが以前に別のアカウントから引き継いだものも含み、移した時点でそのアカウントが持っていた購入が後で返金された場合も数えます。同じ返金は1回だけ数え、元の返金が取り消されると受け取った側のアカウントの制限も再計算してあわせて解除します。移した側のアカウントを削除しても受け取った側の連結は残りますが、削除したアカウントのプレイヤー番号は残りません。このとき使う情報は返金事案の識別子（購入トークンのハッシュ）と連結記録で、目的は返金の後にアカウントを替えて制限を逃れることを防ぐことです。処理の根拠は契約の履行（不正利用の防止）で、保管期間は第7項によります。</p>
+        <p>決済結果が確認できていない購入が残っている間（第2項の購入予約と「結果確認中」の記録）は、サーバーが同じ商品と重なる商品の新しい購入を自動的に受け付けません。また、App Store で確認が終わっていない予約、承認待ち、「結果確認中」の記録が合わせて5件になると、App Store の新しい購入は商品にかかわらず受け付けず、お客様サポートをご案内します。この決定についても、下の方法で説明と確認を求めることができます。</p>
+        <p>この制限は、ストアの返金記録と購入・使用の記録に基づいてサーバーが自動的に決定します。お客様はお客様番号を添えて <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> に、その決定の説明と担当者による見直しを求めることができます。</p>
+      </section>
+
+      <section><h2>第三者提供</h2>
+        <p>当社は、次の2つの場合にのみ個人情報を第三者に提供します。どちらも国外にあり提供には国外移転を伴うため、それぞれ①第三者提供への同意と②国外移転への同意を別々にいただきます。2つのチェックは最初はどちらもオフで、2つの同意がそろったときだけ送り、どちらか一方でも拒否または撤回すると送りません。当社は同意ごとに、同意の有無、文言の版番号、時刻を記録します。</p>
+        <h3>ア. Google: AdMob リワード広告（任意の同意）</h3>
+        <p>初めてリワード広告のボタンを押したときに、当社の同意画面で次の2つの同意を別々に選べます。2つの同意がそろうまでは広告 SDK を開始せず、Google には何も送りません。</p>
+        <div class="box">
+          <h3>① 第三者提供への同意（任意）</h3>
+          <p>提供先: Google LLC（米国、個人情報の問い合わせ先 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>）。Google は AdMob において、当社とは別に処理方法を決める独立した個人情報取扱事業者です（<a href="https://support.google.com/admob/answer/7666366">Google の説明</a>）。</p>
+          <p>提供の目的: Google によるリワード広告の配信、広告効果の測定、分析、不正利用の防止。当社による広告視聴の確認</p>
+          <p>提供する項目: 第4項の広告 SDK の収集項目（IP アドレス、アプリ利用のやり取りと表示された広告、診断とパフォーマンスの情報、端末識別子）、報酬確認用のプレイヤー番号と広告の付与番号</p>
+          <p>保有・利用期間: Google は情報の種類と収集理由に応じて保管期間を定めています（<a href="https://policies.google.com/technologies/retention">Google の保管ポリシー</a>）。公開されている例として、広告サーバー記録は9か月後に IP アドレスの一部を、18か月後に Cookie 情報を削除して匿名化し、セキュリティ、不正防止、金融記録の保管、法令遵守などの目的の情報はより長く保管されることがあります。この基準は提供項目すべての削除期限ではありません。プレイヤー番号と広告報酬番号を含む各提供項目の個別の保有・利用期間は、確認した Google の公開文書には示されていません。</p>
+        </div>
+        <div class="box">
+          <h3>② 国外移転への同意（任意）</h3>
+          <p>移転先: Google LLC（米国、個人情報の問い合わせ先 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>）。Google は AdMob において、当社とは別に処理方法を決める独立した個人情報取扱事業者です（<a href="https://support.google.com/admob/answer/7666366">Google の説明</a>）。</p>
+          <p>移転先の国: Google のデータセンターがある米国、チリ、ベルギー、デンマーク、フィンランド、ドイツ、アイルランド、オランダ、ノルウェー、英国、台湾、日本、シンガポール、マレーシア（<a href="https://datacenters.google/locations/">Google データセンターの所在地</a>）</p>
+          <p>移転の時期と方法: 同意した後、広告を準備し、リクエストし、視聴するときに、アプリの広告 SDK が Google のサーバーへ暗号化された通信（HTTPS）で送ります。</p>
+          <p>移転する項目、目的、保有期間: ①と同じです。</p>
+        </div>
+        <p>拒否と撤回: 2つの同意それぞれを拒否する権利があります。どちらか一方でも拒否すると広告報酬だけが受け取れなくなり、その他のゲームの利用には影響しません。同意した後もいつでも設定で2つの同意それぞれを撤回でき、どちらか一方でも撤回するとアプリは広告 SDK で新しいリクエストを送りません。欧州経済領域、英国、スイスなどでは Google の同意画面もあわせて表示されます。</p>
+        <h3>イ. Apple: 返金申請時の付与・使用記録（任意の同意）</h3>
+        <p>App Store で購入するとき、購入確認の画面で次の2つの同意を別々に選べます。同意しなくても、決済とゲームの利用に一切の不利益はありません。2つの同意をどちらもしたお客様の App Store での購入にのみ適用し、Google Play での購入について Google には送りません。</p>
+        <div class="box">
+          <h3>① 第三者提供への同意（任意）</h3>
+          <p>提供先: Apple Inc.（米国、個人情報の問い合わせ先 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>）</p>
+          <p>提供の目的: Apple の返金審査の判断資料</p>
+          <p>提供する項目: その購入の付与の有無、使用の有無（初めて使った記録があるか）、購入前に商品の見た目と能力値を表示したという事実、当社の返金に関する意見。氏名、連絡先、プレイヤー番号は送りません。</p>
+          <p>保有・利用期間: Apple は、返金リクエストの処理のため、利用者の同意を得て開発者から購入の使用有無などの情報を受け取ることがあると説明しています（<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store プライバシー通知</a>）。ただし、当社が提供する付与の有無、使用の有無、購入前に商品情報を表示した事実、返金に関する意見それぞれの保有・利用期間と削除時期は、確認した Apple の公開文書には示されていません。当社が保管する同意記録は Apple が保管する資料とは別で、二つの同意それぞれの有無、文言の版番号と時刻をアカウント削除まで保管します。</p>
+        </div>
+        <div class="box">
+          <h3>② 国外移転への同意（任意）</h3>
+          <p>移転先: Apple Inc.（米国、個人情報の問い合わせ先 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>）</p>
+          <p>移転先の国: 米国（Apple Inc. が保存。欧州経済領域、英国、スイスのお客様の情報はアイルランドの Apple Distribution International Limited が管理）</p>
+          <p>移転の時期と方法: お客様が Apple に返金を申請し、Apple が消費情報を求めたときに、当社サーバーが Apple のサーバーへ暗号化された通信（HTTPS）で送ります。オンライン機能をオフにしても、同意を撤回するまでは送ります。</p>
+          <p>移転する項目、目的、保有期間: ①と同じです。</p>
+        </div>
+        <p>拒否と撤回: 2つの同意それぞれを拒否する権利があり、拒否しても不利益はありません。同意した後は、お客様番号を添えて <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> に申し出るか、アプリのバージョン 1.0.9 以降は設定画面で、2つの同意それぞれを撤回できます。どちらか一方でも撤回を記録した後に届く要求には送りません。</p>
+        <p>受け取っていない、または使っていない商品を購入後7日以内に返金する場合（ストアの処理の余裕3日を含む）は、返金に反対する意見を送りません。</p>
+      </section>
+
+      <section><h2>保管期間と廃棄</h2>
+        <div class="tbl"><table>
+          <tr><th>情報</th><th>保管期間</th></tr>
+          <tr><td>プレイヤー番号、お客様番号、インストール番号、認証値と復旧コードのハッシュ</td><td>アカウント削除まで（削除予約の7日後に削除）</td></tr>
+          <tr><td>復旧・機種変更のときに暗号化して保管した認証値、進行復元リクエストの処理結果</td><td>復旧と復元のリクエストはリクエスト時から1日。機種変更コードは作成時から24時間使え、期限が切れて1日後に記録と暗号化された認証値を削除</td></tr>
+          <tr><td>バックアップが止まったときの選択の記録</td><td>リクエストの処理結果は、アプリが適用を確認するか、その端末の次のバックアップが受け付けられると削除し、確認が来ない場合はアカウント削除まで。以前の進行の基準記録は最大3件（新しいものができると古いものから削除）、アカウント削除まで。上書き前の別の端末の進行のコピーは7日</td></tr>
+          <tr><td>広告の同意記録</td><td>アカウント削除まで</td></tr>
+          <tr><td>サーバー点検中に保管した広告報酬確認の原文</td><td>現在あるアカウント（またはそのアカウントの広告発行記録）に結び付く原文は処理されるまで保管し、最後まで処理できなければアカウント削除まで残る。処理を終えたもの（付与または拒否）と、どのアカウントにも結び付けられないものは、受け取った時から90日が過ぎると削除。どのアカウントにも結び付けられず、処理できないまま削除したものは、原文もプレイヤー番号もない件数だけを運営台帳に残す。アカウントを削除すると、そのアカウントの原文もあわせて削除</td></tr>
+          <tr><td>接続記録</td><td>最新の値のみ上書き。アカウント削除まで</td></tr>
+          <tr><td>アプリ情報</td><td>当社のデータベースに別途蓄積しない（リクエストの処理にのみ使用。購入したストアは購入記録の期間）</td></tr>
+          <tr><td>ゲーム進行のコピー</td><td>最新の1つと直近7日以内の日付別のコピー。新しく始める直前のコピーは最大3つ、それぞれ7日。30日を超えて接続しないと日付別のコピーは削除し、最新の1つだけを残す。メインストーリーの進行とフィーバーの状態はアカウント削除まで</td></tr>
+          <tr><td>検査用の進行のコピーと検査記録</td><td>検査用のコピーは90日（最大10個）。対応が終わった判定記録は記録時から90日、未対応の判定記録は最大1年</td></tr>
+          <tr><td>アカウントの信頼状態とその判定を記した台帳の行</td><td>アカウント削除まで</td></tr>
+          <tr><td>ゲーム内の行動記録（日付別の記録）</td><td>30日。同じ内容が進行のコピーの中にもあるため、進行のコピーの期間中はあわせて残る</td></tr>
+          <tr><td>アクティビティと封筒の記録</td><td>90日</td></tr>
+          <tr><td>広告報酬の記録</td><td>付与記録は、作成、受け取り確認、期限切れ、初回の受け渡しのうち最も遅い時刻から90日後に削除。ただし、まだ受け取っていない報酬、期限切れ後60日以内に復活できる報酬、進行の検査がまだ計算に使っている報酬は残す。発行記録は90日後に削除するが、結び付いた付与記録が残っているか、点検中に保管したその広告の確認原文が処理待ちであればあわせて残す。同じ精算報酬を2回受け取れないようにする印（取り消されていないもの）はアカウント削除まで。返金による回収で金額を減らした収入2倍の広告報酬の記録（取り消されたものを除く）は、回収内容を確認するためアカウント削除まで</td></tr>
+          <tr><td>正規品確認の結果</td><td>有効時刻は最新の値のみ上書き。iOS の端末キー情報はアカウント削除まで。判定結果の行は運営台帳の期間</td></tr>
+          <tr><td>回数制限の記録（初回登録、復旧、機種変更は IP アドレスを含む）</td><td>2日（制限区間の開始から）</td></tr>
+          <tr><td>購入直前の予約と「結果確認中」の記録（購入フロー番号、Apple のアプリダウンロード取引番号を含む）</td><td>決済が確認されるか取り消されると削除。期限（決済前の Google の予約は30分）を過ぎた予約は、そのアカウントの次の購入確認のときに削除。Google の承認待ちは Google が最終状態を知らせるまで。結果が不明な App Store の予約は、Apple の記録で決済がないことを確認するまで（通常約2日）置き、続いて「結果確認中」の記録を30日残した後、再確認して削除。Apple の照会ができないなど確認できない場合は、確認できるまで残る。アカウント削除時に削除</td></tr>
+          <tr><td>アカウント識別値とプレイヤー番号の対応</td><td>アカウント削除まで</td></tr>
+          <tr><td>保管する Apple の購入通知（取引番号、アカウント識別値、商品、時刻）</td><td>通知時刻から200日。アカウントを削除するとあわせて削除</td></tr>
+          <tr><td>購入記録</td><td>アカウントがある間は保管。アカウントを削除すると、プレイヤー番号と Google Play の購入トークンを外したコピー（注文番号、購入トークンのハッシュ、商品と権利、購入時刻、テスト購入かどうか、確認の有無、返金と回収の時刻と理由、サーバー記録の作成時刻、初めて使った項目と時刻、コピーの作成時刻）を韓国の「電子商取引等における消費者保護に関する法律」に従い購入時刻から5年（1,827日）保管した後に削除。App Store での購入は Apple の元の取引 ID が注文番号のため、このコピーに注文の識別子として残る。返金確認の記録は購入トークンの原文の代わりにハッシュで保存して5年（1,827日）、持ち主が見つからない返金記録と確認遅延の記録（注文番号のみ、なければ件数のみ）は記録時から5年（1,827日）。返金事案の記録（購入トークンのハッシュ、確定時刻、取り消しの有無、更新時刻、更新番号のみで、購入トークンの原文とプレイヤー番号はない）は、結び付いたアカウントがあるか、その購入の記録が残っている間は保管し、どちらもなければ返金が確定した時刻から5年（1,827日）後に削除。アカウントを削除するとアカウントとの連結情報は削除し、事案の記録は確定時刻から5年まで残る。Google の自動返金の記録（注文番号、購入トークンの原文、商品、処理状態）は記録した時から5年（1,827日）後に削除し、アカウントを削除してもプレイヤー番号なしでその期間は残す</td></tr>
+          <tr><td>返金関連の記録（同意、撤回、返金件数、利用制限、消費情報の回答、そのアカウントの返金履歴の連結）</td><td>アカウント削除まで</td></tr>
+          <tr><td>ストア通知の処理記録（Apple の取引番号を含む）</td><td>アカウントに結び付いた記録はアカウント削除まで（アカウントがある間は5年を過ぎても残り、削除するとあわせて削除）。アカウントが分からない、またはアカウント削除と重なってプレイヤー番号なしで残る記録は、記録した時から5年（1,827日）後に削除</td></tr>
+          <tr><td>サーバー点検中に保管した Apple の通知の原文と、処理した通知番号</td><td>原文は処理を終えてから（何度も失敗して処理を打ち切ったものを含む）90日、処理待ちのものは処理されるまで。原文にプレイヤー番号はなく取引番号とアカウント識別値が含まれ、アカウントを削除してもこの期間は残る。処理した通知番号は200日</td></tr>
+          <tr><td>運営台帳</td><td>アカウント削除まで。アカウント削除時にそのプレイヤー番号の行をすべて削除（重複決済の注文の請求額と通貨を含む）。アカウントが分からない、またはアカウント削除と重なってプレイヤー番号なしで残る行（注文番号、金額、取引番号、商品、処理結果、運営記録など）は、記録した時から5年（1,827日）後に削除。そのうち点検中の広告確認の原文の処理に関する行は90日後に削除し、その原文が未処理（処理待ちまたは失敗）のまま残っていれば、原文が処理されるか削除された後に削除</td></tr>
+          <tr><td>お問い合わせメールと対応記録</td><td>消費者の苦情または紛争処理に関する記録として3年。進行中の紛争や法的な要請に関するメールは事案が終わるまで</td></tr>
+          <tr><td>配信前点検用の暗号化コピー</td><td>サーバーを配信する前の点検と巻き戻しのため、サーバーのデータベースの一部（プレイヤー番号、進行の保存、購入・広告報酬・返金の状態など。購入トークン、注文番号、お客様番号、認証のハッシュは除く）を担当者のコンピューターに暗号化して作ることがあり、作成から満6日が過ぎると削除し、7日以内に削除。このコピーで巻き戻した場合、その間に削除が完了したアカウントは再び削除</td></tr>
+        </table></div>
+        <p>当社サーバーのデータベースの情報は、毎日1回（韓国時間の午前4時）実行される整理作業が、上の期間が過ぎると復元できない方法で削除します。1日に削除できる量に上限があるため、削除する量が多い場合や処理に失敗した場合は期間より遅れて削除されることがあり、残ったものは次の実行で引き続き削除します。お問い合わせ用メールボックス（Gmail）のメールは受け取るときに借金社長のラベルを付け、担当者が毎月1回、ラベルを基準に3年が過ぎたメールを削除します。紛争や法的な要請に関するメールは事案が終わるまで残します。</p>
+      </section>
+
+      <section><h2>アカウント削除</h2>
+        <p>方法は2つあります。どちらも7日後の削除として予約し、その7日以内は取り消せます。詳しい方法は<a href="https://qwove.com/debtboss/delete/?lang=ja">アカウント削除のご案内</a>にあります。</p>
+        <ul>
+          <li>ゲーム内（アプリのバージョン 1.0.9 以降）: オンライン機能をオンにした状態で、設定 &gt; アカウント・個人情報 &gt; アカウント削除を押し、「削除を申請」、続けて「申請する」を押します。7日以内は同じ画面で取り消せます。</li>
+          <li>メール: アプリがない場合やオンライン機能を使えない場合は、お客様番号と本人確認の情報を <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> にお送りください。本人確認の後、7日後の削除として予約し、結果をメールでお知らせします。7日以内であればメールで取り消せます。</li>
+        </ul>
+        <p>予約の7日後、毎日の整理作業がサーバーのプレイヤー番号とお客様番号、認証値と復旧コードのハッシュ、接続記録、進行のコピー（新しく始める前のコピーを含む）、メインストーリーとフィーバーの記録、行動記録、アクティビティと封筒の記録、進行の検査記録とアカウントの信頼状態、広告報酬の記録、正規品確認の情報、返金関連の記録、そのアカウントのストア通知の処理記録、運営台帳を削除します（通常は7日が過ぎた後の最初の実行で削除し、同じときに購入処理が重なったり削除する量が多かったりすると次の実行に回ります）。リクエストの回数制限の記録は第7項の期間（2日）が過ぎると削除されます。削除した情報はサーバーのバックアップと配信前点検用の暗号化コピーに最大7日残った後になくなります（第7項、第9項）。このとき、返金履歴の連結、広告の同意記録、購入予約と「結果確認中」の記録、アカウント識別値の対応と保管した Apple の購入通知、サーバー点検中に保管した広告報酬確認の原文、バックアップの選択の記録も削除し、他のアカウントの記録に書かれたこのアカウントのプレイヤー番号も削除します。</p>
+        <p>法律が保管を求める購入記録は、プレイヤー番号と Google Play の購入トークンを外したコピーのみを第7項の期間だけ別に保管した後に削除します（App Store での購入は注文番号である Apple の元の取引 ID が残ります）。購入した商品はストアの購入記録として残り、削除後に新しく始めて同じストアアカウントで購入を復元すると、新しいプレイヤー番号に再び結び付きます。このとき同じ注文番号の保管コピーが期間内にあれば、申込みの撤回の判断のために初めて使った記録を戻します。別のプレイヤー番号に移った購入は現在の持ち主の記録のため残し、削除したアカウントのプレイヤー番号だけを消します。削除後に遅れて届いた広告報酬の確認は処理せず、記録にも残しません。お問い合わせの記録は第7項の期間保管します。上記の購入記録の控えには購入トークンのハッシュが残ります。第7項の返金事案の記録、Google の自動返金の記録（購入トークンの原文を含む）、サーバー点検中に保管した Apple の通知の原文は、プレイヤー番号なしで第7項の期間残ります。削除後に届いた広告報酬の確認でも、サーバー点検中であれば第7項の原文の保管期間残ることがあります。</p>
+        <p>端末内の保存はアカウント削除では消えず、アプリを削除すると消えます。オンライン機能をオフにするだけではサーバーの記録は消えません。第3項の端末バックアップに入ったファイルもアカウント削除では消えません。Google アカウントや iCloud のバックアップ設定で削除できます。</p>
+      </section>
+
+      <section><h2>処理の委託と国外移転</h2>
+        <p>以下の事業者は、当社に代わってゲームサービスの提供（契約の履行）に必要な処理を行い、または情報を保管し、いずれも国外移転を伴います。第6項の Google AdMob と Apple への提供は委託ではなく第三者提供であり、第6項に別に記載しました。</p>
+        <div class="box">
+          <h3>Supabase: サーバーとデータベースの運営</h3>
+          <p>事業者と連絡先: Supabase Pte. Ltd.（シンガポール、サーバーサービスの契約相手で主な処理者）、Supabase, Inc.（米国、技術サポートと運営）、Supabase が利用する再委託先（ホスティングの Amazon Web Services など、<a href="https://supabase.com/legal/customer-resources/subprocessor-list">一覧</a>）。個人情報の問い合わせ先 privacy@supabase.io</p>
+          <p>国: データベース、バックアップ、アプリのリクエストと毎日の整理・返金照会を処理するサーバー関数は大韓民国ソウル（ap-northeast-2）。Apple のサーバー通知と広告報酬の確認は、送信元に近い Supabase のリージョンで処理されることがあります（日本、大韓民国、インド、シンガポール、オーストラリア、カナダ、米国、ドイツ、スイス、アイルランド、英国、フランス、ブラジル、<a href="https://supabase.com/docs/guides/functions/regional-invocation">Supabase のリージョン一覧</a>）。サービス運営とセキュリティのためのリクエスト記録は、Supabase の文書では欧州連合内の Supabase データセンターに保管し（具体的な国は Supabase が明らかにしていません）、Supabase との契約（DPA 6.1）上、Supabase と再委託先が施設を置く米国、シンガポール、ハンガリーでも処理されることがあります（<a href="https://supabase.com/legal/customer-resources/subprocessor-list">再委託先一覧</a> 2026-10-12）。当社がサポートを依頼したりセキュリティ事故が起きたりした場合は、再委託先一覧でサポートを担う Supabase, Inc.（米国）と Supabase Pte. Ltd.（シンガポール）の担当者が必要な範囲で閲覧することがあります。Supabase はサポート担当者が世界各地に分散していると説明しており、具体的な国は明らかにしていません（Supabase データ所在地・移転 FAQ 2026-10-06 版）。</p>
+          <p>項目: 第2項の表のサーバー保存項目、サーバーのリクエスト記録（IP アドレスが含まれることがあります）</p>
+          <p>時期と方法: 本ゲームがサーバーに接続するたびに暗号化された通信（HTTPS）で送信。サポート担当者の閲覧はサポート依頼やセキュリティ事故のときのみ</p>
+          <p>保有・利用期間: サーバーのデータベースの項目別の保管期間は第7項のとおりです。当社が利用する Supabase Pro プランでは、リクエスト記録と毎日のバックアップをそれぞれ7日保管し、ポイントインタイムリカバリーは使いません。プロジェクトが削除されるか、当社の Supabase アカウントが削除・終了されると、Supabase はその日から30日以内に、バックアップと再委託先のコピーを含む関連データを削除します。ただしシステムログに含まれるデータは、同じ日から最長365日まで標準の保管スケジュールに従って残ることがあり、適用法令がより長い保管を求める場合はその期間保管されます。このように残るデータは、法令遵守に必要な場合を除き復元や積極的な処理をせず、保管期間が終わると削除されます（<a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase DPA 11.2</a>）。</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC: Google Play の購入確認と返金の照会、Play Integrity による正規品確認</h3>
+          <p>事業者と連絡先: Google LLC（米国）、個人情報の問い合わせ先 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>国: Google のデータセンターがある米国、チリ、ベルギー、デンマーク、フィンランド、ドイツ、アイルランド、オランダ、ノルウェー、英国、台湾、日本、シンガポール、マレーシア（<a href="https://datacenters.google/locations/">Google データセンターの所在地</a>）</p>
+          <p>項目: 購入トークン、注文情報、アカウント識別値（プレイヤー番号のハッシュ）、正規品確認のリクエストと判定、重複して決済された注文の返金リクエスト（注文番号）</p>
+          <p>時期と方法: 購入と復元のとき、返金の照会（6時間ごと）、正規品確認のときに暗号化された通信で送信。重複して決済された注文の自動返金リクエストは、サーバーがその注文を処理するときに送ります。</p>
+          <p>保有・利用期間: Google は、決済関連情報を税務・会計・紛争解決などの理由で長く保管することがあると説明していますが（<a href="https://policies.google.com/technologies/retention">Google の保管ポリシー</a>）、このゲームが送る購入トークン、注文情報、アカウント識別値、返金リクエスト情報それぞれの保管期間は、確認した公開文書には示されていません。Play Integrity が収集する情報は Google が定めた固定の保管期間が過ぎた後に削除され、公式文書はその期間の長さを示していません。</p>
+        </div>
+        <div class="box">
+          <h3>Apple Inc.: App Store の購入確認と返金の照会、App Attest による正規品確認</h3>
+          <p>事業者と連絡先: Apple Inc.（米国）、個人情報の問い合わせ先 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a></p>
+          <p>国: 米国（Apple Inc. が保存。欧州経済領域、英国、スイスのお客様の情報はアイルランドの Apple Distribution International Limited が管理）</p>
+          <p>項目: 購入の取引情報、アカウント識別値（プレイヤー番号のハッシュ）、端末認証のリクエスト、アプリのダウンロード取引番号、取引番号（取引履歴と通知履歴の照会）</p>
+          <p>時期と方法: 購入と復元のとき、返金の照会（6時間ごと）、正規品確認のときに暗号化された通信で送信。決済結果が確認できていない購入は、購入リクエストの時と6時間ごとの定期処理で取引履歴を照会します。</p>
+          <p>保有・利用期間: Apple は、App Store の購入・ダウンロードに関連する情報を、地域ごとの財務報告法令が定める期間保管すると説明しています（<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store プライバシー通知</a>）。大半のお客様は最低10年で、中国など一部の国・地域では30年の保管が求められることがあります。コンテンツの購入・ダウンロード記録は、再ダウンロードできるよう Apple アカウントがある間も維持され、一部の購入情報はアカウントを閉じた後も事業記録として残ることがあります。この基準が、当社が送るアカウント識別値、アプリのダウンロード取引番号、各照会リクエスト情報にそれぞれどう適用されるかは、確認した公開文書には示されていません。App Attest 情報の Apple 側の保有・利用期間も、確認した公式文書には示されていません。</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC: Gmail によるお問い合わせメールの保管</h3>
+          <p>事業者と連絡先: Google LLC（米国）、個人情報の問い合わせ先 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>国: Google のデータセンターがある米国、チリ、ベルギー、デンマーク、フィンランド、ドイツ、アイルランド、オランダ、ノルウェー、英国、台湾、日本、シンガポール、マレーシア</p>
+          <p>項目: メールアドレス、お問い合わせ内容、お知らせいただいたお客様番号と本人確認情報</p>
+          <p>時期と方法: お問い合わせメールを受け取ったとき</p>
+          <p>保有・利用期間: お問い合わせメールと処理記録は受信日から3年間保管し、期間が過ぎたメールは第7項の月次整理で削除します。進行中の紛争や法的要請に関するメールは、その件が終わるまで保管します。当社が Gmail で削除したメールはまずゴミ箱に移り、手動で完全削除しない限り30日後に完全削除されます。Google の一般的な削除手続きは通常約2か月かかり、バックアップには最長6か月残ることがあり、技術的な理由で遅れる場合もあります（<a href="https://policies.google.com/technologies/retention">Google の保管ポリシー</a>）。これはメールごとの最終削除日を保証する期間ではありません。</p>
+        </div>
+        <p>アプリからの新しい送信を望まない場合は、第1項の「オンライン機能」をオフにしてください。オフにすると、アプリはサーバー、広告、決済に新しいリクエストを送らずにゲームを続けられますが、進行のバックアップ、広告報酬、ショップ、購入の復元は使えません。すでにサーバーにある記録の処理（返金の照会、同意した場合の Apple への提供）はオフにするだけでは止まらないため、第6項の同意の撤回か第8項のアカウント削除をお申し込みください。お問い合わせメールの保管を望まない場合は、メールでのお問い合わせをお控えください。</p>
+      </section>
+
+      <section><h2>お客様の権利</h2>
+        <p>お客様はいつでもご自身の情報の閲覧、訂正、削除、処理の停止と、第6項の Apple への提供の同意の撤回を求めることができます。第5項のように自動的に決定された事項については、説明と担当者による見直しを求めることができます。お客様番号を添えてお問い合わせメールでお申し出いただければ、遅滞なく対応し結果をお知らせします。法律が保管を求める情報については、その事実と期間をお知らせします。14 歳未満の児童の法定代理人も同じ権利を持ちます。</p>
+        <h3>苦情の受付と対応</h3>
+        <p>個人情報やゲームのご利用（決済、商品の付与、広告報酬、返金と利用制限、アカウント削除など）に関する苦情は <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> へお送りください。担当は QWOVE カスタマーサポートです。起きたこととご希望の対応を書き、お客様番号があればあわせて、決済に関することは注文番号もお知らせください。お客様番号がなくても受け付けます。</p>
+        <p>対応の手順：受付後、必要な場合は本人確認の情報をお願いし、記録を確認して結果をメールでお知らせします。遅滞なく対応し、遅れる場合は理由と予定をお知らせします。第5項の自動的な決定についての説明と見直しの請求には、受け付けた日から30日以内に回答します。</p>
+        <p>インドのお客様：ゲームに関する苦情への当社の決定に納得できない場合、当社が決定を伝えた日から30日以内に Online Gaming Authority of India に不服を申し立てることができます（Promotion and Regulation of Online Gaming Rules, 2026）。苦情が解決されないままの場合も、同機関に申し立てることができます。同機関の決定に対しては、インド電子情報技術省（MeitY）の Secretary にさらに不服を申し立てることができます。</p>
+      </section>
+
       <section><h2>児童</h2>
-        <p>本ゲームは 13 歳未満の児童を主な対象としていません。14 歳未満の児童がお問い合わせを送るには、法定代理人の同意が必要です。</p>
+        <p>本ゲームは 13 歳未満の児童を対象としていません。初回起動時に 14 歳未満と回答すると、オンライン機能がオフの状態で始まり、サーバー、広告、購入確認にリクエストを送りません。14 歳未満の児童がお問い合わせを送るには、法定代理人の同意が必要です。</p>
       </section>
+
       <section><h2>安全管理措置</h2>
-        <p>本ゲームは端末の外に情報を送りません。お問い合わせメールは、アクセス権限を担当者に限ったメールボックスで保管します。</p>
+        <p>サーバーとのすべての通信は暗号化（HTTPS）します。認証値と復旧・機種変更コードはハッシュでのみ保存します（第7項の一時保管する暗号化された認証値を除く）。アプリはデータベースに直接アクセスできず、サーバー関数だけがデータを読み書きします。データベースへのアクセスは担当者に限定します。お問い合わせメールは、アクセス権限を担当者に限定したメールボックスに保管します。</p>
       </section>
+
+      <section><h2>自動収集の仕組み</h2>
+        <p>本ゲームは Cookie を使用しません。広告 SDK による識別子の処理は第4項のとおりです。</p>
+      </section>
+
       <section><h2>ポリシーの変更</h2>
-        <p>本ゲームに広告、課金、サーバー機能を追加するなど情報の取り扱いが変わる場合は、その機能を含むバージョンを配信する前に本ポリシーを改め、施行日と変更内容をこのページとゲーム内でお知らせします。</p>
+        <p>変更内容と施行日を、施行の7日前からこのページとゲーム内でお知らせします。お客様に不利な変更や収集項目が増える変更は30日前からお知らせし、法律が同意を求める場合は同意を得ます。この事前のお知らせは、本ポリシーの施行後の変更から適用します。</p>
       </section>
+
       <section><h2>会社情報とお問い合わせ</h2>
         <div class="box">
-          <p>商号：QWOVE（쿼브）<br>個人情報の窓口：QWOVE カスタマーサポート</p>
-          <p>お問い合わせ：<a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>商号：QWOVE（쿼브）<br>事業者登録番号：309-05-67693<br>個人情報の窓口：QWOVE カスタマーサポート</p>
+          <p>連絡先：<a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>電話：<a href="tel:+827045716567">+82-70-4571-6567</a></p>
+          <p>韓国での権利侵害の相談：個人情報侵害申告センター（韓国内 118、<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>）、個人情報紛争調停委員会（1833-6972、<a href="https://www.kopico.go.kr">www.kopico.go.kr</a>）</p>
         </div>
       </section>
     </div>
@@ -169,37 +741,225 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>负债老板养成记 隐私政策</h1>
-      <div class="meta">生效日期 2026年11月15日 · 包名 <code>com.kokokopam.debtboss</code></div>
+      <div class="meta">生效日期 2026-12-13 · 包名 <code>com.kokokopam.debtboss</code></div>
     </header>
     <div class="body">
-      <p>QWOVE（쿼브，以下简称“本公司”）在此说明手机游戏《负债老板养成记》（英文名 Debt Boss Tycoon，以下简称“本游戏”）如何处理用户的个人信息。</p>
-      <p>本政策以韩语、英语、日语、简体中文和繁体中文提供。译文与韩语版本不一致时，以韩语版本为准。</p>
-      <section><h2>本公司收集的信息</h2>
-        <p>本游戏没有注册和登录，不会询问或读取姓名、电话号码、电子邮件地址、位置、通讯录或照片。本游戏不会向本公司的服务器或任何广告、分析公司发送信息。因此，本公司不会通过本游戏收集用户的个人信息。</p>
+      <p>QWOVE（쿼브，以下简称“本公司”）在下文列出了手机游戏《负债老板养成记》（英文名 Debt Boss Tycoon，以下简称“本游戏”）处理的全部信息。本游戏没有注册和登录，不会询问姓名、电话号码、电子邮件地址或住址，也不会访问设备的位置、通讯录、照片、麦克风或摄像头。</p>
+      <p>本政策提供韩语、英语、日语、简体中文和繁体中文版本。译文与韩语版不一致时，以韩语版为准。上一版政策是自2026年11月15日至本政策生效日前一日施行的版本（适用于没有在线功能的版本）。</p>
+
+      <section><h2>在线功能与年龄确认</h2>
+        <p>本游戏首次启动时会询问您是否已满 14 周岁，并显示“在线功能说明”。第2条及之后所述的服务器传输、广告和购买验证，只有在您回答已满 14 周岁并开启在线功能时才会发生。</p>
+        <p>如果您回答未满 14 周岁，游戏将在在线功能关闭的状态下开始，不会向本公司服务器和广告公司发送请求，您可以仅凭设备内存档继续游玩。您可以随时在设置的“在线功能”中关闭或开启。关闭后，本游戏不会向本公司服务器和广告公司发送新的请求，进度备份、广告奖励、商店和恢复购买将无法使用。</p>
+        <p>关闭在线功能后，已在服务器上的记录不会被删除，本公司服务器会继续进行基于这些记录的处理：每6小时一次的商店退款查询与收回、处理 Apple 服务器通知、在您同意第6条向 Apple 提供时按 Apple 的请求提供消费信息、按第7条期限进行的清理。如需停止向 Apple 提供，请按第6条的方法撤回同意；如需删除全部服务器记录，请申请第8条的删除账号。对付款结果尚未确认的购买进行核实（查询 Apple 购买通知和交易记录）以及对重复付款的 Google 购买自动退款，也会继续进行。</p>
       </section>
-      <section><h2>保存在设备上的信息</h2>
-        <p>游戏进度（金钱、身份、员工、设置等）仅保存在用户的设备中。卸载应用时会一并删除。</p>
-        <p>如果安卓设备开启了自动备份功能，设备操作系统可能会将游戏存档文件包含在用户本人的 Google 账号备份中。该备份由 Google 按照用户的设备设置处理，本公司无法查看。可以在设备设置中关闭。</p>
+
+      <section><h2>处理的信息及目的</h2>
+        <div class="tbl"><table>
+          <tr><th>项目</th><th>内容与时间</th><th>目的</th><th>依据</th></tr>
+          <tr><td>玩家编号</td><td>首次连接服务器时由服务器随机生成的编号、便于识读的客户编号（例：ABCD-1234）、游戏首次运行时生成的随机安装编号及其登记时间</td><td>进度备份、发放购买内容和广告奖励、核实咨询和删除账号申请、防止同一安装重复登记</td><td>履行合同</td></tr>
+          <tr><td>认证值</td><td>用于确认您的设备拥有您的记录的值。服务器只保存哈希值而非原文（下方恢复与换机一行中的短期保存除外）。首次连接时</td><td>防止他人访问您的记录</td><td>履行合同</td></tr>
+          <tr><td>恢复码与进度恢复</td><td>自应用版本1.0.9起，在设置中通过"查看恢复码"获取恢复码时，服务器保存该码的哈希值。执行"用恢复码继续"时，保存为在重发同一请求时返回相同结果而加密短期保存的新认证值，以及请求 IP 地址（次数限制记录）。从服务器取回进度时（用恢复码继续之后、设备中的存档无法读取时等），保存恢复请求的处理结果（包括恢复的进度副本）。换机码只存在于服务器上，游戏界面中没有，仅在被使用时保存该码的哈希值、有效期限和加密的新认证值</td><td>设备丢失或更换时找回记录、处理因连接中断而重发的请求、防止滥用</td><td>履行合同</td></tr>
+          <tr><td>备份停止时的选择</td><td>如果因在其他设备上继续了进度而导致本设备备份停止，可以选择"用此设备的进度继续"；如果设备中的存档绑定在其他玩家编号上，且当前账号在服务器上没有进度，可以将其重新绑定到当前账号。此时保存请求编号、处理结果（恢复编号、下一个存档编号、继承编号）、用于回退的此前进度基准记录（最多3个），以及覆盖前其他设备的进度副本</td><td>在不丢失进度的情况下恢复备份、核查异常进度</td><td>履行合同</td></tr>
+          <tr><td>应用信息</td><td>应用版本号、付款所用的商店（Google Play 或 App Store）。每次请求时</td><td>版本兼容、最低版本提示、按商店验证购买</td><td>履行合同</td></tr>
+          <tr><td>连接记录</td><td>最后连接时间、连接次数、服务器认可的连接时长合计、是否已还清债务。应用启动、返回应用、每10分钟，以及屏幕开启期间每1分钟发送的确认信号</td><td>核实按连接时长获得的红包奖励、运营服务、防止滥用</td><td>履行合同</td></tr>
+          <tr><td>连接 IP 地址</td><td>服务器接收请求时看到的地址。首次登记、使用恢复码、使用换机码的请求中，还会将地址一并保存在次数限制记录里</td><td>限制过多请求、防止滥用</td><td>履行合同</td></tr>
+          <tr><td>游戏进度副本</td><td>存档文件副本（金钱、债务、世代、身份、游玩时间、所穿服装与随行伙伴、游戏内消费记录、按来源统计的游戏币收入合计等游戏信息）、主线剧情进度记录、狂热状态、重新开始前一刻的最新副本（仅在重新开始时）。应用启动、返回应用、晋升、继承、切换应用时，以及游玩中每10分钟</td><td>保管进度记录、计算广告奖励上限、检查异常进度</td><td>履行合同</td></tr>
+          <tr><td>游戏内行为记录</td><td>游戏币消费明细（类别、金额、对象、等级）、按来源统计的游戏币收入合计。与进度副本一同上传</td><td>核查并纠正错误发放、检查异常进度</td><td>履行合同</td></tr>
+          <tr><td>进度检查与账号信任状态</td><td>进度速度超过标准时的进度摘要、判定理由和检查用进度副本。存档格式检查结果、是否装备了未拥有的付费服装或伙伴以及是否为试用的判定、账号信任状态（新账号、旧账号、已批准、受限）及其时间。上传进度副本和处理服务器函数时</td><td>检查异常进度和篡改、调整广告奖励上限</td><td>履行合同</td></tr>
+          <tr><td>活动与红包记录</td><td>活动局（一局还债、谈判等）的类型和开始时间、完成当日结算的日期、红包发放编号和时间、是否已使用、世代</td><td>核实广告奖励的依据（同一局只奖励一次）、每日一次的限制</td><td>履行合同</td></tr>
+          <tr><td>广告奖励记录</td><td>广告位置、发放编号、发放金额（游戏币）、广告公司的奖励确认信息（交易编号）、是否为免广告领取、时间、当时的服务器配置版本</td><td>发放奖励、每日上限、防止重复发放</td><td>履行合同（向 Google 发送基于第6条甲的两项同意）</td></tr>
+          <tr><td>广告同意记录</td><td>分别开启或关闭第6条甲两项同意的记录（文本版本号、时间）。在同意界面或设置中变更时</td><td>确认同意与撤回</td><td>第6条甲同意的记录</td></tr>
+          <tr><td>服务器维护期间的广告奖励确认原文</td><td>服务器维护期间到达的 Google 广告奖励确认请求会原样保存，维护后处理：玩家编号、广告发放编号、广告交易编号、广告单元、奖励值、时间、签名</td><td>避免因维护而丢失广告奖励</td><td>履行合同</td></tr>
+          <tr><td>正版验证结果</td><td>Android：Google Play Integrity 判定（应用是否从 Google Play 安装并拥有正常许可、设备完整性）。iOS：Apple App Attest 设备密钥编号、公钥和使用次数。通过时记录有效时间（6小时），未通过时记录判定值或原因。在广告奖励、狂热、进度恢复、换机中服务器要求验证时</td><td>防止篡改应用和滥用</td><td>履行合同</td></tr>
+          <tr><td>购买记录</td><td>商品编号及该商品赋予的权益、Google Play 购买令牌或 Apple 原始交易 ID、订单号、购买时间、是否为测试购买、处理状态（已验证、已退款、已收回及原因）、拥有权益的玩家编号及权益转移时间、首次使用商品的项目和时间。购买、恢复和首次使用商品时。对于重复付款且没有可新增内容的 Google 购买，另行保留自动退款记录（订单号、购买令牌原文、商品、处理状态）。对于商品（即使只是部分）重复付款的 Google 购买，为处理退款，会从 Google 取得相关订单（最多6笔）的实际扣款金额、币种和订单状态，与订单号一起保存在运营台账中</td><td>发放和恢复商品、核实退款、防止重复发放、判断撤销购买（首次使用时间）</td><td>履行合同；法定保存依据第7条所列法律</td></tr>
+          <tr><td>付款前购买预约与"结果确认中"记录</td><td>商品、预约时间、设备生成的购买流程编号、状态（付款前、等待批准、结果确认中）、Google 等待批准时的购买令牌、App Store 的应用下载交易编号（下一行）。打开付款界面之前以及通知等待批准时。设备上的账号更换后遗留的等待批准记录，会附带此前的玩家编号发送，并按原账号处理。如果 App Store 购买的付款结果始终无法确认而解除预约，会作为"结果确认中"记录保留约30天，期间无法购买同一商品及重叠商品</td><td>防止重叠商品重复付款和其他设备同时付款、区分同一设备的重试、发放结果不明的付款</td><td>履行合同</td></tr>
+          <tr><td>Apple 应用下载交易编号</td><td>App Store 为每个 Apple 账户和应用分配编号（appTransactionId）。iOS 应用（iOS 16 及以上）在设备上取得由 Apple 签名的应用下载记录，在开始 App Store 购买或通知等待批准时发送给服务器，服务器只将其中的该编号保存在预约记录中。付款确认后，仅在运营台账中记录编号是否一致。无法取得该记录时不打开付款界面，再次点按购买时可能出现 App Store 登录窗口</td><td>付款结果不明时查询 Apple 交易记录以发放商品或解除预约、防止重复付款</td><td>履行合同</td></tr>
+          <tr><td>账号标识值与 Apple 购买通知</td><td>预约 App Store 购买时，保存账号标识值（玩家编号的哈希值）与玩家编号的对应关系。服务器每6小时查询 Apple 的通知记录，保存一次性购买通知的交易编号、账号标识值、商品、通知时间、接收时间和处理时间。仅保存在游戏中预约过 App Store 购买的账号的通知</td><td>即使应用未能报告付款也发放已购商品、结算结果不明的预约</td><td>履行合同</td></tr>
+          <tr><td>退款相关记录</td><td>是否同意第6条、所同意文本的版本号和时间、撤回同意、因退款收回的件数和事件数、使用限制状态、发送给 Apple 的消费信息答复记录</td><td>第5条的退款收回和使用限制、第6条的提供</td><td>履行合同（向 Apple 提供及其同意记录基于第6条乙的两项同意）</td></tr>
+          <tr><td>账号间退款记录关联</td><td>退款事件记录（购买令牌哈希值、退款确认时间、是否撤销）以及各事件关联到哪个账号的关联记录（哈希值和玩家编号）。购买通过恢复或设备迁移转到其他账号时，转出账号的购买（包括尚未退款的）和退款事件也会关联到接收账号。在确认退款和转移购买时。保存期限见第7条</td><td>防止在退款后更换账号以规避使用限制</td><td>履行合同（防止欺诈）</td></tr>
+          <tr><td>商店通知处理记录</td><td>Apple 发送的服务器通知的类型、交易编号和处理结果。服务器维护期间收到的通知会保存原文（Apple 签名的通知和交易信息：交易编号、商品、购买时间、账号标识值、金额和币种等），之后处理。为避免同一通知处理两次，还保留通知编号</td><td>核实退款并作为处理凭证</td><td>履行合同；法定保存依据第7条所列法律</td></tr>
+          <tr><td>运营台账</td><td>服务器所处理事项的记录：登记、上传进度副本（序号、原因、检查结果）、删除账号申请与取消、广告奖励的签发与发放（承诺金额、实际金额、因上限削减的金额、广告交易编号）、购买验证与权益转移、退款收回与使用限制、正版验证结果、进度检查与信任状态判定、继承等游戏处理。大多数行包含玩家编号和时间</td><td>核查并纠正错误发放、处理咨询、核查滥用</td><td>履行合同</td></tr>
+          <tr><td>咨询</td><td>电子邮件地址、咨询内容、您提供的客户编号和身份核实信息。咨询时</td><td>答复和处理、删除账号申请的身份核实</td><td>履行合同；法定保存依据第7条所列法律</td></tr>
+        </table></div>
+        <p>依据栏中的“履行合同”，是指为提供您所请求的游戏服务（进度备份、付款与商品发放、广告奖励、回复咨询、防止欺诈）所需的处理，依据韩国《个人信息保护法》第15条第1款第4项，无需另行取得同意。法定保存依据第7条所列法律。基于同意处理的，是第6条甲（AdMob 广告）和第6条乙（向 Apple 提供）中的向第三方提供与跨境传输，均为可选同意。</p>
+        <p>购买时，本游戏会将玩家编号经哈希处理后得到的账号标识值（无法还原出原编号的值）一并发送给 Google Play 或 App Store，以免其他账号的购买被误关联。支付卡信息由 Google Play 和 App Store 直接处理，本公司不会收到。对于 App Store 购买，如上表所述，本公司服务器还会保存该标识值与玩家编号的对应关系。付款金额不保存在购买记录中。但重复付款的 Google 订单的扣款金额和币种会如上表所述保存在运营台账中，服务器维护期间保存的 Apple 通知原文中可能包含金额和币种。</p>
       </section>
-      <section><h2>Google Play 处理的信息</h2>
-        <p>本游戏的安装和追加剧情内容的下载由 Google Play 处理。在此过程中 Google 处理的信息适用 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>。</p>
+
+      <section><h2>设备内信息、备份与通知</h2>
+        <p>游戏进度以加密形式保存在设备内。存档文件中除进度内容外，还包含玩家编号以及存档、恢复和继承编号。同一应用存储空间中还有身份文件（玩家编号、客户编号、连接服务器用的认证值）、打开存档文件的设备密钥、用恢复码继续之前的身份和存档副本，以及设置值（同意标记、处理中的购买通知等）。</p>
+        <p>如果使用 Android 自动备份或设备间迁移、iOS 的 iCloud 备份等设备备份，操作系统可能会将上述文件转移到您本人的 Google 账号或 iCloud 备份，或新设备上；恢复这些文件的设备会以同一账号继续。安装编号和锁文件不参与备份。该备份由 Google 或 Apple 按照您的设备设置处理，本公司无法查看。</p>
+        <p>通知只有一种，用于在金库已满时提醒您。通知的预约和内容只在设备内处理，不会发送给本公司或其他任何地方。通知权限只在您第一次看到金库已满之后询问一次，拒绝也不影响游戏。您可以在设备设置中关闭通知。</p>
+        <p>游戏的安装、更新和追加剧情内容的下载由 Google Play 或 App Store 处理，相关信息适用各公司的政策（<a href="https://policies.google.com/privacy">Google</a>、<a href="https://www.apple.com/legal/privacy/">Apple</a>）。</p>
       </section>
-      <section><h2>联系我们时</h2>
-        <p>通过电子邮件联系我们时，您的电子邮件地址和咨询内容仅用于回复和处理。咨询处理记录依据韩国《电子商务等消费者保护法》保存 3 年后删除。如需删除，请发送邮件至同一地址。在法律要求保存的期间内，我们会告知您这一情况。</p>
+
+      <section><h2>广告</h2>
+        <p>本游戏只在您自己选择领取奖励时显示激励广告。广告公司 Google AdMob 的 SDK 为投放广告、衡量广告效果、分析和防止欺诈，会收集和处理以下信息：IP 地址（可能用于推断大致位置）、应用启动、点按、视频观看等应用使用互动以及展示的广告、应用启动时间、卡顿率、耗电量等诊断与性能信息、设备标识符（Android 广告 ID 和应用集 ID，iOS 的应用或开发者范围标识符）。本游戏在 iOS 上不请求应用跟踪授权。广告公司的处理适用 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>，向 Google 提供的内容见第6条甲。</p>
+        <p>只有在本游戏请求广告时把玩家编号和广告发放编号一并发送给广告公司，且广告公司在观看结束后将这些值和广告交易编号发送到本公司服务器之后，才会发放观看广告的奖励。通过“免广告领取”购买权益领取的奖励不观看广告，因此服务器确认权益后立即发放，不会发送给广告公司。</p>
+        <ul>
+          <li>在欧洲经济区、英国、瑞士等需要同意的地区，在本公司的同意界面中同意后，准备广告时还会通过 Google 的同意界面询问您。</li>
+          <li>您可以在设备设置中重置或删除广告 ID，并关闭个性化广告。</li>
+          <li>只有在您首次点击激励广告按钮时于本公司的同意界面中作出第6条甲的两项同意（向第三方提供、跨境传输）后，才会启动广告 SDK。拒绝任何一项后只是无法领取广告奖励，并可在设置中分别撤回同意。</li>
+          <li>在线功能关闭时不会启动广告 SDK；从开启改为关闭后，不会发送新的广告请求。</li>
+        </ul>
       </section>
+
+      <section><h2>退款核实与使用限制</h2>
+        <p>本公司服务器每6小时查询一次 Google Play 已作废、已退款的购买列表和 Apple 的退款记录，同时接收 Apple 的服务器通知。确认退款后，会收回该商品以及通过该商品获得的福利。</p>
+        <p>如果您已收到的商品的退款已确定，在收到收回已在应用中生效的确认之前，将限制开始活动、红包、广告奖励、狂热、剧情推进、继承和新的购买。在此期间上传的进度存档只予保存，不认可其中的进度；重新开始的存档不予接收。购买验证、恢复购买、获取权益列表、删除账号和设置仍可使用。确定时间在3天之内的多笔退款视为一个事件，从第二个事件起不再解除限制（永久限制）。对未收到或未使用的商品在购买后7天内退款（考虑到商店处理时间，另宽限3天）、测试购买以及开发者退款，只收回不限制。</p>
+        <p>购买通过恢复或设备迁移转到其他账号时，转出账号的退款事件也会接续到接收账号一并计算。其中包括转出账号此前从其他账号接续的部分；转移时该账号持有的购买日后被退款的，也会计算。同一笔退款只计算一次；原退款被撤销时，接收账号的限制也会重新计算并一并解除。即使删除转出账号，接收账号的关联仍会保留，但不保留已删除账号的玩家编号。此时使用的信息是退款事件标识（购买令牌哈希值）和关联记录，目的是防止在退款后更换账号以规避限制。处理依据为履行合同（防止欺诈），保存期限依第7条。</p>
+        <p>在付款结果尚未确认的购买仍然存在期间（第2条的购买预约和"结果确认中"记录），服务器会自动不受理同一商品及重叠商品的新购买。另外，当 App Store 尚未确认完毕的预约、等待批准和"结果确认中"记录合计达到5条时，不论何种商品均不再受理新的 App Store 购买，并引导您联系客服。对此决定，您也可以按下述方式要求说明和复核。</p>
+        <p>此限制由服务器根据商店退款记录以及购买和使用记录自动决定。您可以附上客户编号，发送邮件至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>，要求说明该决定并由工作人员复核。</p>
+      </section>
+
+      <section><h2>向第三方提供</h2>
+        <p>本公司仅在以下两种情况下向第三方提供个人信息。两家接收方都在境外，提供伴随跨境传输，因此每种情况都会分别征求①向第三方提供的同意和②跨境传输的同意。两个勾选框初始均为未勾选，只有两项同意都具备时才会发送；任何一项被拒绝或撤回，都不会发送。本公司会就每项同意记录是否同意、文本版本号和时间。</p>
+        <h3>甲. Google：AdMob 激励广告（可选同意）</h3>
+        <p>首次点击激励广告按钮时，您可以在本公司的同意界面中分别选择以下两项同意。在两项同意都具备之前，不会启动广告 SDK，也不会向 Google 发送任何信息。</p>
+        <div class="box">
+          <h3>① 向第三方提供的同意（可选）</h3>
+          <p>接收方：Google LLC（美国，隐私咨询 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>）。在 AdMob 中，Google 是与本公司分别决定处理方式的独立个人信息处理者（<a href="https://support.google.com/admob/answer/7666366">Google 的说明</a>）。</p>
+          <p>提供目的：Google 的激励广告投放、广告效果衡量、分析和防止欺诈；本公司确认广告已观看</p>
+          <p>提供项目：第4条所述广告 SDK 收集项目（IP 地址、应用使用互动与展示的广告、诊断与性能信息、设备标识符）、用于确认奖励的玩家编号和广告发放编号</p>
+          <p>保存和使用期限：Google 按信息类型和收集原因确定保存期限（<a href="https://policies.google.com/technologies/retention">Google 保存政策</a>）。公开的例子是：广告服务器记录在9个月后删除部分 IP 地址、18个月后删除 Cookie 信息以实现匿名化，出于安全、防欺诈、财务记录保存、遵守法律等目的的信息可能保存更久。该标准并非所提供全部项目的删除期限。包括玩家编号和广告奖励编号在内的各提供项目的单独保存和使用期限，在我们查阅的 Google 公开文件中没有载明。</p>
+        </div>
+        <div class="box">
+          <h3>② 跨境传输的同意（可选）</h3>
+          <p>传输接收方：Google LLC（美国，隐私咨询 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>）。在 AdMob 中，Google 是与本公司分别决定处理方式的独立个人信息处理者（<a href="https://support.google.com/admob/answer/7666366">Google 的说明</a>）。</p>
+          <p>传输目的国：Google 设有数据中心的美国、智利、比利时、丹麦、芬兰、德国、爱尔兰、荷兰、挪威、英国、台湾、日本、新加坡、马来西亚（<a href="https://datacenters.google/locations/">Google 数据中心位置</a>）</p>
+          <p>传输时间与方式：同意后，在准备、请求和观看广告时，由应用内的广告 SDK 通过加密通信（HTTPS）发送到 Google 服务器。</p>
+          <p>传输项目、目的、保存期限：与①相同。</p>
+        </div>
+        <p>拒绝与撤回：您有权分别拒绝两项同意。拒绝任何一项后只是无法领取广告奖励，不影响其他游戏使用。同意后也可以随时在设置中分别撤回两项同意，撤回任何一项后应用不会再通过广告 SDK 发送新的请求。在欧洲经济区、英国、瑞士等地区，还会一并显示 Google 的同意界面。</p>
+        <h3>乙. Apple：申请退款时的发放与使用记录（可选同意）</h3>
+        <p>在 App Store 购买时，您可以在购买确认窗口中分别选择以下两项同意。不同意也不会对付款和使用游戏造成任何不利影响。仅适用于两项同意都已作出的用户的 App Store 购买；对于 Google Play 购买，不会向 Google 发送。</p>
+        <div class="box">
+          <h3>① 向第三方提供的同意（可选）</h3>
+          <p>接收方：Apple Inc.（美国，隐私咨询 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>）</p>
+          <p>提供目的：作为 Apple 退款审核的判断依据</p>
+          <p>提供项目：该笔购买是否已发放、是否已使用（是否有首次使用记录）、购买前已展示商品外观和能力数值这一事实、本公司对退款的意见。不发送姓名、联系方式和玩家编号。</p>
+          <p>保存和使用期限：Apple 说明，为处理退款请求，在用户同意的情况下可能从开发者处获得购买是否已使用等信息（<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store 隐私声明</a>）。但本公司提供的发放与否、使用与否、购买前已展示商品信息这一事实、退款意见，各自的保存和使用期限及删除时点，在我们查阅的 Apple 公开文件中没有载明。本公司保存的同意记录与 Apple 保存的资料相互独立，两项同意各自的有无、文案版本号和时间保存至账号删除时。</p>
+        </div>
+        <div class="box">
+          <h3>② 跨境传输的同意（可选）</h3>
+          <p>传输接收方：Apple Inc.（美国，隐私咨询 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>）</p>
+          <p>传输目的国：美国（由 Apple Inc. 保存。欧洲经济区、英国、瑞士用户的信息由爱尔兰的 Apple Distribution International Limited 管理）</p>
+          <p>传输时间与方式：当您向 Apple 申请退款且 Apple 请求消费信息时，本公司服务器通过加密通信（HTTPS）发送到 Apple 服务器。即使关闭在线功能，在撤回同意之前仍会发送。</p>
+          <p>传输项目、目的、保存期限：与①相同。</p>
+        </div>
+        <p>拒绝与撤回：您有权分别拒绝两项同意，拒绝不会带来任何不利影响。同意后，您可以附上客户编号发送邮件至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> 申请撤回，或自应用版本 1.0.9 起在设置界面中分别撤回两项同意。记录任何一项撤回之后收到的请求将不再发送。</p>
+        <p>对未收到或未使用的商品在购买后7天内退款时（含商店处理宽限3天），本公司不会发送反对退款的意见。</p>
+      </section>
+
+      <section><h2>保存期限与销毁</h2>
+        <div class="tbl"><table>
+          <tr><th>信息</th><th>保存期限</th></tr>
+          <tr><td>玩家编号、客户编号、安装编号、认证值和恢复码的哈希值</td><td>至账号删除（预约删除7天后删除）</td></tr>
+          <tr><td>恢复或换机时加密保存的认证值、进度恢复请求的处理结果</td><td>恢复和进度恢复请求自请求时起1天。换机码自生成起24小时内可用，过期1天后删除记录和加密认证值</td></tr>
+          <tr><td>备份停止时的选择记录</td><td>请求处理结果在应用确认已应用或该设备的下一次备份被接受后删除；如未收到确认，保存至账号删除。此前进度基准记录最多3个（生成新记录时从旧的开始删除），保存至账号删除。覆盖前其他设备的进度副本保存7天</td></tr>
+          <tr><td>广告同意记录</td><td>至账号删除</td></tr>
+          <tr><td>服务器维护期间保存的广告奖励确认原文</td><td>能够关联到现有账号（或该账号的广告签发记录）的原文保存至处理完成，若始终无法处理则保留至账号删除。已处理完的（发放或拒绝）和无法关联到任何账号的，自接收时起满90天后删除。无法关联到任何账号且未经处理即删除的，仅在运营台账中留下件数，不含原文和玩家编号。删除账号时，该账号的原文一并删除</td></tr>
+          <tr><td>连接记录</td><td>只覆盖保存最新值。至账号删除</td></tr>
+          <tr><td>应用信息</td><td>不在本公司数据库中另行累积（仅用于处理请求；付款所用的商店按购买记录期限保存）</td></tr>
+          <tr><td>游戏进度副本</td><td>最新1份以及最近7天内按日期的副本。重新开始前的副本最多3份，各保存7天。超过30天未连接时删除按日期的副本，只保留最新1份。主线剧情进度和狂热状态保存至账号删除</td></tr>
+          <tr><td>检查用进度副本与检查记录</td><td>检查用副本90天（最多10份）。已处理的判定记录自记录时起90天，未处理的判定记录最长1年</td></tr>
+          <tr><td>账号信任状态及记录该判定的台账行</td><td>至账号删除</td></tr>
+          <tr><td>游戏内行为记录（按日期的记录）</td><td>30天。相同内容也在进度副本中，因此在进度副本的保存期间一并保留</td></tr>
+          <tr><td>活动与红包记录</td><td>90天</td></tr>
+          <tr><td>广告奖励记录</td><td>发放记录自生成、领取确认、过期、首次下发中最晚的时间起90天后删除。但尚未领取的奖励、过期后60天内仍可恢复的奖励、进度检查仍在计算中使用的奖励予以保留。签发记录90天后删除，但若关联的发放记录仍在，或维护期间保存的该广告确认原文仍在等待处理，则一并保留。防止重复领取同一结算奖励的标记（未取消的）保存至账号删除。因退款追回而减少金额的收入翻倍广告奖励记录（已取消的除外），为核对追回内容保存至账号删除</td></tr>
+          <tr><td>正版验证结果</td><td>有效时间只覆盖保存最新值。iOS 设备密钥信息保存至账号删除。判定结果行按运营台账期限</td></tr>
+          <tr><td>请求次数限制记录（首次注册、恢复、换机包含 IP 地址）</td><td>2天（自限制时段开始起）</td></tr>
+          <tr><td>付款前购买预约与"结果确认中"记录（包括购买流程编号、Apple 应用下载交易编号）</td><td>付款确认或取消后删除。超过期限（付款前的 Google 预约为30分钟）的预约在该账号下一次购买核查时删除。Google 等待批准的记录保存至 Google 通知最终状态。结果不明的 App Store 预约保留至从 Apple 记录确认没有付款为止（通常约两天），随后作为"结果确认中"记录保留30天，再次核查后删除。如因无法向 Apple 查询等原因无法核查，则保留至可以核查为止。账号删除时删除</td></tr>
+          <tr><td>账号标识值与玩家编号的对应关系</td><td>至账号删除</td></tr>
+          <tr><td>保存的 Apple 购买通知（交易编号、账号标识值、商品、时间）</td><td>自通知时间起200天。删除账号时一并删除</td></tr>
+          <tr><td>购买记录</td><td>账号存在期间保存。删除账号后，去除玩家编号和 Google Play 购买令牌的副本（订单号、购买令牌的哈希值、商品与权益、购买时间、是否为测试购买、是否已验证、退款与收回的时间和原因、服务器记录生成时间、首次使用的项目和时间、副本生成时间）依据韩国《电子商务等消费者保护法》自购买时起保存5年（1,827天）后删除。App Store 购买以 Apple 原始交易 ID 作为订单号，因此会作为订单标识保留在该副本中。退款核实记录以哈希值代替购买令牌原文保存5年（1,827天）；找不到所有者的退款记录和核实延迟记录（仅订单号，没有则仅件数）自记录时起保存5年（1,827天）。退款事件记录（仅含购买令牌哈希值、确认时间、是否撤销、更新时间和更新编号，不含购买令牌原文和玩家编号）在有关联账号或该购买的记录仍存在期间保存；两者均不存在时，自退款确认时起5年（1,827天）后删除。删除账号时删除与账号的关联信息，事件记录保留至确认时起5年。Google 自动退款记录（订单号、购买令牌原文、商品、处理状态）自记录时起5年（1,827天）后删除；即使删除账号，也会在不含玩家编号的状态下保留至该期限</td></tr>
+          <tr><td>退款相关记录（同意、撤回、退款件数、使用限制、消费信息答复、该账号的退款记录关联）</td><td>至账号删除</td></tr>
+          <tr><td>商店通知处理记录（含 Apple 交易编号）</td><td>关联到账号的记录保存至账号删除（账号存在期间超过5年仍保留，删除账号时一并删除）。因无法判断账号或与账号删除同时发生而在不含玩家编号的状态下留下的记录，自记录时起5年（1,827天）后删除</td></tr>
+          <tr><td>服务器维护期间保存的 Apple 通知原文及已处理的通知编号</td><td>原文在处理结束后（包括多次失败后停止处理的）保存90天，等待处理的保存至处理完成。原文不含玩家编号，但包含交易编号和账号标识值；即使删除账号也保留至该期限。已处理的通知编号保存200天</td></tr>
+          <tr><td>运营台账</td><td>至账号删除。删除账号时删除该玩家编号的全部行（包括重复付款订单的扣款金额和币种）。因无法判断账号或与账号删除同时发生而在不含玩家编号的状态下留下的行（订单号、金额、交易编号、商品、处理结果、运营记录等），自记录时起5年（1,827天）后删除。其中有关处理维护期间广告确认原文的行在90天后删除；该原文尚未处理（等待或失败）而仍保存的，在原文处理完成或删除后删除</td></tr>
+          <tr><td>咨询邮件与处理记录</td><td>作为消费者投诉或纠纷处理记录保存3年。与进行中的纠纷或法律要求相关的邮件保存至事件结束</td></tr>
+          <tr><td>部署前检查用加密副本</td><td>为在部署服务器前进行检查和回滚，可能在负责人的电脑上将服务器数据库的一部分（玩家编号、进度存档、购买·广告奖励·退款状态等，不含购买令牌、订单号、客户编号和认证哈希值）加密制作副本，并在制作满6天后删除，确保在7天内删除。若用该副本回滚，期间已完成删除的账号会再次删除</td></tr>
+        </table></div>
+        <p>本公司服务器数据库中的信息，由每天运行一次（韩国时间凌晨4点）的清理任务在上述期限届满后以无法恢复的方式删除。由于每天可删除的数量有上限，在待删除数量较多或处理失败时，可能晚于期限删除，剩余部分将在下次运行时继续删除。咨询邮箱（Gmail）中的邮件在收到时加上本游戏的标签，由负责人每月一次按标签删除超过3年的邮件。与纠纷或法律要求相关的邮件保留至事件结束。</p>
+      </section>
+
+      <section><h2>删除账号</h2>
+        <p>有两种方法。无论哪种，都会预约在7天后删除，在这7天内可以取消。详细方法见<a href="https://qwove.com/debtboss/delete/?lang=zh-Hans">删除账号说明</a>。</p>
+        <ul>
+          <li>在游戏内（自应用版本 1.0.9 起）：在开启在线功能的状态下，点击设置 &gt; 账号与个人信息 &gt; 删除账号，再依次点击“申请删除”和“申请”。7天内可以在同一界面取消。</li>
+          <li>邮件：没有应用或无法使用在线功能时，请将客户编号和身份核实信息发送至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>。核实身份后，我们会预约在7天后删除并通过邮件告知结果；在这7天内可以通过邮件取消。</li>
+        </ul>
+        <p>预约7天后，每日清理任务会删除服务器上的玩家编号和客户编号、认证值和恢复码的哈希值、连接记录、进度副本（含重新开始前的副本）、主线剧情与狂热记录、行为记录、活动与红包记录、进度检查记录与账号信任状态、广告奖励记录、正版验证信息、退款相关记录、该账号的商店通知处理记录以及运营台账（通常在满7天后的第一次运行时删除；若同时有购买处理或待删除数量较多，则顺延到下一次运行）。请求次数限制记录在第7条的期限（2天）届满后删除。已删除的信息会在服务器备份和部署前检查用加密副本中最多再保留7天后消失（第7条、第9条）。同时还会删除退款记录关联、广告同意记录、购买预约和"结果确认中"记录、账号标识值的对应关系和保存的 Apple 购买通知、服务器维护期间保存的广告奖励确认原文、备份选择记录，并删除其他账号记录中所写的本账号玩家编号。</p>
+        <p>法律要求保存的购买记录，仅将去除玩家编号和 Google Play 购买令牌的副本另行保存第7条规定的期限后删除（App Store 购买会保留作为订单号的 Apple 原始交易 ID）。所购商品仍保留在商店的购买记录中，删除后重新开始并用同一商店账号恢复购买，会重新关联到新的玩家编号。此时如果同一订单号的保存副本仍在期限内，会为判断撤销购买而恢复首次使用记录。已转移到其他玩家编号的购买属于当前所有者的记录，因此予以保留，仅删除被删账号的玩家编号。删除后迟到的广告奖励确认不予处理，也不留下记录。咨询记录按第7条的期限保存。上述购买记录副本中保留购买令牌的哈希值。第7条中的退款事件记录、Google 自动退款记录（含购买令牌原文）和服务器维护期间保存的 Apple 通知原文，会在不含玩家编号的状态下保留至第7条规定的期限。删除后到达的广告奖励确认，如在服务器维护期间到达，也可能在第7条的原文保存期限内保留。</p>
+        <p>设备内存档不会因删除账号而清除，删除应用后才会清除。仅关闭在线功能不会删除服务器记录。第3条所述设备备份中的文件也不会因删除账号而删除，您可以在 Google 账号或 iCloud 的备份设置中删除。</p>
+      </section>
+
+      <section><h2>委托处理与跨境传输</h2>
+        <p>以下企业代表本公司进行提供游戏服务（履行合同）所需的处理或保存信息，均同时涉及跨境传输。第6条中向 Google AdMob 和 Apple 的提供不是委托，而是向第三方提供，已在第6条另行说明。</p>
+        <div class="box">
+          <h3>Supabase：服务器与数据库运营</h3>
+          <p>企业与联系方式：Supabase Pte. Ltd.（新加坡，服务器服务的合同相对方及主要处理者）、Supabase, Inc.（美国，技术支持与运营），以及 Supabase 使用的分处理者（托管服务 Amazon Web Services 等，<a href="https://supabase.com/legal/customer-resources/subprocessor-list">列表</a>）。隐私咨询 privacy@supabase.io</p>
+          <p>国家：数据库、备份，以及处理应用请求和每日清理、退款查询的服务器函数位于大韩民国首尔（ap-northeast-2）。Apple 服务器通知和广告奖励确认可能在离发送方最近的 Supabase 区域处理（日本、大韩民国、印度、新加坡、澳大利亚、加拿大、美国、德国、瑞士、爱尔兰、英国、法国、巴西，<a href="https://supabase.com/docs/guides/functions/regional-invocation">Supabase 区域列表</a>）。用于服务运营和安全的请求记录，按 Supabase 文档保存在欧盟境内的 Supabase 数据中心（具体国家 Supabase 未公开）；按 Supabase 合同（DPA 6.1），也可能在 Supabase 及其分处理者设有设施的美国、新加坡、匈牙利处理（<a href="https://supabase.com/legal/customer-resources/subprocessor-list">分处理者列表</a> 2026-10-12）。本公司请求支持或发生安全事件时，分处理者列表中负责支持的 Supabase, Inc.（美国）和 Supabase Pte. Ltd.（新加坡）的人员可能在必要范围内查看。Supabase 表示其支持团队分布在全球各地，未公开具体国家（Supabase 数据驻留与传输 FAQ，2026-10-06 版）。</p>
+          <p>项目：第2条表中的服务器保存项目、服务器请求记录（可能包含 IP 地址）</p>
+          <p>时间与方式：每次游戏连接服务器时通过加密通信（HTTPS）传输。支持人员仅在支持请求或安全事件时查看</p>
+          <p>保存和使用期限：服务器数据库各项目的保存期限见第7条。本公司使用的 Supabase Pro 方案中，请求记录和每日备份各保存7天，不使用时间点恢复功能。项目被删除或本公司的 Supabase 账号被删除、终止后，Supabase 会自该事件之日起30天内删除相关数据，包括备份和分处理者持有的副本。但系统日志中的数据可按标准保存计划自同一事件之日起最长保留365天，适用法律要求更长保存时则保存至该期限。如此保留的数据除遵守法律所必需外不会被恢复或主动处理，保存期限届满后删除（<a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase DPA 11.2</a>）。</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC：Google Play 购买验证与退款查询、Play Integrity 正版验证</h3>
+          <p>企业与联系方式：Google LLC（美国），隐私咨询 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>国家：Google 设有数据中心的美国、智利、比利时、丹麦、芬兰、德国、爱尔兰、荷兰、挪威、英国、台湾、日本、新加坡、马来西亚（<a href="https://datacenters.google/locations/">Google 数据中心位置</a>）</p>
+          <p>项目：购买令牌、订单信息、账号标识值（玩家编号的哈希值）、正版验证请求与判定、重复付款订单的退款请求（订单号）</p>
+          <p>时间与方式：购买和恢复时、退款查询（每6小时）、正版验证时通过加密通信传输。重复付款订单的自动退款请求在服务器处理该订单时发送。</p>
+          <p>保存和使用期限：Google 说明，其可能出于税务、会计、争议解决等原因长期保存付款相关信息（<a href="https://policies.google.com/technologies/retention">Google 保存政策</a>），但本游戏发送的购买令牌、订单信息、账号标识值、退款请求信息各自的保存期限，在我们查阅的公开文件中没有载明。Play Integrity 收集的信息在 Google 设定的固定保存期限届满后删除，官方文件未载明该期限的长度。</p>
+        </div>
+        <div class="box">
+          <h3>Apple Inc.：App Store 购买验证与退款查询、App Attest 正版验证</h3>
+          <p>企业与联系方式：Apple Inc.（美国），隐私咨询 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a></p>
+          <p>国家：美国（由 Apple Inc. 保存。欧洲经济区、英国、瑞士用户的信息由爱尔兰的 Apple Distribution International Limited 管理）</p>
+          <p>项目：购买交易信息、账号标识值（玩家编号的哈希值）、设备认证请求、应用下载交易编号、交易编号（查询交易记录和通知记录）</p>
+          <p>时间与方式：购买和恢复时、退款查询（每6小时）、正版验证时通过加密通信传输。对付款结果尚未确认的购买，在购买请求时以及每6小时运行的定时任务中查询交易记录。</p>
+          <p>保存和使用期限：Apple 说明，与 App Store 购买和下载相关的信息按各地区财务报告法律规定的期限保存（<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store 隐私声明</a>）。对大多数客户至少为10年，在中国等部分国家和地区可能要求保存30年。内容购买和下载记录为便于重新下载，在 Apple 账户存续期间也会保留，部分购买信息在账户关闭后可能作为业务记录保留。该标准如何分别适用于本公司发送的账号标识值、应用下载交易编号和各查询请求信息，在我们查阅的公开文件中没有载明。App Attest 信息在 Apple 一侧的保存和使用期限，在我们查阅的官方文件中也没有载明。</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC：Gmail 保存咨询邮件</h3>
+          <p>企业与联系方式：Google LLC（美国），隐私咨询 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>国家：Google 设有数据中心的美国、智利、比利时、丹麦、芬兰、德国、爱尔兰、荷兰、挪威、英国、台湾、日本、新加坡、马来西亚</p>
+          <p>项目：电子邮件地址、咨询内容、您提供的客户编号和身份核实信息</p>
+          <p>时间与方式：收到咨询邮件时</p>
+          <p>保存和使用期限：咨询邮件和处理记录自收到之日起保存3年，期限届满的邮件按第7条的每月清理流程删除。与正在进行的争议或法律请求有关的邮件保存至该事项结束。本公司在 Gmail 中删除的邮件先进入回收站，若不手动永久删除，30天后永久删除。Google 的一般删除流程通常约需2个月，备份中最长可能保留6个月，也可能因技术原因延迟（<a href="https://policies.google.com/technologies/retention">Google 保存政策</a>）。这并不保证每封邮件的最终删除日期。</p>
+        </div>
+        <p>如果您不希望应用发送新的信息，请关闭第1条所述的“在线功能”。关闭后应用不会向服务器、广告和支付发送新的请求，游戏可以继续，但进度备份、广告奖励、商店和恢复购买将无法使用。已在服务器上的记录的处理（退款查询、已同意时向 Apple 的提供）不会仅因关闭而停止，请申请撤回第6条的同意或第8条的删除账号。如果您不希望保存咨询邮件，请不要通过邮件咨询。</p>
+      </section>
+
+      <section><h2>用户的权利</h2>
+        <p>您可以随时要求查阅、更正、删除您的信息、停止处理，以及撤回第6条中向 Apple 提供的同意。对于第5条这类自动作出的决定，您可以要求说明并由工作人员复核。附上客户编号通过咨询邮件提出请求后，我们会及时处理并告知结果。对于法律要求保存的信息，我们会告知这一事实及保存期限。未满 14 周岁儿童的法定代理人也享有同样的权利。</p>
+        <h3>投诉受理与处理</h3>
+        <p>有关个人信息或游戏使用（付款、商品发放、广告奖励、退款与使用限制、账号删除等）的投诉，请发送至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>。由 QWOVE 客户支持负责处理。请写明发生的事情和希望采取的措施，如有客户编号请一并提供，涉及付款的请同时提供订单号。没有客户编号也予以受理。</p>
+        <p>处理流程：受理后如有需要会请您提供身份确认信息，核对记录后通过邮件告知处理结果。我们会及时处理；如有延迟，会告知原因和日程。对于第5条自动决定的说明与复核要求，自受理之日起30天内答复。</p>
+        <p>印度用户：如对本公司就游戏相关投诉作出的决定不满意，可自本公司告知决定之日起30天内向 Online Gaming Authority of India 提出申诉（Promotion and Regulation of Online Gaming Rules, 2026）。投诉一直未得到解决时，也可向该机构提出。对该机构的决定，可再向印度电子和信息技术部（MeitY）的 Secretary 提出申诉。</p>
+      </section>
+
       <section><h2>儿童</h2>
-        <p>本游戏的主要对象不是未满 13 岁的儿童。未满 14 岁的儿童如需发送咨询，须取得法定代理人的同意。</p>
+        <p>本游戏不以未满 13 周岁的儿童为对象。首次启动时回答未满 14 周岁，游戏将在在线功能关闭的状态下开始，不会向服务器、广告和购买验证发送请求。未满 14 周岁的儿童发送咨询需要取得法定代理人的同意。</p>
       </section>
+
       <section><h2>安全措施</h2>
-        <p>本游戏不会将信息发送到设备之外。咨询邮件保存在仅限负责人员访问的邮箱中。</p>
+        <p>与服务器的所有通信均加密（HTTPS）。认证值以及恢复码和换机码只以哈希值保存（第7条所述短期保存的加密认证值除外）。应用无法直接访问数据库，只有服务器函数读写数据。数据库访问仅限负责人。咨询邮件保存在访问权限仅限负责人的邮箱中。</p>
       </section>
-      <section><h2>政策的变更</h2>
-        <p>如果信息处理方式发生变化，例如在游戏中加入广告、付费或服务器功能，我们会在发布包含该功能的版本之前修改本政策，并在本页面和游戏内公告生效日期和变更内容。</p>
+
+      <section><h2>自动收集工具</h2>
+        <p>本游戏不使用 Cookie。广告 SDK 对标识符的处理见第4条。</p>
       </section>
+
+      <section><h2>政策变更</h2>
+        <p>我们会在生效前7天起，在本页面和游戏内公布变更内容和生效日期。对您不利或增加收集项目的变更，会提前30天公布；法律要求取得同意的，我们会取得同意。此事先公布适用于本政策生效后的变更。</p>
+      </section>
+
       <section><h2>公司信息与联系方式</h2>
         <div class="box">
-          <p>公司名称：QWOVE（쿼브）<br>个人信息联系部门：QWOVE 客户支持</p>
+          <p>公司名称：QWOVE（쿼브）<br>营业执照号：309-05-67693<br>个人信息联系部门：QWOVE 客户支持</p>
           <p>联系方式：<a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>电话：<a href="tel:+827045716567">+82-70-4571-6567</a></p>
+          <p>在韩国的权利侵害咨询：个人信息侵害举报中心（韩国境内拨打 118，<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>）、个人信息纠纷调解委员会（1833-6972，<a href="https://www.kopico.go.kr">www.kopico.go.kr</a>）</p>
         </div>
       </section>
     </div>
@@ -210,43 +970,232 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>負債老闆養成記 隱私權政策</h1>
-      <div class="meta">生效日期 2026年11月15日 · 套件名稱 <code>com.kokokopam.debtboss</code></div>
+      <div class="meta">生效日期 2026-12-13 · 套件名稱 <code>com.kokokopam.debtboss</code></div>
     </header>
     <div class="body">
-      <p>QWOVE（쿼브，以下簡稱「本公司」）在此說明手機遊戲《負債老闆養成記》（英文名 Debt Boss Tycoon，以下簡稱「本遊戲」）如何處理使用者的個人資料。</p>
-      <p>本政策以韓語、英語、日語、簡體中文及繁體中文提供。譯文與韓語版本不一致時，以韓語版本為準。</p>
-      <section><h2>本公司蒐集的資料</h2>
-        <p>本遊戲沒有註冊和登入，不會詢問或讀取姓名、電話號碼、電子郵件地址、位置、聯絡人或照片。本遊戲不會將資料傳送至本公司的伺服器或任何廣告、分析公司。因此，本公司不會透過本遊戲蒐集使用者的個人資料。</p>
+      <p>QWOVE（쿼브，以下簡稱「本公司」）在下文列出了手機遊戲《負債老闆養成記》（英文名 Debt Boss Tycoon，以下簡稱「本遊戲」）處理的全部資料。本遊戲沒有註冊和登入，不會詢問姓名、電話號碼、電子郵件地址或住址，也不會存取裝置的位置、聯絡人、照片、麥克風或相機。</p>
+      <p>本政策提供韓文、英文、日文、簡體中文和繁體中文版本。譯文與韓文版不一致時，以韓文版為準。上一版政策是自2026年11月15日至本政策生效日前一日施行的版本（適用於沒有線上功能的版本）。</p>
+
+      <section><h2>線上功能與年齡確認</h2>
+        <p>本遊戲首次啟動時會詢問您是否已滿 14 歲，並顯示「線上功能說明」。第2條及之後所述的伺服器傳輸、廣告和購買驗證，只有在您回答已滿 14 歲並開啟線上功能時才會發生。</p>
+        <p>如果您回答未滿 14 歲，遊戲將在線上功能關閉的狀態下開始，不會向本公司伺服器和廣告公司發送請求，您可以僅憑裝置內存檔繼續遊玩。您可以隨時在設定的「線上功能」中關閉或開啟。關閉後，本遊戲不會向本公司伺服器和廣告公司發送新的請求，進度備份、廣告獎勵、商店和恢復購買將無法使用。</p>
+        <p>關閉線上功能後，已在伺服器上的紀錄不會被刪除，本公司伺服器會繼續進行基於這些紀錄的處理：每6小時一次的商店退款查詢與收回、處理 Apple 伺服器通知、在您同意第6條向 Apple 提供時依 Apple 的要求提供消費資訊、依第7條期限進行的清理。如需停止向 Apple 提供，請依第6條的方法撤回同意；如需刪除全部伺服器紀錄，請申請第8條的刪除帳號。對付款結果尚未確認的購買進行核實（查詢 Apple 購買通知和交易紀錄）以及對重複付款的 Google 購買自動退款，也會繼續進行。</p>
       </section>
-      <section><h2>儲存在裝置上的資料</h2>
-        <p>遊戲進度（金錢、身分、員工、設定等）僅儲存在使用者的裝置中。解除安裝應用程式時會一併刪除。</p>
-        <p>如果 Android 裝置開啟了自動備份功能，裝置作業系統可能會將遊戲存檔包含在使用者本人的 Google 帳戶備份中。此備份由 Google 依使用者的裝置設定處理，本公司無法查看。可以在裝置設定中關閉。</p>
+
+      <section><h2>處理的資料及目的</h2>
+        <div class="tbl"><table>
+          <tr><th>項目</th><th>內容與時間</th><th>目的</th><th>依據</th></tr>
+          <tr><td>玩家編號</td><td>首次連線伺服器時由伺服器隨機產生的編號、便於辨讀的客戶編號（例：ABCD-1234）、遊戲首次執行時產生的隨機安裝編號及其登記時間</td><td>進度備份、發放購買內容和廣告獎勵、核實諮詢和刪除帳號申請、防止同一安裝重複登記</td><td>履行契約</td></tr>
+          <tr><td>驗證值</td><td>用於確認您的裝置擁有您的紀錄的值。伺服器只儲存雜湊值而非原文（下方恢復與換機一列中的短期保存除外）。首次連線時</td><td>防止他人存取您的紀錄</td><td>履行契約</td></tr>
+          <tr><td>復原碼與進度復原</td><td>自應用程式版本1.0.9起，在設定中透過「查看復原碼」取得復原碼時，伺服器儲存該碼的雜湊值。執行「用復原碼繼續」時，儲存為在重送同一請求時回傳相同結果而加密短期保存的新驗證值，以及請求 IP 位址（次數限制紀錄）。從伺服器取回進度時（用復原碼繼續之後、裝置中的存檔無法讀取時等），儲存復原請求的處理結果（包括復原的進度副本）。換機碼只存在於伺服器上，遊戲畫面中沒有，僅在被使用時儲存該碼的雜湊值、有效期限和加密的新驗證值</td><td>裝置遺失或更換時找回紀錄、處理因連線中斷而重送的請求、防止濫用</td><td>履行契約</td></tr>
+          <tr><td>備份停止時的選擇</td><td>如果因在其他裝置上繼續了進度而導致本裝置備份停止，可以選擇「用此裝置的進度繼續」；如果裝置中的存檔綁定在其他玩家編號上，且目前帳號在伺服器上沒有進度，可以將其重新綁定到目前帳號。此時儲存請求編號、處理結果（復原編號、下一個存檔編號、繼承編號）、用於回復的先前進度基準紀錄（最多3個），以及覆蓋前其他裝置的進度副本</td><td>在不遺失進度的情況下恢復備份、核查異常進度</td><td>履行契約</td></tr>
+          <tr><td>應用程式資訊</td><td>應用程式版本號碼、付款所用的商店（Google Play 或 App Store）。每次請求時</td><td>版本相容、最低版本提示、依商店驗證購買</td><td>履行契約</td></tr>
+          <tr><td>連線紀錄</td><td>最後連線時間、連線次數、伺服器認可的連線時長合計、是否已還清債務。應用程式啟動、返回應用程式、每10分鐘，以及螢幕開啟期間每1分鐘傳送的確認訊號</td><td>核實依連線時長獲得的紅包獎勵、營運服務、防止濫用</td><td>履行契約</td></tr>
+          <tr><td>連線 IP 位址</td><td>伺服器接收請求時看到的位址。首次登記、使用恢復碼、使用換機碼的請求中，還會將位址一併儲存在次數限制紀錄裡</td><td>限制過多請求、防止濫用</td><td>履行契約</td></tr>
+          <tr><td>遊戲進度副本</td><td>存檔檔案副本（金錢、債務、世代、身分、遊玩時間、所穿服裝與隨行夥伴、遊戲內消費紀錄、依來源統計的遊戲幣收入合計等遊戲資訊）、主線劇情進度紀錄、狂熱狀態、重新開始前一刻的最新副本（僅在重新開始時）。應用程式啟動、返回應用程式、晉升、繼承、切換應用程式時，以及遊玩中每10分鐘</td><td>保管進度紀錄、計算廣告獎勵上限、檢查異常進度</td><td>履行契約</td></tr>
+          <tr><td>遊戲內行為紀錄</td><td>遊戲幣消費明細（類別、金額、對象、等級）、依來源統計的遊戲幣收入合計。與進度副本一同上傳</td><td>核查並更正錯誤發放、檢查異常進度</td><td>履行契約</td></tr>
+          <tr><td>進度檢查與帳號信任狀態</td><td>進度速度超過標準時的進度摘要、判定理由和檢查用進度副本。存檔格式檢查結果、是否裝備了未擁有的付費服裝或夥伴以及是否為試用的判定、帳號信任狀態（新帳號、舊帳號、已核准、受限）及其時間。上傳進度副本和處理伺服器函式時</td><td>檢查異常進度和竄改、調整廣告獎勵上限</td><td>履行契約</td></tr>
+          <tr><td>活動與紅包紀錄</td><td>活動局（一局還債、談判等）的類型和開始時間、完成當日結算的日期、紅包發放編號和時間、是否已使用、世代</td><td>核實廣告獎勵的依據（同一局只獎勵一次）、每日一次的限制</td><td>履行契約</td></tr>
+          <tr><td>廣告獎勵紀錄</td><td>廣告位置、發放編號、發放金額（遊戲幣）、廣告公司的獎勵確認資訊（交易編號）、是否為免廣告領取、時間、當時的伺服器設定版本</td><td>發放獎勵、每日上限、防止重複發放</td><td>履行契約（向 Google 傳送基於第6條甲的兩項同意）</td></tr>
+          <tr><td>廣告同意紀錄</td><td>分別開啟或關閉第6條甲兩項同意的紀錄（文字版本號、時間）。在同意畫面或設定中變更時</td><td>確認同意與撤回</td><td>第6條甲同意的紀錄</td></tr>
+          <tr><td>伺服器維護期間的廣告獎勵確認原文</td><td>伺服器維護期間到達的 Google 廣告獎勵確認請求會原樣保存，維護後處理：玩家編號、廣告發放編號、廣告交易編號、廣告單元、獎勵值、時間、簽章</td><td>避免因維護而遺失廣告獎勵</td><td>履行契約</td></tr>
+          <tr><td>正版驗證結果</td><td>Android：Google Play Integrity 判定（應用程式是否從 Google Play 安裝並擁有正常授權、裝置完整性）。iOS：Apple App Attest 裝置金鑰編號、公開金鑰和使用次數。通過時記錄有效時間（6小時），未通過時記錄判定值或原因。在廣告獎勵、狂熱、進度恢復、換機中伺服器要求驗證時</td><td>防止竄改應用程式和濫用</td><td>履行契約</td></tr>
+          <tr><td>購買紀錄</td><td>商品編號及該商品賦予的權益、Google Play 購買權杖或 Apple 原始交易 ID、訂單編號、購買時間、是否為測試購買、處理狀態（已驗證、已退款、已收回及原因）、擁有權益的玩家編號及權益轉移時間、首次使用商品的項目和時間。購買、恢復和首次使用商品時。對於重複付款且沒有可新增內容的 Google 購買，另行保留自動退款紀錄（訂單編號、購買權杖原文、商品、處理狀態）。對於商品（即使只是部分）重複付款的 Google 購買，為處理退款，會從 Google 取得相關訂單（最多6筆）的實際扣款金額、幣別和訂單狀態，與訂單編號一起儲存在營運帳冊中</td><td>發放和恢復商品、核實退款、防止重複發放、判斷撤銷購買（首次使用時間）</td><td>履行契約；法定保存依據第7條所列法律</td></tr>
+          <tr><td>付款前購買預約與「結果確認中」紀錄</td><td>商品、預約時間、裝置產生的購買流程編號、狀態（付款前、等待核准、結果確認中）、Google 等待核准時的購買權杖、App Store 的應用程式下載交易編號（下一列）。開啟付款畫面之前以及通知等待核准時。裝置上的帳號更換後遺留的等待核准紀錄，會附帶先前的玩家編號傳送，並依原帳號處理。如果 App Store 購買的付款結果始終無法確認而解除預約，會作為「結果確認中」紀錄保留約30天，期間無法購買同一商品及重疊商品</td><td>防止重疊商品重複付款和其他裝置同時付款、區分同一裝置的重試、發放結果不明的付款</td><td>履行契約</td></tr>
+          <tr><td>Apple 應用程式下載交易編號</td><td>App Store 為每個 Apple 帳戶和應用程式分配編號（appTransactionId）。iOS 應用程式（iOS 16 以上）在裝置上取得由 Apple 簽署的應用程式下載紀錄，在開始 App Store 購買或通知等待核准時傳送給伺服器，伺服器只將其中的該編號儲存在預約紀錄中。付款確認後，僅在營運帳冊中記錄編號是否一致。無法取得該紀錄時不開啟付款畫面，再次點按購買時可能出現 App Store 登入視窗</td><td>付款結果不明時查詢 Apple 交易紀錄以發放商品或解除預約、防止重複付款</td><td>履行契約</td></tr>
+          <tr><td>帳號識別值與 Apple 購買通知</td><td>預約 App Store 購買時，儲存帳號識別值（玩家編號的雜湊值）與玩家編號的對應關係。伺服器每6小時查詢 Apple 的通知紀錄，保存一次性購買通知的交易編號、帳號識別值、商品、通知時間、接收時間和處理時間。僅保存在遊戲中預約過 App Store 購買的帳號的通知</td><td>即使應用程式未能回報付款也發放已購商品、結算結果不明的預約</td><td>履行契約</td></tr>
+          <tr><td>退款相關紀錄</td><td>是否同意第6條、所同意文字的版本號碼和時間、撤回同意、因退款收回的件數和事件數、使用限制狀態、傳送給 Apple 的消費資訊答覆紀錄</td><td>第5條的退款收回和使用限制、第6條的提供</td><td>履行契約（向 Apple 提供及其同意紀錄基於第6條乙的兩項同意）</td></tr>
+          <tr><td>帳號間退款紀錄連結</td><td>退款事件紀錄（購買權杖雜湊值、退款確認時間、是否撤銷）以及各事件連結到哪個帳號的連結紀錄（雜湊值和玩家編號）。購買透過復原或裝置轉移轉到其他帳號時，轉出帳號的購買（包括尚未退款的）和退款事件也會連結到接收帳號。在確認退款和轉移購買時。保存期限見第7條</td><td>防止在退款後更換帳號以規避使用限制</td><td>履行契約（防止詐欺）</td></tr>
+          <tr><td>商店通知處理紀錄</td><td>Apple 傳送的伺服器通知的類型、交易編號和處理結果。伺服器維護期間收到的通知會保存原文（Apple 簽署的通知和交易資訊：交易編號、商品、購買時間、帳號識別值、金額和幣別等），之後處理。為避免同一通知處理兩次，還保留通知編號</td><td>核實退款並作為處理憑證</td><td>履行契約；法定保存依據第7條所列法律</td></tr>
+          <tr><td>營運帳冊</td><td>伺服器所處理事項的紀錄：登記、上傳進度副本（序號、原因、檢查結果）、刪除帳號申請與取消、廣告獎勵的簽發與發放（承諾金額、實際金額、因上限削減的金額、廣告交易編號）、購買驗證與權益轉移、退款收回與使用限制、正版驗證結果、進度檢查與信任狀態判定、繼承等遊戲處理。大多數列包含玩家編號和時間</td><td>核查並更正錯誤發放、處理諮詢、核查濫用</td><td>履行契約</td></tr>
+          <tr><td>諮詢</td><td>電子郵件地址、諮詢內容、您提供的客戶編號和身分核實資訊。諮詢時</td><td>答覆和處理、刪除帳號申請的身分核實</td><td>履行契約；法定保存依據第7條所列法律</td></tr>
+        </table></div>
+        <p>依據欄中的「履行契約」，是指為提供您所請求的遊戲服務（進度備份、付款與商品發放、廣告獎勵、回覆諮詢、防止詐欺）所需的處理，依據韓國《個人資訊保護法》第15條第1項第4款，無需另行取得同意。法定保存依據第7條所列法律。基於同意處理的，是第6條甲（AdMob 廣告）和第6條乙（向 Apple 提供）中的提供給第三方與跨境傳輸，均為選擇性同意。</p>
+        <p>購買時，本遊戲會將玩家編號經雜湊處理後得到的帳號識別值（無法還原出原編號的值）一併傳送給 Google Play 或 App Store，以免其他帳號的購買被誤關聯。付款卡資訊由 Google Play 和 App Store 直接處理，本公司不會收到。對於 App Store 購買，如上表所述，本公司伺服器還會儲存該識別值與玩家編號的對應關係。付款金額不儲存在購買紀錄中。但重複付款的 Google 訂單的扣款金額和幣別會如上表所述儲存在營運帳冊中，伺服器維護期間保存的 Apple 通知原文中可能包含金額和幣別。</p>
       </section>
-      <section><h2>Google Play 處理的資料</h2>
-        <p>本遊戲的安裝和追加劇情內容的下載由 Google Play 處理。在此過程中 Google 處理的資料適用 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+
+      <section><h2>裝置內資料、備份與通知</h2>
+        <p>遊戲進度以加密形式儲存在裝置內。存檔檔案中除進度內容外，還包含玩家編號以及存檔、復原和繼承編號。同一應用程式儲存空間中還有身分檔案（玩家編號、客戶編號、連線伺服器用的驗證值）、開啟存檔檔案的裝置金鑰、用復原碼繼續之前的身分和存檔副本，以及設定值（同意標記、處理中的購買通知等）。</p>
+        <p>如果使用 Android 自動備份或裝置間轉移、iOS 的 iCloud 備份等裝置備份，作業系統可能會將上述檔案轉移到您本人的 Google 帳號或 iCloud 備份，或新裝置上；復原這些檔案的裝置會以同一帳號繼續。安裝編號和鎖定檔案不參與備份。該備份由 Google 或 Apple 依您的裝置設定處理，本公司無法查看。</p>
+        <p>通知只有一種，用於在金庫已滿時提醒您。通知的預約和內容只在裝置內處理，不會傳送給本公司或其他任何地方。通知權限只在您第一次看到金庫已滿之後詢問一次，拒絕也不影響遊戲。您可以在裝置設定中關閉通知。</p>
+        <p>遊戲的安裝、更新和追加劇情內容的下載由 Google Play 或 App Store 處理，相關資訊適用各公司的政策（<a href="https://policies.google.com/privacy">Google</a>、<a href="https://www.apple.com/legal/privacy/">Apple</a>）。</p>
       </section>
-      <section><h2>聯絡我們時</h2>
-        <p>透過電子郵件聯絡我們時，您的電子郵件地址和諮詢內容僅用於回覆和處理。諮詢處理紀錄依據韓國《電子商務等消費者保護法》保存 3 年後刪除。如需刪除，請寄信至同一地址。在法律要求保存的期間內，我們會告知您此情況。</p>
+
+      <section><h2>廣告</h2>
+        <p>本遊戲只在您自己選擇領取獎勵時顯示獎勵廣告。廣告公司 Google AdMob 的 SDK 為投放廣告、衡量廣告成效、分析和防止詐欺，會收集和處理以下資訊：IP 位址（可能用於推估大致位置）、應用程式啟動、輕觸、影片觀看等應用程式使用互動以及顯示的廣告、應用程式啟動時間、停頓率、耗電量等診斷與效能資訊、裝置識別碼（Android 廣告 ID 和應用程式集 ID，iOS 的應用程式或開發者範圍識別碼）。本遊戲在 iOS 上不要求應用程式追蹤授權。廣告公司的處理適用 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>，提供給 Google 的內容見第6條甲。</p>
+        <p>只有在本遊戲請求廣告時把玩家編號和廣告發放編號一併傳送給廣告公司，且廣告公司在觀看結束後將這些值和廣告交易編號傳送到本公司伺服器之後，才會發放觀看廣告的獎勵。透過「免廣告領取」購買權益領取的獎勵不觀看廣告，因此伺服器確認權益後立即發放，不會傳送給廣告公司。</p>
+        <ul>
+          <li>在歐洲經濟區、英國、瑞士等需要同意的地區，在本公司的同意畫面中同意後，準備廣告時還會透過 Google 的同意畫面詢問您。</li>
+          <li>您可以在裝置設定中重設或刪除廣告 ID，並關閉個人化廣告。</li>
+          <li>只有在您首次點選獎勵廣告按鈕時於本公司的同意畫面中作出第6條甲的兩項同意（提供給第三方、跨境傳輸）後，才會啟動廣告 SDK。拒絕任何一項後只是無法領取廣告獎勵，並可在設定中分別撤回同意。</li>
+          <li>線上功能關閉時不會啟動廣告 SDK；從開啟改為關閉後，不會傳送新的廣告請求。</li>
+        </ul>
       </section>
+
+      <section><h2>退款核實與使用限制</h2>
+        <p>本公司伺服器每6小時查詢一次 Google Play 已作廢、已退款的購買清單和 Apple 的退款紀錄，同時接收 Apple 的伺服器通知。確認退款後，會收回該商品以及透過該商品獲得的福利。</p>
+        <p>如果您已收到的商品的退款已確定，在收到收回已在應用程式中生效的確認之前，將限制開始活動、紅包、廣告獎勵、狂熱、劇情推進、繼承和新的購買。在此期間上傳的進度存檔只予保存，不認可其中的進度；重新開始的存檔不予接收。購買驗證、恢復購買、取得權益清單、刪除帳號和設定仍可使用。確定時間在3天之內的多筆退款視為一個事件，從第二個事件起不再解除限制（永久限制）。對未收到或未使用的商品在購買後7天內退款（考量商店處理時間，另寬限3天）、測試購買以及開發者退款，只收回不限制。</p>
+        <p>購買透過復原或裝置轉移轉到其他帳號時，轉出帳號的退款事件也會接續到接收帳號一併計算。其中包括轉出帳號先前從其他帳號接續的部分；轉移時該帳號持有的購買日後被退款的，也會計算。同一筆退款只計算一次；原退款被撤銷時，接收帳號的限制也會重新計算並一併解除。即使刪除轉出帳號，接收帳號的連結仍會保留，但不保留已刪除帳號的玩家編號。此時使用的資訊是退款事件識別碼（購買權杖雜湊值）和連結紀錄，目的是防止在退款後更換帳號以規避限制。處理依據為履行契約（防止詐欺），保存期限依第7條。</p>
+        <p>在付款結果尚未確認的購買仍然存在期間（第2條的購買預約和「結果確認中」紀錄），伺服器會自動不受理同一商品及重疊商品的新購買。另外，當 App Store 尚未確認完畢的預約、等待核准和「結果確認中」紀錄合計達到5筆時，不論何種商品均不再受理新的 App Store 購買，並引導您聯絡客服。對此決定，您也可以依下述方式要求說明和複查。</p>
+        <p>此限制由伺服器依據商店退款紀錄以及購買和使用紀錄自動決定。您可以附上客戶編號，寄送郵件至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>，要求說明該決定並由工作人員覆核。</p>
+      </section>
+
+      <section><h2>提供給第三方</h2>
+        <p>本公司僅在以下兩種情況下將個人資料提供給第三方。兩家接收者都在境外，提供伴隨跨境傳輸，因此每種情況都會分別徵求①提供給第三方的同意和②跨境傳輸的同意。兩個勾選框起初皆未勾選，只有兩項同意都具備時才會傳送；任何一項被拒絕或撤回，都不會傳送。本公司會就每項同意記錄是否同意、文字版本號碼和時間。</p>
+        <h3>甲. Google：AdMob 獎勵廣告（選擇性同意）</h3>
+        <p>首次點選獎勵廣告按鈕時，您可以在本公司的同意畫面中分別選擇以下兩項同意。在兩項同意都具備之前，不會啟動廣告 SDK，也不會向 Google 傳送任何資訊。</p>
+        <div class="box">
+          <h3>① 提供給第三方的同意（選擇性）</h3>
+          <p>接收者：Google LLC（美國，隱私權聯絡 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>）。在 AdMob 中，Google 是與本公司分別決定處理方式的獨立個人資料控管者（<a href="https://support.google.com/admob/answer/7666366">Google 的說明</a>）。</p>
+          <p>提供目的：Google 的獎勵廣告投放、廣告成效衡量、分析和防止詐欺；本公司確認廣告已觀看</p>
+          <p>提供項目：第4條所述廣告 SDK 收集項目（IP 位址、應用程式使用互動與顯示的廣告、診斷與效能資訊、裝置識別碼）、用於確認獎勵的玩家編號和廣告發放編號</p>
+          <p>保存與使用期限：Google 依資訊類型與蒐集原因決定保存期限（<a href="https://policies.google.com/technologies/retention">Google 保存政策</a>）。公開的例子是：廣告伺服器紀錄在9個月後刪除部分 IP 位址、18個月後刪除 Cookie 資訊以匿名化，基於安全、防詐欺、財務紀錄保存、遵守法律等目的的資訊可能保存更久。此標準並非所提供全部項目的刪除期限。包含玩家編號與廣告獎勵編號在內的各提供項目的個別保存與使用期限，在我們查閱的 Google 公開文件中並未載明。</p>
+        </div>
+        <div class="box">
+          <h3>② 跨境傳輸的同意（選擇性）</h3>
+          <p>傳輸接收者：Google LLC（美國，隱私權聯絡 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a>）。在 AdMob 中，Google 是與本公司分別決定處理方式的獨立個人資料控管者（<a href="https://support.google.com/admob/answer/7666366">Google 的說明</a>）。</p>
+          <p>傳輸目的國：Google 設有資料中心的美國、智利、比利時、丹麥、芬蘭、德國、愛爾蘭、荷蘭、挪威、英國、台灣、日本、新加坡、馬來西亞（<a href="https://datacenters.google/locations/">Google 資料中心位置</a>）</p>
+          <p>傳輸時間與方式：同意後，在準備、請求和觀看廣告時，由應用程式內的廣告 SDK 透過加密通訊（HTTPS）傳送到 Google 伺服器。</p>
+          <p>傳輸項目、目的、保存期限：與①相同。</p>
+        </div>
+        <p>拒絕與撤回：您有權分別拒絕兩項同意。拒絕任何一項後只是無法領取廣告獎勵，不影響其他遊戲使用。同意後也可以隨時在設定中分別撤回兩項同意，撤回任何一項後應用程式不會再透過廣告 SDK 傳送新的請求。在歐洲經濟區、英國、瑞士等地區，還會一併顯示 Google 的同意畫面。</p>
+        <h3>乙. Apple：申請退款時的發放與使用紀錄（選擇性同意）</h3>
+        <p>在 App Store 購買時，您可以在購買確認視窗中分別選擇以下兩項同意。不同意也不會對付款和使用遊戲造成任何不利影響。僅適用於兩項同意都已作出的使用者的 App Store 購買；對於 Google Play 購買，不會向 Google 傳送。</p>
+        <div class="box">
+          <h3>① 提供給第三方的同意（選擇性）</h3>
+          <p>接收者：Apple Inc.（美國，隱私權聯絡 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>）</p>
+          <p>提供目的：作為 Apple 退款審核的判斷依據</p>
+          <p>提供項目：該筆購買是否已發放、是否已使用（是否有首次使用紀錄）、購買前已展示商品外觀和能力數值這一事實、本公司對退款的意見。不傳送姓名、聯絡方式和玩家編號。</p>
+          <p>保存與使用期限：Apple 說明，為處理退款請求，在使用者同意下可能從開發者取得購買是否已使用等資訊（<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store 隱私權聲明</a>）。但本公司提供的發放與否、使用與否、購買前已顯示商品資訊這項事實、退款意見，各自的保存與使用期限及刪除時點，在我們查閱的 Apple 公開文件中並未載明。本公司保存的同意紀錄與 Apple 保存的資料各自獨立，兩項同意各自的有無、文案版本號與時間保存至帳號刪除時。</p>
+        </div>
+        <div class="box">
+          <h3>② 跨境傳輸的同意（選擇性）</h3>
+          <p>傳輸接收者：Apple Inc.（美國，隱私權聯絡 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>）</p>
+          <p>傳輸目的國：美國（由 Apple Inc. 保存。歐洲經濟區、英國、瑞士使用者的資訊由愛爾蘭的 Apple Distribution International Limited 管理）</p>
+          <p>傳輸時間與方式：當您向 Apple 申請退款且 Apple 要求消費資訊時，本公司伺服器透過加密通訊（HTTPS）傳送到 Apple 伺服器。即使關閉線上功能，在撤回同意之前仍會傳送。</p>
+          <p>傳輸項目、目的、保存期限：與①相同。</p>
+        </div>
+        <p>拒絕與撤回：您有權分別拒絕兩項同意，拒絕不會帶來任何不利影響。同意後，您可以附上客戶編號寄送郵件至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a> 申請撤回，或自應用程式版本 1.0.9 起在設定畫面中分別撤回兩項同意。記錄任何一項撤回之後收到的請求將不再傳送。</p>
+        <p>對未收到或未使用的商品在購買後7天內退款時（含商店處理寬限3天），本公司不會傳送反對退款的意見。</p>
+      </section>
+
+      <section><h2>保存期限與銷毀</h2>
+        <div class="tbl"><table>
+          <tr><th>資料</th><th>保存期限</th></tr>
+          <tr><td>玩家編號、客戶編號、安裝編號、驗證值和恢復碼的雜湊值</td><td>至帳號刪除（預約刪除7天後刪除）</td></tr>
+          <tr><td>恢復或換機時加密保存的驗證值、進度恢復請求的處理結果</td><td>恢復和進度恢復請求自請求時起1天。換機碼自產生起24小時內可用，過期1天後刪除紀錄和加密驗證值</td></tr>
+          <tr><td>備份停止時的選擇紀錄</td><td>請求處理結果在應用程式確認已套用或該裝置的下一次備份被接受後刪除；如未收到確認，保存至帳號刪除。先前進度基準紀錄最多3個（產生新紀錄時從舊的開始刪除），保存至帳號刪除。覆蓋前其他裝置的進度副本保存7天</td></tr>
+          <tr><td>廣告同意紀錄</td><td>至帳號刪除</td></tr>
+          <tr><td>伺服器維護期間保存的廣告獎勵確認原文</td><td>能夠關聯到現有帳號（或該帳號的廣告簽發紀錄）的原文保存至處理完成，若始終無法處理則保留至帳號刪除。已處理完的（發放或拒絕）和無法關聯到任何帳號的，自接收時起滿90天後刪除。無法關聯到任何帳號且未經處理即刪除的，僅在營運帳冊中留下件數，不含原文和玩家編號。刪除帳號時，該帳號的原文一併刪除</td></tr>
+          <tr><td>連線紀錄</td><td>只覆寫保存最新值。至帳號刪除</td></tr>
+          <tr><td>應用程式資訊</td><td>不在本公司資料庫中另行累積（僅用於處理請求；付款所用的商店依購買紀錄期限保存）</td></tr>
+          <tr><td>遊戲進度副本</td><td>最新1份以及最近7天內依日期的副本。重新開始前的副本最多3份，各保存7天。超過30天未連線時刪除依日期的副本，只保留最新1份。主線劇情進度和狂熱狀態保存至帳號刪除</td></tr>
+          <tr><td>檢查用進度副本與檢查紀錄</td><td>檢查用副本90天（最多10份）。已處理的判定紀錄自記錄時起90天，未處理的判定紀錄最長1年</td></tr>
+          <tr><td>帳號信任狀態及記錄該判定的帳冊列</td><td>至帳號刪除</td></tr>
+          <tr><td>遊戲內行為紀錄（依日期的紀錄）</td><td>30天。相同內容也在進度副本中，因此在進度副本的保存期間一併保留</td></tr>
+          <tr><td>活動與紅包紀錄</td><td>90天</td></tr>
+          <tr><td>廣告獎勵紀錄</td><td>發放紀錄自產生、領取確認、過期、首次下發中最晚的時間起90天後刪除。但尚未領取的獎勵、過期後60天內仍可恢復的獎勵、進度檢查仍在計算中使用的獎勵予以保留。簽發紀錄90天後刪除，但若關聯的發放紀錄仍在，或維護期間保存的該廣告確認原文仍在等待處理，則一併保留。防止重複領取同一結算獎勵的標記（未取消的）保存至帳號刪除。因退款追回而減少金額的收入加倍廣告獎勵紀錄（已取消的除外），為核對追回內容保存至帳號刪除</td></tr>
+          <tr><td>正版驗證結果</td><td>有效時間只覆寫保存最新值。iOS 裝置金鑰資訊保存至帳號刪除。判定結果列依營運帳冊期限</td></tr>
+          <tr><td>請求次數限制紀錄（首次註冊、復原、換機包含 IP 位址）</td><td>2天（自限制時段開始起）</td></tr>
+          <tr><td>付款前購買預約與「結果確認中」紀錄（包括購買流程編號、Apple 應用程式下載交易編號）</td><td>付款確認或取消後刪除。超過期限（付款前的 Google 預約為30分鐘）的預約在該帳號下一次購買核查時刪除。Google 等待核准的紀錄保存至 Google 通知最終狀態。結果不明的 App Store 預約保留至從 Apple 紀錄確認沒有付款為止（通常約兩天），隨後作為「結果確認中」紀錄保留30天，再次核查後刪除。如因無法向 Apple 查詢等原因無法核查，則保留至可以核查為止。帳號刪除時刪除</td></tr>
+          <tr><td>帳號識別值與玩家編號的對應關係</td><td>至帳號刪除</td></tr>
+          <tr><td>保存的 Apple 購買通知（交易編號、帳號識別值、商品、時間）</td><td>自通知時間起200天。刪除帳號時一併刪除</td></tr>
+          <tr><td>購買紀錄</td><td>帳號存在期間保存。刪除帳號後，去除玩家編號和 Google Play 購買權杖的副本（訂單編號、購買權杖的雜湊值、商品與權益、購買時間、是否為測試購買、是否已驗證、退款與收回的時間和原因、伺服器紀錄產生時間、首次使用的項目和時間、副本產生時間）依據韓國《電子商務等消費者保護法》自購買時起保存5年（1,827天）後刪除。App Store 購買以 Apple 原始交易 ID 作為訂單編號，因此會作為訂單識別碼保留在該副本中。退款核實紀錄以雜湊值代替購買權杖原文保存5年（1,827天）；找不到擁有者的退款紀錄和核實延遲紀錄（僅訂單編號，沒有則僅件數）自記錄時起保存5年（1,827天）。退款事件紀錄（僅含購買權杖雜湊值、確認時間、是否撤銷、更新時間和更新編號，不含購買權杖原文和玩家編號）在有關聯帳號或該購買的紀錄仍存在期間保存；兩者均不存在時，自退款確認時起5年（1,827天）後刪除。刪除帳號時刪除與帳號的關聯資訊，事件紀錄保留至確認時起5年。Google 自動退款紀錄（訂單編號、購買權杖原文、商品、處理狀態）自記錄時起5年（1,827天）後刪除；即使刪除帳號，也會在不含玩家編號的狀態下保留至該期限</td></tr>
+          <tr><td>退款相關紀錄（同意、撤回、退款件數、使用限制、消費資訊答覆、該帳號的退款紀錄連結）</td><td>至帳號刪除</td></tr>
+          <tr><td>商店通知處理紀錄（含 Apple 交易編號）</td><td>關聯到帳號的紀錄保存至帳號刪除（帳號存在期間超過5年仍保留，刪除帳號時一併刪除）。因無法判斷帳號或與帳號刪除同時發生而在不含玩家編號的狀態下留下的紀錄，自記錄時起5年（1,827天）後刪除</td></tr>
+          <tr><td>伺服器維護期間保存的 Apple 通知原文及已處理的通知編號</td><td>原文在處理結束後（包括多次失敗後停止處理的）保存90天，等待處理的保存至處理完成。原文不含玩家編號，但包含交易編號和帳號識別值；即使刪除帳號也保留至該期限。已處理的通知編號保存200天</td></tr>
+          <tr><td>營運帳冊</td><td>至帳號刪除。刪除帳號時刪除該玩家編號的全部列（包括重複付款訂單的扣款金額和幣別）。因無法判斷帳號或與帳號刪除同時發生而在不含玩家編號的狀態下留下的列（訂單編號、金額、交易編號、商品、處理結果、營運紀錄等），自記錄時起5年（1,827天）後刪除。其中有關處理維護期間廣告確認原文的列在90天後刪除；該原文尚未處理（等待或失敗）而仍保存的，在原文處理完成或刪除後刪除</td></tr>
+          <tr><td>諮詢郵件與處理紀錄</td><td>作為消費者申訴或爭議處理紀錄保存3年。與進行中的爭議或法律要求相關的郵件保存至事件結束</td></tr>
+          <tr><td>部署前檢查用加密副本</td><td>為在部署伺服器前進行檢查和回復，可能在負責人的電腦上將伺服器資料庫的一部分（玩家編號、進度存檔、購買·廣告獎勵·退款狀態等，不含購買權杖、訂單編號、客戶編號和驗證雜湊值）加密製作副本，並在製作滿6天後刪除，確保在7天內刪除。若以該副本回復，期間已完成刪除的帳號會再次刪除</td></tr>
+        </table></div>
+        <p>本公司伺服器資料庫中的資料，由每天執行一次（韓國時間凌晨4點）的清理作業在上述期限屆滿後以無法復原的方式刪除。由於每天可刪除的數量有上限，在待刪除數量較多或處理失敗時，可能晚於期限刪除，剩餘部分將在下次執行時繼續刪除。諮詢信箱（Gmail）中的郵件在收到時加上本遊戲的標籤，由負責人每月一次依標籤刪除超過3年的郵件。與爭議或法律要求相關的郵件保留至事件結束。</p>
+      </section>
+
+      <section><h2>刪除帳號</h2>
+        <p>有兩種方法。無論哪種，都會預約在7天後刪除，在這7天內可以取消。詳細方法見<a href="https://qwove.com/debtboss/delete/?lang=zh-Hant">刪除帳號說明</a>。</p>
+        <ul>
+          <li>在遊戲內（自應用程式版本 1.0.9 起）：在開啟線上功能的狀態下，點選設定 &gt; 帳號與個人資料 &gt; 刪除帳號，再依序點選「申請刪除」和「申請」。7天內可以在同一畫面取消。</li>
+          <li>郵件：沒有應用程式或無法使用線上功能時，請將客戶編號和身分核實資訊寄送至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>。核實身分後，我們會預約在7天後刪除並以郵件告知結果；在這7天內可以透過郵件取消。</li>
+        </ul>
+        <p>預約7天後，每日清理作業會刪除伺服器上的玩家編號和客戶編號、驗證值和恢復碼的雜湊值、連線紀錄、進度副本（含重新開始前的副本）、主線劇情與狂熱紀錄、行為紀錄、活動與紅包紀錄、進度檢查紀錄與帳號信任狀態、廣告獎勵紀錄、正版驗證資訊、退款相關紀錄、該帳號的商店通知處理紀錄以及營運帳冊（通常在滿7天後的第一次執行時刪除；若同時有購買處理或待刪除數量較多，則順延到下一次執行）。請求次數限制紀錄在第7條的期限（2天）屆滿後刪除。已刪除的資料會在伺服器備份和部署前檢查用加密副本中最多再保留7天後消失（第7條、第9條）。同時還會刪除退款紀錄連結、廣告同意紀錄、購買預約和「結果確認中」紀錄、帳號識別值的對應關係和保存的 Apple 購買通知、伺服器維護期間保存的廣告獎勵確認原文、備份選擇紀錄，並刪除其他帳號紀錄中所寫的本帳號玩家編號。</p>
+        <p>法律要求保存的購買紀錄，僅將去除玩家編號和 Google Play 購買權杖的副本另行保存第7條規定的期限後刪除（App Store 購買會保留作為訂單編號的 Apple 原始交易 ID）。所購商品仍保留在商店的購買紀錄中，刪除後重新開始並用同一商店帳號恢復購買，會重新關聯到新的玩家編號。此時如果同一訂單編號的保存副本仍在期限內，會為判斷撤銷購買而恢復首次使用紀錄。已轉移到其他玩家編號的購買屬於目前擁有者的紀錄，因此予以保留，僅刪除被刪帳號的玩家編號。刪除後遲到的廣告獎勵確認不予處理，也不留下紀錄。諮詢紀錄依第7條的期限保存。上述購買紀錄副本中保留購買權杖的雜湊值。第7條中的退款事件紀錄、Google 自動退款紀錄（含購買權杖原文）和伺服器維護期間保存的 Apple 通知原文，會在不含玩家編號的狀態下保留至第7條規定的期限。刪除後到達的廣告獎勵確認，如在伺服器維護期間到達，也可能在第7條的原文保存期限內保留。</p>
+        <p>裝置內存檔不會因刪除帳號而清除，刪除應用程式後才會清除。僅關閉線上功能不會刪除伺服器紀錄。第3條所述裝置備份中的檔案也不會因刪除帳號而刪除，您可以在 Google 帳號或 iCloud 的備份設定中刪除。</p>
+      </section>
+
+      <section><h2>委託處理與跨境傳輸</h2>
+        <p>以下業者代表本公司進行提供遊戲服務（履行契約）所需的處理或保存資料，均同時涉及跨境傳輸。第6條中向 Google AdMob 和 Apple 的提供不是委託，而是提供給第三方，已在第6條另行說明。</p>
+        <div class="box">
+          <h3>Supabase：伺服器與資料庫營運</h3>
+          <p>業者與聯絡方式：Supabase Pte. Ltd.（新加坡，伺服器服務的契約相對人及主要處理者）、Supabase, Inc.（美國，技術支援與營運），以及 Supabase 使用的次處理者（託管服務 Amazon Web Services 等，<a href="https://supabase.com/legal/customer-resources/subprocessor-list">清單</a>）。隱私權聯絡 privacy@supabase.io</p>
+          <p>國家：資料庫、備份，以及處理應用程式請求和每日清理、退款查詢的伺服器函式位於大韓民國首爾（ap-northeast-2）。Apple 伺服器通知和廣告獎勵確認可能在離傳送方最近的 Supabase 區域處理（日本、大韓民國、印度、新加坡、澳洲、加拿大、美國、德國、瑞士、愛爾蘭、英國、法國、巴西，<a href="https://supabase.com/docs/guides/functions/regional-invocation">Supabase 區域清單</a>）。用於服務營運和資安的請求紀錄，依 Supabase 文件保存在歐盟境內的 Supabase 資料中心（具體國家 Supabase 未公開）；依 Supabase 契約（DPA 6.1），也可能在 Supabase 及其次處理者設有設施的美國、新加坡、匈牙利處理（<a href="https://supabase.com/legal/customer-resources/subprocessor-list">次處理者清單</a> 2026-10-12）。本公司請求支援或發生資安事件時，次處理者清單中負責支援的 Supabase, Inc.（美國）和 Supabase Pte. Ltd.（新加坡）的人員可能在必要範圍內查看。Supabase 表示其支援團隊分布於全球各地，未公開具體國家（Supabase 資料駐留與傳輸 FAQ，2026-10-06 版）。</p>
+          <p>項目：第2條表中的伺服器儲存項目、伺服器請求紀錄（可能包含 IP 位址）</p>
+          <p>時間與方式：每次遊戲連線伺服器時透過加密通訊（HTTPS）傳輸。支援人員僅在支援請求或資安事件時查看</p>
+          <p>保存與使用期限：伺服器資料庫各項目的保存期限見第7條。本公司使用的 Supabase Pro 方案中，請求紀錄與每日備份各保存7天，不使用時間點復原功能。專案被刪除或本公司的 Supabase 帳號被刪除、終止後，Supabase 會自該事件之日起30天內刪除相關資料，包含備份與次處理者持有的副本。但系統日誌中的資料可依標準保存計畫自同一事件之日起最長保留365天，適用法律要求更長保存時則保存至該期限。如此保留的資料除遵守法律所必需外不會被還原或主動處理，保存期限屆滿後刪除（<a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase DPA 11.2</a>）。</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC：Google Play 購買驗證與退款查詢、Play Integrity 正版驗證</h3>
+          <p>業者與聯絡方式：Google LLC（美國），隱私權聯絡 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>國家：Google 設有資料中心的美國、智利、比利時、丹麥、芬蘭、德國、愛爾蘭、荷蘭、挪威、英國、台灣、日本、新加坡、馬來西亞（<a href="https://datacenters.google/locations/">Google 資料中心位置</a>）</p>
+          <p>項目：購買權杖、訂單資訊、帳號識別值（玩家編號的雜湊值）、正版驗證請求與判定、重複付款訂單的退款請求（訂單編號）</p>
+          <p>時間與方式：購買和恢復時、退款查詢（每6小時）、正版驗證時透過加密通訊傳輸。重複付款訂單的自動退款請求在伺服器處理該訂單時傳送。</p>
+          <p>保存與使用期限：Google 說明，其可能基於稅務、會計、爭議解決等原因長期保存付款相關資訊（<a href="https://policies.google.com/technologies/retention">Google 保存政策</a>），但本遊戲傳送的購買權杖、訂單資訊、帳號標識值、退款請求資訊各自的保存期限，在我們查閱的公開文件中並未載明。Play Integrity 蒐集的資訊在 Google 設定的固定保存期限屆滿後刪除，官方文件未載明該期限的長度。</p>
+        </div>
+        <div class="box">
+          <h3>Apple Inc.：App Store 購買驗證與退款查詢、App Attest 正版驗證</h3>
+          <p>業者與聯絡方式：Apple Inc.（美國），隱私權聯絡 <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a></p>
+          <p>國家：美國（由 Apple Inc. 保存。歐洲經濟區、英國、瑞士使用者的資訊由愛爾蘭的 Apple Distribution International Limited 管理）</p>
+          <p>項目：購買交易資訊、帳號識別值（玩家編號的雜湊值）、裝置認證請求、應用程式下載交易編號、交易編號（查詢交易紀錄和通知紀錄）</p>
+          <p>時間與方式：購買和恢復時、退款查詢（每6小時）、正版驗證時透過加密通訊傳輸。對付款結果尚未確認的購買，在購買請求時以及每6小時執行的排程工作中查詢交易紀錄。</p>
+          <p>保存與使用期限：Apple 說明，與 App Store 購買及下載相關的資訊依各地區財務報告法律規定的期限保存（<a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store 隱私權聲明</a>）。對大多數客戶至少為10年，在中國等部分國家和地區可能要求保存30年。內容購買與下載紀錄為方便重新下載，在 Apple 帳號存續期間也會保留，部分購買資訊在帳號關閉後可能作為業務紀錄保留。此標準如何分別適用於本公司傳送的帳號標識值、應用程式下載交易編號與各查詢請求資訊，在我們查閱的公開文件中並未載明。App Attest 資訊在 Apple 一側的保存與使用期限，在我們查閱的官方文件中也並未載明。</p>
+        </div>
+        <div class="box">
+          <h3>Google LLC：Gmail 保存諮詢郵件</h3>
+          <p>業者與聯絡方式：Google LLC（美國），隱私權聯絡 <a href="https://support.google.com/policies?p=privpol_privts">support.google.com/policies</a></p>
+          <p>國家：Google 設有資料中心的美國、智利、比利時、丹麥、芬蘭、德國、愛爾蘭、荷蘭、挪威、英國、台灣、日本、新加坡、馬來西亞</p>
+          <p>項目：電子郵件地址、諮詢內容、您提供的客戶編號和身分核實資訊</p>
+          <p>時間與方式：收到諮詢郵件時</p>
+          <p>保存與使用期限：諮詢郵件與處理紀錄自收到之日起保存3年，期限屆滿的郵件依第7條的每月清理流程刪除。與進行中的爭議或法律請求有關的郵件保存至該事項結束。本公司在 Gmail 中刪除的郵件先進入垃圾桶，若不手動永久刪除，30天後永久刪除。Google 的一般刪除流程通常約需2個月，備份中最長可能保留6個月，也可能因技術原因延遲（<a href="https://policies.google.com/technologies/retention">Google 保存政策</a>）。這並不保證每封郵件的最終刪除日期。</p>
+        </div>
+        <p>如果您不希望應用程式傳送新的資訊，請關閉第1條所述的「線上功能」。關閉後應用程式不會向伺服器、廣告和付款傳送新的請求，遊戲可以繼續，但進度備份、廣告獎勵、商店和恢復購買將無法使用。已在伺服器上的紀錄的處理（退款查詢、已同意時向 Apple 的提供）不會僅因關閉而停止，請申請撤回第6條的同意或第8條的刪除帳號。如果您不希望保存諮詢郵件，請不要透過郵件諮詢。</p>
+      </section>
+
+      <section><h2>使用者的權利</h2>
+        <p>您可以隨時要求查閱、更正、刪除您的資料、停止處理，以及撤回第6條中向 Apple 提供的同意。對於第5條這類自動作出的決定，您可以要求說明並由工作人員覆核。附上客戶編號透過諮詢郵件提出請求後，我們會及時處理並告知結果。對於法律要求保存的資料，我們會告知這一事實及保存期限。未滿 14 歲兒童的法定代理人也享有同樣的權利。</p>
+        <h3>申訴受理與處理</h3>
+        <p>有關個人資訊或遊戲使用（付款、商品發放、廣告獎勵、退款與使用限制、帳號刪除等）的申訴，請寄至 <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a>。由 QWOVE 客戶支援負責處理。請寫明發生的事情和希望採取的措施，如有客戶編號請一併提供，涉及付款的請同時提供訂單編號。沒有客戶編號也予以受理。</p>
+        <p>處理流程：受理後如有需要會請您提供身分確認資訊，核對紀錄後以電子郵件告知處理結果。我們會儘速處理；如有延遲，會告知原因和時程。對於第5條自動決定的說明與複核要求，自受理之日起30天內答覆。</p>
+        <p>印度使用者：如不滿意本公司就遊戲相關申訴作出的決定，可自本公司告知決定之日起30天內向 Online Gaming Authority of India 提出申訴（Promotion and Regulation of Online Gaming Rules, 2026）。申訴一直未獲解決時，也可向該機構提出。對該機構的決定，可再向印度電子與資訊科技部（MeitY）的 Secretary 提出申訴。</p>
+      </section>
+
       <section><h2>兒童</h2>
-        <p>本遊戲的主要對象不是未滿 13 歲的兒童。未滿 14 歲的兒童如需傳送諮詢，須取得法定代理人的同意。</p>
+        <p>本遊戲不以未滿 13 歲的兒童為對象。首次啟動時回答未滿 14 歲，遊戲將在線上功能關閉的狀態下開始，不會向伺服器、廣告和購買驗證傳送請求。未滿 14 歲的兒童傳送諮詢需要取得法定代理人的同意。</p>
       </section>
+
       <section><h2>安全措施</h2>
-        <p>本遊戲不會將資料傳送到裝置之外。諮詢郵件保存在僅限負責人員存取的信箱中。</p>
+        <p>與伺服器的所有通訊均加密（HTTPS）。驗證值以及恢復碼和換機碼只以雜湊值儲存（第7條所述短期保存的加密驗證值除外）。應用程式無法直接存取資料庫，只有伺服器函式讀寫資料。資料庫存取僅限負責人。諮詢郵件保存在存取權限僅限負責人的信箱中。</p>
       </section>
-      <section><h2>政策的變更</h2>
-        <p>如果資料處理方式有所變更，例如在遊戲中加入廣告、付費或伺服器功能，我們會在發布包含該功能的版本之前修改本政策，並在本頁面和遊戲內公告生效日期和變更內容。</p>
+
+      <section><h2>自動收集工具</h2>
+        <p>本遊戲不使用 Cookie。廣告 SDK 對識別碼的處理見第4條。</p>
       </section>
+
+      <section><h2>政策變更</h2>
+        <p>我們會在生效前7天起，在本頁面和遊戲內公告變更內容和生效日期。對您不利或增加收集項目的變更，會提前30天公告；法律要求取得同意的，我們會取得同意。此事先公告適用於本政策生效後的變更。</p>
+      </section>
+
       <section><h2>公司資訊與聯絡方式</h2>
         <div class="box">
-          <p>公司名稱：QWOVE（쿼브）<br>個人資料聯絡部門：QWOVE 客戶支援</p>
+          <p>公司名稱：QWOVE（쿼브）<br>營業登記號碼：309-05-67693<br>個人資料聯絡部門：QWOVE 客戶支援</p>
           <p>聯絡方式：<a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>電話：<a href="tel:+827045716567">+82-70-4571-6567</a></p>
+          <p>在韓國的權利侵害諮詢：個人資料侵害申報中心（韓國境內撥打 118，<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>）、個人資料爭議調解委員會（1833-6972，<a href="https://www.kopico.go.kr">www.kopico.go.kr</a>）</p>
         </div>
       </section>
     </div>
   </article>
 
-  <footer>© QWOVE · Debt Boss Tycoon / 빚더미 사장 키우기</footer>
+
+  <footer>© QWOVE · Debt Boss Tycoon / 빚더미 사장 키우기 · <a href="/debtboss/delete/">Account deletion</a></footer>
 </div>
 <script>
 (function(){
