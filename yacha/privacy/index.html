@@ -128,6 +128,7 @@
           <tr><td>결제 기록(주문 번호, 상품 ID, 스토어 영수증, 유저 ID, 앱 버전, 결제 시각)</td><td>기기, 게임 서버</td><td>구매 확인 · 복원, 환불 처리, 결제 부정 방지</td><td>계약 이행(제4호), 법령상 의무(제2호)</td><td>5년(전자상거래법 시행령 제6조, 대금결제·재화 공급 기록)</td></tr>
           <tr><td>기기 시각 차이 기록(1.0.4부터)</td><td>게임 서버</td><td>시간 보상 정확성, 부정 이용 판단</td><td>정당한 이익(제6호)</td><td>90일(조치·이의신청 중이면 종결 시까지)</td></tr>
           <tr><td>우편 선물 기록</td><td>게임 서버</td><td>중복 지급 방지, 보상 확인</td><td>계약 이행(제4호)</td><td>수령 후 1년</td></tr>
+          <tr><td>접속 IP(계정 생성 때 첫 IP, 최근 서버 기록 갱신 때 IP)와 서버 검사 기록(목적, 결과, 시각, 접속 IP)</td><td>게임 서버</td><td>부정 이용(정지된 계정의 새 계정 우회) 방지, 같은 IP의 계정 수 확인</td><td>정당한 이익(제6호)</td><td>서버 검사 기록의 IP는 90일(조치·이의신청 중이면 종결 때까지), 계정 생성·최근 접속 IP는 계정 삭제 때까지</td></tr>
           <tr><td>쿠폰 사용 기록 · 접속 IP</td><td>게임 서버</td><td>쿠폰 지급 · 부정 사용 방지</td><td>계약 이행(제4호), 정당한 이익(제6호)</td><td>성공 기록 1년, 실패 기록 30일</td></tr>
           <tr><td>약관 동의 기록(유저 ID, 약관 버전, 동의 시각)</td><td>게임 서버</td><td>동의 사실 확인</td><td>계약 이행(제4호), 정당한 이익(제6호)</td><td>마지막 접속 후 1년(분쟁 중이면 종결 시까지)</td></tr>
           <tr><td>부정 이용 조치 기록(근거 자료 사본 포함)</td><td>게임 서버(앱 접근 불가 영역)</td><td>조치 · 이의신청 · 분쟁 대응</td><td>정당한 이익(제6호)</td><td>조치 종결 후 3년(전자상거래법 시행령 제6조의 소비자 불만·분쟁 처리 기록 3년 준용)</td></tr>
@@ -184,6 +185,7 @@
           <li>공지일 2026년 10월 22일 · 시행일 2026년 10월 29일: 서버에 저장되는 랭킹·결제(스토어 영수증 포함)·우편 선물·기기 시각 차이·약관 동의·조치 기록과 항목별 보유 기간, 처리 위탁, 파기 절차, 이용자 권리, 보호책임자 연락처를 추가하고 아동 기준을 만 14세로 고쳤습니다. 결제 확인 기록이 서버에도 저장되고 있었으나 이전 방침에 빠져 있어 바로잡았습니다. (<a href="/yacha/privacy/2026-10-29.html">이 시행본 보기</a>)</li>
           <li>공지일 2026년 10월 31일 · 시행일 2026년 11월 1일: 1.0.9 버전의 선택형 계정 로그인(Google·Apple), 서버 세이브 자동 백업, 채팅, 플레이 기록, 게임 안 계정 삭제와 메일 삭제 요청, 문의 메일 자동 기재 정보를 추가하고 처리 항목 표와 보유 기간을 고쳤습니다.</li>
           <li>공지일 2026년 12월 5일 · 시행일 2026년 12월 12일: 환불 요청 시 스토어(Apple · Google)에 상품 지급·사용 기록을 제공하는 항목(1.1.4 버전부터, 구매 확인 창에서 동의한 경우만)을 7장과 제3자 제공 안내에 추가했습니다.</li>
+        <li>공지일 2026년 12월 22일 · 시행일 2027년 1월 21일: 부정 이용 방지를 위해 2026년 11월 5일부터 저장해 온 접속 IP(계정 생성 IP, 최근 접속 IP, 서버 검사 기록의 IP)와 보유 기간(서버 검사 기록 IP 90일)을 14장 표에 추가했습니다. 이전 방침에 이 항목이 빠져 있었습니다. <a href="/yacha/privacy/2026-12-12.html">이전 방침 보기</a></li>
         </ul>
       </section>
       <section><h2>23. 운영자와 개인정보 보호책임자</h2>
@@ -223,6 +225,7 @@
           <tr><td>Refund-request consumption data (from version 1.1.4, only if you agree in the purchase confirmation window by tapping Buy): whether the item was delivered, how much of it was used, and our refund preference for that order</td><td>Provided to the store you paid with (Apple Inc. or Google LLC, USA) when you request a refund there, so the store can decide on the refund. No name or contact details are provided.</td><td>Consent record kept as long as purchase records; the store keeps the data under its own policy</td></tr>
           <tr><td>Device clock difference reports (from version 1.0.4): User ID, difference between device and server time, app version, record time</td><td>Accurate time-based rewards, fraud detection</td><td>90 days (until closed if an action or appeal is pending)</td></tr>
           <tr><td>Mailbox gift records: User ID, gift number, delivery and claim time</td><td>Preventing duplicate gifts, checking rewards</td><td>1 year after claim</td></tr>
+          <tr><td>IP address at account creation and at the latest server update, and server check records (purpose, result, time, IP)</td><td>Fraud prevention (stopping banned players from returning with new accounts), counting accounts per IP</td><td>IP in server check records: 90 days (until closed if an action or appeal is open); account creation and latest IP: until the account is deleted</td></tr>
           <tr><td>Web coupon records and IP address</td><td>Coupon rewards, fraud prevention</td><td>Successful: 1 year, failed: 30 days</td></tr>
           <tr><td>Terms consent records: User ID, terms version, consent time</td><td>Proof of consent</td><td>1 year after last access (until closed if disputed)</td></tr>
           <tr><td>Fair play action records, including copies of the server records used as evidence (not accessible from the app)</td><td>Actions, appeals and disputes</td><td>3 years after the action is closed</td></tr>
