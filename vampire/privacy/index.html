@@ -28,10 +28,12 @@
   .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
   footer{border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted)}
   [hidden]{display:none!important}
+  table{border-collapse:collapse;font-size:14px;width:100%}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 </style>
 </head>
 <body>
 <div class="wrap">
+  
   <div class="langs" id="langs">
     <button type="button" data-l="ko">한국어</button>
     <button type="button" data-l="en">English</button>
@@ -41,7 +43,7 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>뱀파이어 키우기 개인정보처리방침</h1>
-      <div class="meta">시행일 2026년 12월 11일 · 패키지 <code>com.qwove.vampireidle</code></div>
+      <div class="meta">시행일 2026년 12월 26일(정식 출시 전 개정이라 게시일부터 시행합니다) · 패키지 <code>com.qwove.vampireidle</code></div>
     </header>
     <div style="height:24px"></div>
     <div style="display:flex;flex-direction:column;gap:28px">
@@ -50,21 +52,27 @@
         <p>게임은 이름, 전화번호, 이메일, 위치, 연락처, 사진을 묻거나 읽지 않습니다. 회원가입 대신, 처음 실행할 때 무작위로 만든 계정 번호(익명 계정)로 게임 서버에 연결합니다. 게임 서버에는 아래 정보가 저장됩니다.</p>
         <ul>
           <li><b>익명 계정 번호, 계정 생성 시각</b>: 게임 서버 이용과 진행 보호. 계약 이행(개인정보 보호법 제15조 제1항 제4호). 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
-          <li><b>게임 진행 저장본</b>(레벨, 장비, 재화, 진행 단계 등)과 이전 저장본: 진행 보존·복구, 재화 위조 방지. 계약 이행, 정당한 이익(제6호). 계정 삭제 시까지 또는 마지막 접속 후 1년. 이전 저장본은 90일.</li>
+          <li><b>게임 진행 저장본</b>(레벨, 장비, 재화, 진행 단계, 마지막 접속 시각과 방치 시작 시각 등)과 이전 저장본: 진행 보존·복구, 재화 위조 방지. 계약 이행, 정당한 이익(제6호). 계정 삭제 시까지 또는 마지막 접속 후 1년. 이전 저장본은 90일.</li>
           <li><b>보상 수령 기록</b>(보상 종류·양·시각, 출석 날짜, 오늘의 할 일·업적 진행과 그날 접속 시간)과 하루 지급 한도 기록: 중복 지급 방지. 계약 이행. 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
-          <li><b>기술·권속·유물 소환과 강화 기록</b>(소환 결과, 강화·돌파 내역, 게임 재화 변동, 시각): 중복 처리·위조 방지, 오류 복구. 계약 이행, 정당한 이익. 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
-          <li><b>서버 시각 동기화 기록, 앱 판 번호</b>: 시간 보상의 정확한 계산, 옛 판·위조 판 차단. 정당한 이익. 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
+          <li><b>장비·기술·권속·유물 소환과 강화 기록</b>(소환 결과, 강화·돌파 내역, 게임 재화 변동, 시각): 중복 처리·위조 방지, 오류 복구. 계약 이행, 정당한 이익. 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
+          <li><b>직업 기록</b>(직업별 처치 수, 전직 기록, 방치 중 사건 이름, 상태·특별 직업 해금 조회): 직업 성장 계산과 중복 처리 방지, 위조 방지. 계약 이행, 정당한 이익. 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
+          <li><b>서버 시각 동기화 기록, 앱 판 번호와 빌드 시각</b>: 시간 보상의 정확한 계산, 옛 판·위조 판 차단. 정당한 이익. 계정 삭제 시까지 또는 마지막 접속 후 1년.</li>
+          <li><b>요청 횟수 기록</b>(계정 번호, 요청 종류, 짧은 시간 구간별 요청 횟수): 과도한 요청과 부정 이용 차단. 정당한 이익. 짧은 시간 구간이 지난 뒤 1시간 안에 지웁니다.</li>
           <li><b>부정 이용 탐지 기록</b>(비정상 수치 경고): 공정한 운영, 운영정책에 따른 조치와 이의신청 처리. 정당한 이익. 90일(조치가 있으면 조치 종결 후 3년).</li>
           <li><b>삭제 표시</b>(삭제한 계정 번호와 삭제 시각): 같은 계정 번호의 재사용과 보상 재수령을 막음. 정당한 이익. 진행 정보와 다른 정보는 들어 있지 않습니다. 게임 서비스 종료 시까지.</li>
-          <li><b>접속 기록</b>(IP 주소, 접속 시각, 요청 결과): 서버 보안과 장애 대응. 정당한 이익. 서버 운영사의 시스템 기록 보관 기간 동안.</li>
-          <li><b>문의 메일</b>(이메일 주소, 문의 내용, 알려 주신 계정 번호): 답변과 분쟁 처리. 계약 이행, 법령상 의무(제2호). 3년(전자상거래 등에서의 소비자보호에 관한 법률).</li>
+          <li><b>접속 기록</b>(IP 주소, 접속 시각, 요청 결과): 서버 보안과 장애 대응. 정당한 이익. 서버 운영사의 요청 기록은 최대 약 7일(운영사 요금제 기준) 동안 보관됩니다.</li>
+          <li><b>로그인 세션의 접속 IP 주소</b>(서버 운영사의 인증 시스템이 로그인 세션과 함께 저장): 서버 보안, 로그인 세션 관리. 정당한 이익. 로그인 세션이 유지되는 동안과 서버 정리 작업이 그 기록을 지울 때까지.</li>
+          <li><b>문의 메일</b>(이메일 주소, 문의 내용, 알려 주신 계정 번호, 문의·오류 제보 버튼이 메일 본문에 미리 채워 주는 계정 번호·오류 번호·앱 판 번호·기기 모델·보상 이유 코드. 앱이 자동으로 보내지 않고 직접 보내실 때만 전달됩니다): 답변과 분쟁 처리. 계약 이행, 법령상 의무(제2호). 3년(전자상거래 등에서의 소비자보호에 관한 법률).</li>
         </ul>
+      </section>
+      <section><h2>비공개 시험 참여자의 Google 계정 이메일</h2>
+        <p>출시 전 Google Play 비공개 시험에 참여하려면 Google 계정 이메일이 필요합니다. 이 이메일은 Google Play가 시험 참여 확인에 사용하며 Google LLC(미국 등)의 서버에 저장될 수 있습니다. 우리는 시험 참여자 모집을 대행 업체가 만든 Google 그룹 주소 하나만 Google Play Console에 등록하고, 그룹 구성원의 이메일 목록을 받거나 저장하지 않습니다. 구글이 개발자 화면에서 참여자에 관해 보여 주는 정보는 구글의 정책을 따릅니다. 시험 참여자가 직접 의견 메일을 보내면 1장의 문의 메일 항목이 적용됩니다. 우리가 이메일 목록을 받는 방식으로 바뀌면 이 방침을 먼저 고치고 목적, 보관 기간, 삭제 방법을 알립니다.</p>
       </section>
       <section><h2>2. 기기에 저장되는 정보</h2>
         <p>게임 진행은 기기에도 암호화해 저장하고, 위조 여부를 검사합니다. 앱을 지우면 기기 쪽 저장본은 지워지고, 서버 저장본은 위 기간 동안 남습니다.</p>
       </section>
       <section><h2>3. 광고와 결제</h2>
-        <p>현재 판에는 광고와 유료 결제가 없습니다. 광고나 결제를 넣는 판을 배포하기 전에 이 방침을 고치고 시행 7일 전에 알립니다.</p>
+        <p>현재 판에는 광고와 유료 결제가 없습니다. 광고나 결제를 넣는 판을 배포하기 전에 이 방침을 고치고 시행 30일 전에 알립니다.</p>
       </section>
       <section><h2>4. 처리 위탁과 국외 이전</h2>
         <ul>
@@ -74,19 +82,20 @@
         <p>국외 이전 항목은 1장의 서버 저장 정보와 문의 메일이며, 게임 이용이나 문의 시 네트워크로 수시 전송됩니다. 목적과 보유 기간은 1장과 같습니다. 원하지 않으시면 게임 이용을 멈추고 계정을 삭제하시면 됩니다. 게임은 서버 연결 없이는 진행할 수 없습니다.</p>
       </section>
       <section><h2>5. 보유 기간과 파기</h2>
-        <p>보관 기간이 끝나거나 목적을 이루면 5일 안에 복구할 수 없는 방법으로 지웁니다. 법령상 보관할 정보는 다른 정보와 분리해 그 목적에만 씁니다. 종이 기록은 만들지 않습니다.</p>
+        <p>보관 기간이 끝나거나 목적을 이루면 운영 중인 저장소에서는 5일 안에 복구할 수 없는 방법으로 지웁니다. 법령상 보관할 정보는 다른 정보와 분리해 그 목적에만 씁니다. 종이 기록은 만들지 않습니다.</p>
+        <p>다만 장애에 대비한 백업 사본에는 지운 정보가 아래 기간 동안 남아 있을 수 있으며, 이 사본은 복구에만 씁니다. 서비스 운영사(Supabase)의 자동 백업은 하루 한 번 만들어 최근 7개를 보관하고, 운영자 컴퓨터에 보조 사본을 만드는 경우에는 만든 날부터 5일 안에 지웁니다. 백업을 되살린 경우에는 확인할 수 있는 삭제 요청을 다시 적용합니다.</p>
       </section>
       <section><h2>6. 이용자의 권리와 계정 삭제</h2>
         <p>이용자는 언제든지 개인정보 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 게임 안에서 메뉴 &gt; 설정 &gt; 계정 삭제(두 번 확인)로 바로 지울 수 있고, 앱이 없으면 <a href="/vampire/delete/">계정 삭제 안내</a>에 따라 메일로 요청하실 수 있습니다. 메일 요청은 10일 안에 처리합니다. 만 14세 미만 아동의 법정대리인도 같은 권리를 행사할 수 있습니다.</p>
       </section>
       <section><h2>7. 아동</h2>
-        <p>게임은 만 14세 미만 아동을 주요 대상으로 하지 않습니다.</p>
+        <p>게임은 만 16세 이상을 대상으로 하며, 만 14세 미만 아동을 주요 대상으로 하지 않습니다. 현재 판의 게임은 나이를 묻지 않습니다.</p>
       </section>
       <section><h2>8. 자동 수집 장치</h2>
         <p>게임은 쿠키와 광고 ID를 쓰지 않고, 광고·분석 회사의 도구를 넣지 않았습니다.</p>
       </section>
       <section><h2>9. 안전성 확보 조치</h2>
-        <p>전송 구간 암호화(HTTPS), 기기 저장본 암호화와 위조 검사, 데이터베이스 행 단위 접근 제한(각 계정은 자기 기록만), 관리 열쇠의 비공개 보관.</p>
+        <p>전송 구간 암호화(HTTPS), 기기 저장본 암호화와 위조 검사, 데이터베이스 행 단위 접근 제한(각 계정은 자기 기록만), 관리 열쇠의 비공개 보관. 운영자 컴퓨터에 만드는 보조 사본은 비공개 폴더에만 두고 외부로 보내지 않습니다.</p>
       </section>
       <section><h2>10. 방침의 변경</h2>
         <p>이 방침을 바꾸면 시행 7일 전부터 이 페이지와 게임 안 공지로 알리며, 수집 항목이 늘어나는 변경은 30일 전에 알립니다.</p>
@@ -104,52 +113,59 @@
     <header>
       <div class="eyebrow">Privacy Policy</div>
       <h1>Vampire Idle RPG Privacy Policy</h1>
-      <div class="meta">Effective December 11, 2026 · Package <code>com.qwove.vampireidle</code></div>
+      <div class="meta">Effective December 26, 2026 (a pre-launch revision, effective on posting) · Package <code>com.qwove.vampireidle</code></div>
     </header>
     <div style="height:24px"></div>
     <div style="display:flex;flex-direction:column;gap:28px">
       <p>QWOVE (쿼브, "we") explains below how the mobile game 뱀파이어 키우기 (Vampire Idle RPG, the "Game") handles your personal information. If a translation differs from the Korean version, the Korean version prevails.</p>
       <section><h2>1. Information we collect and why</h2>
-        <p>The Game does not ask for or read your name, phone number, email, location, contacts or photos. Instead of sign-up, it connects to our game server with a randomly generated account number (anonymous account) created on first launch. The server stores:</p>
+        <p>The Game does not ask for or read your name, phone number, email, location, contacts or photos. Instead of sign-up, it connects to our game server with a randomly generated account number (anonymous account) created on first launch. The server stores the items below (the legal basis for each item is stated in the Korean version):</p>
         <ul>
           <li><b>Anonymous account number and creation time</b>: to use the game server and protect progress. Kept until account deletion or 1 year after last access.</li>
-          <li><b>Game saves</b> (level, gear, currencies, progress) and earlier saves: to keep and restore progress and prevent currency forgery. Kept until account deletion or 1 year after last access; earlier saves 90 days.</li>
+          <li><b>Game saves</b> (level, gear, currencies, progress, last access time and idle start time) and earlier saves: to keep and restore progress and prevent currency forgery. Kept until account deletion or 1 year after last access; earlier saves 90 days.</li>
           <li><b>Reward claim records</b> (reward type, amount, time, attendance dates, daily task and achievement progress, play time of the day) and daily limit records: to prevent duplicate rewards. Kept until account deletion or 1 year after last access.</li>
-          <li><b>Skill, thrall and relic summon and upgrade records</b> (results, upgrade history, in-game currency changes, time): to prevent duplicate processing and forgery and to recover from errors. Kept until account deletion or 1 year after last access.</li>
-          <li><b>Server time sync records and app build number</b>: to calculate time-based rewards correctly and block old or forged builds. Kept until account deletion or 1 year after last access.</li>
+          <li><b>Gear, skill, thrall and relic summon and upgrade records</b> (results, upgrade history, in-game currency changes, time): to prevent duplicate processing and forgery and to recover from errors. Kept until account deletion or 1 year after last access.</li>
+          <li><b>Job records</b> (kills per job, job change records, names of idle events, status and special job unlock queries): to calculate job growth, prevent duplicate processing and forgery. Kept until account deletion or 1 year after last access.</li>
+          <li><b>Server time sync records, app version code and build time</b>: to calculate time-based rewards correctly and block old or forged builds. Kept until account deletion or 1 year after last access.</li>
+          <li><b>Request count records</b> (account number, request type, number of requests per short time window): to block excessive requests and abuse. Deleted within 1 hour after the short time window has passed.</li>
           <li><b>Abuse detection records</b> (abnormal value alerts): fair operation, enforcement and appeals. 90 days (3 years after closure if action was taken).</li>
           <li><b>Deletion marker</b> (deleted account number and time): to prevent reuse of the same account number and repeat rewards. Contains nothing else. Kept until the Game service ends.</li>
-          <li><b>Access logs</b> (IP address, time, request result): server security and incident response. Kept for the server provider's system log period.</li>
-          <li><b>Support emails</b> (email address, message, account number you give): to reply and handle disputes. 3 years under Korean e-commerce consumer protection law.</li>
+          <li><b>Access logs</b> (IP address, time, request result): server security and incident response. The server provider keeps request logs for up to about 7 days (under its plan).</li>
+          <li><b>Login session IP address</b> (stored by the server provider's authentication system with the login session): server security and session management. Kept while the session lasts and until server cleanup removes the record.</li>
+          <li><b>Support emails</b> (email address, message, account number you give, and the account number, error number, app version, device model and reward reason code that the inquiry and error report buttons pre-fill in the mail body; the app does not send them by itself, they are sent only when you send the mail): to reply and handle disputes. 3 years under Korean e-commerce consumer protection law.</li>
         </ul>
+      </section>
+      <section><h2>Google account email of closed test participants</h2>
+        <p>Joining the pre-release Google Play closed test requires a Google account email. Google Play uses it to confirm your participation, and it may be stored on Google LLC servers outside Korea. We register only one Google group address created by the recruiting vendor in Google Play Console, and we do not receive or store the list of group members' emails. What information Google shows developers about participants is governed by Google's own policies. If you send us a feedback email yourself, the support email item in section 1 applies. If this changes to a method where we receive an email list, we will update this policy first and tell you the purpose, retention and how to delete it.</p>
       </section>
       <section><h2>2. Information stored on your device</h2>
         <p>Your progress is also stored on your device, encrypted and checked for tampering. Uninstalling deletes the device copy; the server copy remains for the periods above.</p>
       </section>
       <section><h2>3. Ads and purchases</h2>
-        <p>The current version has no ads and no paid purchases. Before releasing a version with ads or purchases, we will update this policy and announce it 7 days in advance.</p>
+        <p>The current version has no ads and no paid purchases. Before releasing a version with ads or purchases, we will update this policy and announce it 30 days in advance.</p>
       </section>
       <section><h2>4. Processors and transfer abroad</h2>
         <ul>
           <li><b>Supabase, Inc.</b> (USA): game server and database. Data is stored in Seoul, Korea (ap-northeast-2); the processor may access it remotely from abroad for operation and incident response.</li>
           <li><b>Google LLC</b> (USA): support email (Gmail).</li>
         </ul>
-        <p>The data in section 1 and support emails are transferred over the network whenever you play or contact us, for the purposes and periods in section 1. If you do not want this, stop using the Game and delete your account. The Game cannot be played without the server.</p>
+        <p>The server-stored data in section 1 and support emails are transferred over the network whenever you play or contact us, for the purposes and periods in section 1. If you do not want this, stop using the Game and delete your account. The Game cannot be played without the server.</p>
       </section>
       <section><h2>5. Retention and destruction</h2>
-        <p>When a retention period ends or the purpose is achieved, we delete the data irreversibly within 5 days. Data we must keep by law is kept separately and used only for that purpose.</p>
+        <p>When a retention period ends or the purpose is achieved, we delete the data irreversibly from our live systems within 5 days. Data we must keep by law is kept separately and used only for that purpose. We do not create paper records.</p>
+        <p>Backup copies kept for disaster recovery may still contain deleted data for a limited time, and are used only for recovery. Automatic backups by our service provider (Supabase) are made daily and the latest 7 are kept; if we make our own copy on the operator's computer, we delete it within 5 days of creation. If a backup is restored, we re-apply the deletion requests that we can identify.</p>
       </section>
       <section><h2>6. Your rights and account deletion</h2>
         <p>You may request access, correction, deletion or suspension of processing at any time. Delete instantly in the Game via Menu &gt; Settings &gt; Delete Account (confirm twice), or follow the <a href="/vampire/delete/">account deletion page</a> to request by email; email requests are handled within 10 days. Legal guardians of children under 14 have the same rights.</p>
       </section>
       <section><h2>7. Children</h2>
-        <p>The Game is not primarily directed at children under 14 (Korea) or under 13 (other regions).</p>
+        <p>The Game is intended for users aged 16 and over and is not primarily directed at children under 14. The current version of the Game does not ask for your age.</p>
       </section>
       <section><h2>8. Automatic collection</h2>
         <p>The Game does not use cookies or advertising IDs and contains no advertising or analytics SDKs.</p>
       </section>
       <section><h2>9. Security</h2>
-        <p>HTTPS in transit, encrypted and tamper-checked device saves, row-level database access limits (each account sees only its own records), and private storage of admin keys.</p>
+        <p>HTTPS in transit, encrypted and tamper-checked device saves, row-level database access limits (each account sees only its own records), and private storage of admin keys. Copies we make on the operator's computer are kept only in a private folder and are not sent elsewhere.</p>
       </section>
       <section><h2>10. Changes</h2>
         <p>We announce changes on this page and in the Game 7 days before they take effect, and 30 days before for changes that add collected items.</p>
@@ -157,6 +173,7 @@
       <section><h2>11. Contact</h2>
         <div class="box">
           <p>Privacy officer: Lee Dongseong (이동성), CEO, QWOVE<br>Phone +82-70-4571-6567 · <a href="mailto:qwove.corp@gmail.com">qwove.corp@gmail.com</a></p>
+          <p>Help with privacy complaints (Korea): Personal Information Dispute Mediation Committee 1833-6972 (www.kopico.go.kr), Privacy Infringement Report Center 118 (privacy.kisa.or.kr), Supreme Prosecutors' Office 1301, National Police Agency 182</p>
         </div>
       </section>
     </div>
